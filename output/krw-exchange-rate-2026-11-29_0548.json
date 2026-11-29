@@ -1,0 +1,61 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-11-29T05:48:38.660951+00:00",
+  "window_hours": 24,
+  "count": 7,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWhCQmdDNuKFjsTuvWkB'})"
+  },
+  "articles": [
+    {
+      "title": "[다음주 환율전망] 美 긴축 경계감 지속…원·달러 환율 1340원 전후 공방 예상",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ob1pTMlRaMi15d0tjbVFrRkgwUUlVTi1HS0YwUmJjUlItNEdfb0Z1R0wtLU1hZ1Fhd2hGZTJCZEp5WUktWHdkc3NfaUZ3RzMwLUVld0hVRE1zRUlGQ2JqRE94NlJYN0pQRGd1aw?oc=5",
+      "summary": "[다음주 환율전망] 美 긴축 경계감 지속…원·달러 환율 1340원 전후 공방 예상 굿모닝경제",
+      "source": "굿모닝경제",
+      "date": "2026-11-27T22:00:00+00:00"
+    },
+    {
+      "title": "삼성전자 역대급 배당과 강달러…환율 상승 압력[외환브리핑]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTHU4X281ejF2UnM1UV9FcHd4R1ZvUjNaMTZzaVdwS3R2eDRycVdSUGhQQ2laN0xrQkYyRWdIM1NaaS1Fak5yWVJhTndqVEVLTTdWX2t4QWNkTFNEejRaNmR5MUR2QW1ocXJadktHWkhuRGJYUVg1VHRESGxZSjZZZQ?oc=5",
+      "summary": "삼성전자 역대급 배당과 강달러…환율 상승 압력[외환브리핑] 이데일리",
+      "source": "이데일리",
+      "date": "2026-11-26T23:11:22+00:00"
+    },
+    {
+      "title": "외국인 삼성전자 배당 15조 ‘역대 최대’…재투자시 수급개선, 환전땐 환율 부담",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqb3VLWGxwRS1NTU5IOVdlTVlDZWxrWFdRWThPbUVZdE1JTnBCRzU1ZXBxc0pPa2MzUmRhOU4yQ2NRQ3d3MmplR3RmcngzVTZBZ05EZUNn?oc=5",
+      "summary": "외국인 삼성전자 배당 15조 ‘역대 최대’…재투자시 수급개선, 환전땐 환율 부담 헤럴드경제",
+      "source": "헤럴드경제",
+      "date": "2026-11-27T02:33:11+00:00"
+    },
+    {
+      "title": "원·달러 환율, 0.5원 내린 1342.7원",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYVFaeTViOVpVM3ZaWTkzOEoyQjVoMzVSanZqOHE5QS0zbnhSMmcwT1RPRUp6UHh2Y2l4ODByd3NycnhhcHVMYXVtQ1ZBanAtUndGeTBhcUgyOFd3ZllOcW1nNVdfT3A2aEFoYm94eHVXZkRiS2NjUjRqZmFSQmNSUGc3clZWZ9IBmgFBVV95cUxNVzZINHNmaGRRY2l5cDNjci1QQm5OdE1vRmpPQmotV1FMZ0pwaldiWERtdm5rcG1lMERZZnUwczVsbkE5cFE1NUxKNzEyNGVteS1mSWNlSmZseU4tYnlWcTNEZ283aU9uaTR3V3R1eHQ2NWpDNGV5WjJNNlhVUExBSDVsVklzRnpWekRUbjJCOWhrdDhVbGl6Sk5B?oc=5",
+      "summary": "원·달러 환율, 0.5원 내린 1342.7원 Chosunbiz",
+      "source": "Chosunbiz",
+      "date": "2026-11-26T07:02:00+00:00"
+    },
+    {
+      "title": "[신윤우의 외환분석] 배당, 네고 대격돌의 파장은",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiR2xGWGMtZWU5MnlmaXliZU9IU2x2WWJETE1yNlBXUmwtS3JuUlQ5R21HZkUwSGZrR3dVY2Q0WDBQbHZnQVRlTTA0Xy1ocko4blV2X01ELWlIUGNTZm04N1NreGdBTkUwU1hsUjlxbUIxUQ?oc=5",
+      "summary": "[신윤우의 외환분석] 배당, 네고 대격돌의 파장은 KB Think",
+      "source": "KB Think",
+      "date": "2026-11-26T23:04:39+00:00"
+    },
+    {
+      "title": "[오늘의 환율] 11월 27일 원·달러 환율 1342.50원…주요국 통화 대비 원화 강세",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84V2d1Ni1SczdLb09iSHk3dHlfMjJoVmtDd1dVUHFFN0hFVVQyY0hZcTVYZV9JTVdmZlJWakp2Y0hacFhOZHdvT3Q2MWNzdTNpeDhzUHo0OWZFM0hyTy1KVTJoMS1YSEpfdXI2Yjh2ZHdEd9IBckFVX3lxTE84V2d1Ni1SczdLb09iSHk3dHlfMjJoVmtDd1dVUHFFN0hFVVQyY0hZcTVYZV9JTVdmZlJWakp2Y0hacFhOZHdvT3Q2MWNzdTNpeDhzUHo0OWZFM0hyTy1KVTJoMS1YSEpfdXI2Yjh2ZHdEdw?oc=5",
+      "summary": "[오늘의 환율] 11월 27일 원·달러 환율 1342.50원…주요국 통화 대비 원화 강세 잡포스트",
+      "source": "잡포스트",
+      "date": "2026-11-27T01:43:09+00:00"
+    },
+    {
+      "title": "[마켓H] 삼성전자 배당금 쏟아진다…외환시장 긴장 고조",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lbjlIdVprVDZKb3kwWVFSUXc0YmtWMGZpUEM0UVd0MVZ6ZVM4VHVZdkZoVXlzc0s5ZjI1eDg0M1VseDM4MHNyTERlTVFRUDcyRDlxMDlMM1U5RHlaZk5ISEFLeDFwcVJZNmQ2NFptSdIBb0FVX3lxTE9lbjlIdVprVDZKb3kwWVFSUXc0YmtWMGZpUEM0UVd0MVZ6ZVM4VHVZdkZoVXlzc0s5ZjI1eDg0M1VseDM4MHNyTERlTVFRUDcyRDlxMDlMM1U5RHlaZk5ISEFLeDFwcVJZNmQ2NFptSQ?oc=5",
+      "summary": "[마켓H] 삼성전자 배당금 쏟아진다…외환시장 긴장 고조 한스경제",
+      "source": "한스경제",
+      "date": "2026-11-27T06:48:07+00:00"
+    }
+  ]
+}

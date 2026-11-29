@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-11-29T05:50:21.047927+00:00",
+  "today_kst": "2026-11-29",
+  "guide": "다음 주 가장 중요한 변수는 12월 4일(금) 발표되는 미국 11월 고용보고서다. 12월 연준 금리 결정을 앞두고 노동시장 둔화 여부에 따라 달러화 방향성이 결정될 전망이다. 달러 실수요자는 지표 발표 전 변동성을 피해 분할 환전하고 급격한 환율 등락에 대비해야 한다.",
+  "events": [
+    {
+      "date": "2026-12-04",
+      "time": "22:30",
+      "name": "미국 11월 고용보고서",
+      "importance": 3,
+      "summary": "미국 노동시장 둔화 여부를 가늠하며 12월 연준 금리 결정과 달러화 방향을 결정지을 핵심 지표다.",
+      "why": "비농업 고용과 실업률 지표는 연준 통화정책 경로의 핵심 근거로 달러화 가치와 원/달러 환율에 직접적인 영향을 미친다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "신규 고용이 예상을 웃돌고 실업률이 낮게 유지될 경우",
+          "effect": "금리 인하 기대 후퇴로 달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "고용 증가세가 예상치를 밑돌고 실업률이 상승할 경우",
+          "effect": "12월 금리 인하 기대가 확산되며 달러화가 약세를 나타내고 원/달러 환율이 하락할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "다음주 한국·미국 증시 주요 일정｜미국 고용보고서·한국 CPI·마벨·크레도 AI 반도체 실적 주목",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BR3otZ3llZEtDcTRyQlkzTWJIRE81bi01aTJTcUY0dVY5N2o4X0IxcDlYWWZWOVlEcWlucWZFSWh0aERHOWJsRTNlN0ZOQTdfb195bDhqWUFqdzZaclA1SU1CVUlaQjlKcU9mNWk4R0pXREx5RjdUMk5vYi1UZw?oc=5",
+          "snippet": "다음주 한국·미국 증시 주요 일정｜미국 고용보고서·한국 CPI·마벨·크레도 AI 반도체 실적 주목 네이버 프리미엄콘텐츠"
+        },
+        {
+          "title": "[12월1주 글로벌 증시 캘린더] AI 실적만 볼 때 아니다…12월 첫 주 글로벌 증시, 고용·물가가 가른다",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yWTMxMEFMUjBtcVo2NXNiZTFwdFJaNlNiWmVNUVBidnZFaThFbVNjMDJyTW8yOE14WGwtRGZLMUxnSHllQXYteEczTnN4ekpEeHZ3RmJseE9YeVY5Unl3Yg?oc=5",
+          "snippet": "[12월1주 글로벌 증시 캘린더] AI 실적만 볼 때 아니다…12월 첫 주 글로벌 증시, 고용·물가가 가른다 https://www.theconnectmoney.com/"
+        },
+        {
+          "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xNGVLVUdWak8zUXUxc2dGQkUwcmlsNDZreUE4YzVITjFIYkNFRGZBWmhBUjlzUmxJbjR4Wnd3T0NUOUo4QUhNemZISGtZX28wQmFxMWI1LVNGVkM2Ym9zetIBYEFVX3lxTE5xNGVLVUdWak8zUXUxc2dGQkUwcmlsNDZreUE4YzVITjFIYkNFRGZBWmhBUjlzUmxJbjR4Wnd3T0NUOUo4QUhNemZISGtZX28wQmFxMWI1LVNGVkM2Ym9zeg?oc=5",
+          "snippet": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대 연합뉴스"
+        }
+      ]
+    }
+  ]
+}
