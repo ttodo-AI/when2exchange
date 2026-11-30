@@ -1,0 +1,68 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-11-30T06:25:43.101284+00:00",
+  "window_hours": 24,
+  "count": 8,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChYdqEd1NhmBxcx86GRHh'})"
+  },
+  "articles": [
+    {
+      "title": "MUFG \"반도체 업사이클 내년도 계속…2027년 말 달러-원 1,280원\"",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1na1YwbHhnZ1ZGLU5iODFoRXowV3hVc1k5ZWV5MFd3cjM2VEZieHFObmhGb1dINDVac00wWUY1cldoeWt2d2Y4UjIyRVhnZzVEeFgtMEV0dnRzalNfU3pHa0lGUWRXMHhaTUM2a19GVHQwZw?oc=5",
+      "summary": "MUFG \"반도체 업사이클 내년도 계속…2027년 말 달러-원 1,280원\" KB Think",
+      "source": "KB Think",
+      "date": "2026-11-30T03:59:58+00:00"
+    },
+    {
+      "title": "AI 투심 회복에 수출업체 네고까지⋯\"1330원 안팎서 등락\" [환율전망]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sbXQyMUFmOW1FLXJEdDk1TnoyVDJJbUdtQU1EN1BMOWw5Y1NHNUxZMzNCWTVSdFRnVTFCS1NGRUN5ZW5BQ3RJX1BMbElUYzA3dTVZYg?oc=5",
+      "summary": "AI 투심 회복에 수출업체 네고까지⋯\"1330원 안팎서 등락\" [환율전망] 이투데이",
+      "source": "이투데이",
+      "date": "2026-11-29T22:32:00+00:00"
+    },
+    {
+      "title": "[달러-원 POLL] 박스에 갇힌 환율…12월 저점 1,311원·고점 1,365원",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aenctVTJybVliWHE3ejVXQ0tKeFlidUhhM1g0X21kUXBQdjJZcjV1NWJrMnBxazhreXJNZUtzd2xzZUhfN0R4NFp6VFdaeTlDem5ldHJRR0RBRnZTXzdSLXRtd21NYmItb3Nzb2dlbkw?oc=5",
+      "summary": "[달러-원 POLL] 박스에 갇힌 환율…12월 저점 1,311원·고점 1,365원 연합인포맥스",
+      "source": "연합인포맥스",
+      "date": "2026-11-30T01:00:00+00:00"
+    },
+    {
+      "title": "AI 투심 회복에 월말 네고까지…환율, 1330원 하회 시도[외환브리핑]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYmVTVk1jT3U5dUhzenRnVzJ5R3VsVzZESlM4UUlsdHNyUG04c3drdG5VdFBOZjk0VV91ZlhEbWdPU3BqSlJmbnQ4MkVlSzJkSU5DTGtZWUZ2c3BhSmpQQURHbkxKVlFrZGRsUHo1YnBIQzRqWldvQUctRVdNVko0bg?oc=5",
+      "summary": "AI 투심 회복에 월말 네고까지…환율, 1330원 하회 시도[외환브리핑] 이데일리",
+      "source": "이데일리",
+      "date": "2026-11-29T23:11:23+00:00"
+    },
+    {
+      "title": "[신윤우의 외환분석] 네고 파도와 살아난 반도체株",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yMG9rR0t0VW9lTzBzc05UaGFLODlzVGFXT0llZXozSlM5S0lvRGw4N0JBM0QySWVMY1c2WlBCckQzMm1XelNSampIcnRrODMzeHFTU1c0T3I0Zm1uR201RnU0SnNyUk9OeVRkaUdhczVQQQ?oc=5",
+      "summary": "[신윤우의 외환분석] 네고 파도와 살아난 반도체株 KB Think",
+      "source": "KB Think",
+      "date": "2026-11-29T22:44:21+00:00"
+    },
+    {
+      "title": "원·달러 환율, 1.7원 내린 1336.2원",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcTd4aU16M2puWjJVR2hUc1ZpUUZMTmdqTnNwOHZPa19WZEplaVQ4UGZTNm9CSHhmZ3hTWm1UOHU5VGc3MEY1V1RwdDY0NGZfeTItVGRidFB0VFNRTlFrN05UY0QxWWhhekc4amRhd2xxdXE4aHY2VWdIN09QajdSbV9WRDRaZHBtWk5KSnFxTThzVF94VVFlbFZ30gGaAUFVX3lxTE9xN3hpTXozam5aMlVHaFRzVmlRRkxOZ2pOc3A4dk9rX1ZkSmVpVDhQZlM2b0JIeGZneFNabVQ4dTlUZzcwRjVXVHB0NjQ0Zl95Mi1UZGJ0UHRUU1FOUWs3TlRjRDFZaGF6RzhqZGF3bHF1cThodjZVZ0g3T1BqN1JtX1ZENFpkcG1aTkpKcXFNOHNUX3hVUWVsVnc?oc=5",
+      "summary": "원·달러 환율, 1.7원 내린 1336.2원 Chosunbiz",
+      "source": "Chosunbiz",
+      "date": "2026-11-30T00:35:00+00:00"
+    },
+    {
+      "title": "환율, 1330원대 중반 등락…美 기술주 반등에 하락 압력",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fZWhLdlNDbi1JaVFEZ1VlYmg5d3V1elVCYXhCV0JKTU5qODI3LWd0MHVlX05WdFl3bWpZZG92VFczMG9LREoyMXJmaWNmSllHT3BiRE9zcDXSAVhBVV95cUxPX2VoS3ZTQ24tSWlRRGdVZWJoOXd1dXpVQmF4QldCSk1OajgyNy1ndDB1ZV9OVnRZd21qWWRvdlRXMzBvS0RKMjFyZmljZkpZR09wYkRPc3A1?oc=5",
+      "summary": "환율, 1330원대 중반 등락…美 기술주 반등에 하락 압력 아주경제",
+      "source": "아주경제",
+      "date": "2026-11-30T00:27:32+00:00"
+    },
+    {
+      "title": "거주자 외화예금 사상 최대 기록한 달러 선취매 현상과 시장 배경",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV0VORzdoQnJ0WHk5bUFkWlNnUFNCYjhIVFlNTmxSWkNaWWYwd1ByMVJKQk9qN0stRGtiNDI1TjRmMHB2d0Q4UGxZbnhSeUNVM3I2WGxac0lqWFF6b01UbWF6dVFZS3Z1TUN5ZTFhbVBaUDhuU0lxbjZVRFY5SG9zOVFuLUpDYUVKekZvMTBCMVNBY1N6QXRiYndHVnVDSnZYU0tZd2Z5NjkzT0lXOS1zTzZ6LVJaQmgyaWRmYk1ob0hfdE9zdm12allzN2t2MExQX3c?oc=5",
+      "summary": "거주자 외화예금 사상 최대 기록한 달러 선취매 현상과 시장 배경 블로그차트",
+      "source": "블로그차트",
+      "date": "2026-11-30T03:50:45+00:00"
+    }
+  ]
+}

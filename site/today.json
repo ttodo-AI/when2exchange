@@ -1,121 +1,84 @@
 {
-  "generated_at": "2026-11-29T17:27:29.225478+00:00",
-  "asof": "2026-11-30 02:27 KST",
+  "generated_at": "2026-11-30T06:27:14.733223+00:00",
+  "asof": "2026-11-30 15:25 KST",
   "stale_days": 0,
-  "card_title": "월말 네고와 증시 반등에 하락",
-  "overall_why": "글로벌 달러 강세와 대규모 기업 배당금 지급이라는 상승 재료가 있었지만, **월말 수출업체의 달러 매도 물량**과 국내 증시 급반등이 달러 매도세를 자극해 환율을 끌어내렸다. 여기에 한국은행의 기준금리 3.25% 인상 여파와 미국의 12월 통화정책 경계감이 맞서며 **1,330원대 후반에서 하락 마감**했다.",
+  "card_title": "월말 네고 쏟아지며 환율 급락",
+  "overall_why": "월말을 맞은 **수출업체의 달러 매도 물량**과 외국인의 대규모 달러선물 매도가 동시에 쏟아지며 환율을 큰 폭으로 끌어내렸다. 여기에 최근 한국은행의 **기준금리 3.25% 인상** 효과와 위험자산을 사려는 투자 심리 회복이 맞물려 원화 강세를 견인했다.",
   "tldr": [
-    "원/달러 환율은 수출업체의 월말 달러 매도 물량이 쏟아지며 어제보다 내린 현재 1,339원.",
-    "글로벌 달러 강세와 대규모 기업 배당에도 국내 증시가 크게 반등하며 원화 가치를 밀어 올렸어요.",
-    "앞으로 발표될 미국 고용 지표와 이에 따른 연준의 12월 금리 정책 행보를 지켜볼 필요가 있어요."
+    "원/달러 환율은 어제보다 내린 1,325원 부근에서 움직이고 있어요.",
+    "월말을 맞아 수출업체들이 달러를 원화로 바꾸는 물량을 쏟아내고 외국인이 달러 선물을 대거 팔아치운 영향이에요.",
+    "이번 주 금요일로 다가온 미국 11월 고용보고서 결과에 따라 시장 분위기가 달라질 수 있어요."
   ],
-  "heat": "normal",
-  "title_badge": "",
+  "heat": "high",
+  "title_badge": "⚡ 오늘 주목",
   "factors": [
     {
       "name": "달러 강세(달러인덱스)",
       "emoji": "💵",
       "impact": 5,
-      "impact_reason": "글로벌 달러 강세 흐름 속에서도 월말 수출업체 달러 매도가 환율 하락을 직접 이끈 최대 요인으로 작용함",
-      "headline": "글로벌 강달러 기조에도 월말 달러 매도세가 환율을 끌어내렸다",
+      "impact_reason": "월말 수출업체 매도세와 외국인 선물 순매도가 오늘 급락세를 직접 촉발함",
+      "headline": "월말 수출업체 달러 매도와 외국인 선물 순매도 집중",
       "bullets": [
-        "미국 연방준비제도의 긴축 전망으로 글로벌 달러화가 강세를 보였으나, 월말을 맞은 국내 수출업체들의 달러 매도(네고) 물량이 환율을 강하게 눌렀다.",
-        "거래량이 다소 한산한 장세 속에서 쏟아져 나온 달러 공급이 매수세를 압도하며 환율은 어제보다 내린 1,339원에 장을 마쳤다."
+        "월말을 맞아 수출업체의 네고 물량이 집중적으로 유입되면서 달러-원 환율의 상단을 강하게 눌렀다.",
+        "외국인 투자자가 달러선물을 순매도하고 국내 증시가 반등세를 나타내면서 환율은 1,320원대로 내려앉았다."
       ],
       "sources": [
+        {
+          "title": "달러-원, 1,320원대로 돌연 하락…外人 달러선물 순매도·증시 강세(상보)",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1veXBVcnFYU0M0anhKNGRPZkEzb0xLZEs1elM3UmVtTE83OWF2UGhDdGV1ZmctbnBxR0VnTjh6TTFtVmMwdFhISkpxTlBCSjNxSWJST19ual9uNzlwYWJCMW00SkVwVkhhSjhXV2ViTWlQdw?oc=5"
+        },
+        {
+          "title": "[주간환율전망] 수출업체 달러 매도에…상단 1350원 예상",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrVnB6UWM3SVJtWWlBNDBLUnQ0RGF4cTZ3V2JMRFdoWWUzQ3RZM2FvckRpeWwtZFdfb3BUUkRfb2pvWFJDbFlGbjFPd0VnWHZCNFN1SDk3a1FaZnpGN3R5TWZOeTJ4NjA?oc=5"
+        },
         {
           "title": "[주간환율전망] 강달러·AI 불안 누른 '네고'···1330원대, 상단 제약",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGWHpVXzMzX2pmRmgyejJ4UnBFcXR5Y3Q2M0tiblY1X0tkN2k1SklTeVgtc1NoeWdnbGt3Z0ZUZHFLVVZ3NzVJM2FONUdsS1o4djNpVmRJVl9DY0JnalBnMng5RDZBNjFEZXc?oc=5"
         },
         {
-          "title": "[외환] 글로벌 달러 강세에도 하락…얇은 장서 월말 네고",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3OXVRVTNDeDBDaWs1X3d1VWdVVkhYNnpndUhFeVFEN3daR0xoeElTMzVZMGZEbDZUZDQ5U0NvYTMyUkR4ZWc3VlFYaHVzZ051eTVGVWRfclRjbFFIYWtLb3htZUVlZDlYZGtidXZydEJBcS1M0gF0QVVfeXFMUDc5dVFVM0N4MENpazVfd3VVZ1VWSFg2emd1SEV5UUQ3d1pHTGh4SVMzNVkwZkRsNlRkNDlTQ29hMzJSRHhlZzdWUVhodXNnTnV5NUZVZF9yVGNsUUhha0tveG1lRWVkOVhka2J1dnJ0QkFxLUw?oc=5"
-        },
-        {
-          "title": "원·달러 환율, 증시 급등에 4.8원 하락…1,337.9원 마감",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVNWdZc2FhYXB0U3BUMHJBQ1BjNWRGUHdISW9RbzZwUFUyQTRZXzJISEJtS21GNVZoaWUzTFJvTUpvZUNVRG5FSi1lT1luQ1VZRzhtX0QzVzg3ME1OdDBPZ1pDd1Z6RzExVHVMc09GWTDSAXRBVV95cUxOUUdkeEFlWGlsb21xS0tCeGp3bE5QX2M0QlZGQkpVbkpYZVMtX2dJd1Z2WHhzOC1PLTRuZFVQWmJkbmZab21FMnB2V01sVllTS1BLdFktQTRmbTVmc0VhY0c4RXVvN0k3SlZkakFRcDNldG9IaQ?oc=5"
-        },
-        {
-          "title": "원·달러 환율, 네고 물량에 1337.9원 마감…4.8원↓",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WdUV5aDVEUTcwcXdyLVlGUUxqUExxNS1ZWklqUUZzRk52VURJMURKZlUtUlpTVG9kSnU5MjlNR1V4MWo0N3d4UDVhWkxXR20zR25aRGQwR214eXN0S0ZjZUxtMFR6Q3Fo0gFsQVVfeXFMTnJIQnVPZWlLRy1pdlk3NnBmYmMxQzJ2UFhvRHJUVlQzbFFDT2NpVU44TFVpYkZIT1QtVUEzN0QwUTJlbGZqbHp5MG00b1JtbzdvenVYUF9vVmRlMkFtLXQ0QTM4X2thZGdFWllO?oc=5"
-        },
-        {
-          "title": "원/달러 환율, 증시 반등·월말 네고에 하락…1,337.9원",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iZ25ZRm9PSGQ0ZlowS19sQ2NqdnFOMEktcW4weV9UbUMzSDM1cDJ4X2pNLXAtUVBwZ1FZc2FuQmZxbjNxOGtuaE50TFhhT1hCRjVHSEVhb2kzSEJYYnByOdIBYEFVX3lxTE1iZ25ZRm9PSGQ0ZlowS19sQ2NqdnFOMEktcW4weV9UbUMzSDM1cDJ4X2pNLXAtUVBwZ1FZc2FuQmZxbjNxOGtuaE50TFhhT1hCRjVHSEVhb2kzSEJYYnByOQ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "그 외 환율 이슈",
-      "emoji": "🔎",
-      "impact": 4,
-      "impact_reason": "대규모 기업 배당에 따른 달러 환전 부담을 국내 증시 급반등 호재가 상쇄하며 시장 심리를 안정시킴",
-      "headline": "국내 증시 급반등과 기업 배당 부담 완화가 원화 강세를 뒷받침했다",
-      "bullets": [
-        "코스피가 4,900선을 되찾고 코스닥이 8% 넘게 급등하는 등 국내 주식시장이 강한 반등세를 보여 위험자산을 사려는 투자 분위기를 되살렸다.",
-        "삼성전자의 약 30조 원 규모 분기 배당 지급일이었음에도 외국인의 달러 송금 수요가 대기 매도 물량에 흡수되며 환율 상승 압력을 덜어냈다."
-      ],
-      "sources": [
-        {
-          "title": "역대급 배당에도 떨어진 환율…美 고용·외국인 수급 주시[주간외환전망]",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY3JaNzZxNnQwZ0RFWEo4MFJoMHRZek9fRGlIWkhucTFqWjEyWDZaWGM3UC1PSVo0RlNvS1M5S1BMalhBMW1HUmFBX21vREhpWDhKLVNKcHYwdTY0ZEw1UXVtdlZyNUdFRU5CV3Vma0gta3FHSHc5Q3lTYktqMU9KTg?oc=5"
-        },
-        {
-          "title": "[외환-마감] 삼전 30조원 배당일에도 하락…'무거운 네고'에 1,330원대로",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xYmwtRFJuaC02Nkt1T18zb05qbUVWNHYwai1DUEpYUkhkM2JSeEJvd3VKM0xZOEFwanBEOUctOGZWQ240cmRVMlNoOXRuNmxDRmhMMUVhMjUwcDJsWk9DYUVzOHRTZndjbDk2YzJzb1g?oc=5"
-        },
-        {
-          "title": "코스피, 4,900선 탈환...코스닥 8% 급등 마감",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BTDVjTnJCbFRrQTc2MVBPYTl5alhkOUFDZkowVXB4OHF5NVlPdHdHeGpES04taWVIRWM1Sjc4QjBtOGNMSVBLWXZva2FHX0VxczVQV28yLVl1ZHQyZzBIaXhEZVZlOVBpQmN2MDhGZ0poUkhsTUE?oc=5"
-        },
-        {
-          "title": "증시 급반등에 원화 강세…환율 4.8원 내린 1,337.9원 : 금융",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBldF9UNDhVMVk1VDlZZTdGakphNGdOaG0xdllncVhQSXZxYVVQQzViMGpzbVhpb01OaGo0ZWZyY2s1MktIWU8zenI2MA?oc=5"
-        },
-        {
-          "title": "코스피, 4%대 올라 4,900 탈환...코스닥, 8.1% 급등",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kb1Nxc2w2cEFKUGtPUkQzRzU3T0d6Vzd0OThsMzFsTWpIcDh2c05wZDVnaXVueFNRQ21QNG51UTh6NFpJOXh6UV9iRmhwSFJoX21KenIxelh5NTBkWHlj?oc=5"
+          "title": "AI 투심 회복에 월말 네고까지…환율, 1330원 하회 시도[외환브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYmVTVk1jT3U5dUhzenRnVzJ5R3VsVzZESlM4UUlsdHNyUG04c3drdG5VdFBOZjk0VV91ZlhEbWdPU3BqSlJmbnQ4MkVlSzJkSU5DTGtZWUZ2c3BhSmpQQURHbkxKVlFrZGRsUHo1YnBIQzRqWldvQUctRVdNVko0bg?oc=5"
         }
       ]
     },
     {
       "name": "한국 통화정책",
       "emoji": "🇰🇷",
-      "impact": 3,
-      "impact_reason": "한국은행의 직전 기준금리 인상 결정이 환율 하락 흐름에 든든한 방어막 역할을 이어감",
-      "headline": "한국은행의 기준금리 3.25% 인상 여파가 원화 가치를 지탱했다",
+      "impact": 4,
+      "impact_reason": "한은의 금리 인상이 원화 가치를 뒷받침하는 핵심 지지선으로 작용함",
+      "headline": "한국은행 기준금리 인상 여파에 원화 지지력 강화",
       "bullets": [
-        "한국은행이 물가 안정을 위해 기준금리를 3.00%에서 3.25%로 0.25%포인트 올린 긴축 결정이 원화 가치를 방어하는 배경이 됐다.",
-        "내년 한국 경제성장률 전망치가 4.1%로 제시되며 향후 추가 긴축 가능성이 열려 있는 점도 환율의 추가 반등을 제한했다."
+        "한국은행이 기준금리를 3.25%로 인상하면서 한미 간 금리 격차에 따른 부담을 일정 부분 완화했다.",
+        "한은이 향후 추가 금리 인상 가능성까지 열어두며 긴축 의지를 보이자 원화의 하방 변동성이 제한됐다."
       ],
       "sources": [
+        {
+          "title": "[이번주 환율] 한은 금리 인상에 1330원대로…美 고용·증시 변동성 주목",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3LWJLNGtaTzU0Ni1aWW5LLWpydWgxcnIwLUpPMGh1RGNBYTM1OVg1N2RsQ2c0MDJ6Qk9iQTN4Xy0yUGVZNnJiMVpSYnFGZXBpQjNKTmZ4MVBoLTUwV3dFUDBTZkwySi1wVnlLLUJfaVUwQQ?oc=5"
+        },
+        {
+          "title": "한은, 금리 인상 페달 다시 밟았다…변수는 ‘반도체 쏠림’",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UaUozU1AwUGR0VGVQMkNJYThvVW1SUmgxejFCdFY3SmRnX3BadDlYS0dWR3RUN2dnMDFieVlDZ0xxLS1odFVJQ3lFOGFhRmZUN3NkcUdzOWI0emo2ZV96ZXptSQ?oc=5"
+        },
         {
           "title": "한국은행, 기준금리 3.25%로 인상…추가 인상 가능성도 열어둬",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mYzd1R2t3aFNHTmtDaWJSN1ZDZ1U3RVhoc3lEREw3Y1BvSThvX29TcjBsSjMwQUNla3VwNVRSR09XeUhhMGV0TjdWSUdVUEdWZFVZ?oc=5"
         },
         {
-          "title": "한국은행, 기준금리 0.25%p 인상…내년 성장률 전망 4.1%",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jb2stWFZ5YW1qY3czLTA0aGRON0NvM2ZxRzdvVHVHdl85Z3lmNlZuZGxENzgxM2NodXZULUxIMVFNTUpLa2pYd2JvYTl4cFlma2dJQWRtVHMtNVJBSENKSG85MmNMLVJxeHdUOWZn?oc=5"
-        },
-        {
-          "title": "“고물가에 추가 긴축” 한은, 기준금리 3.00→3.25%…하반기 세 차례 인상",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zV2NIYWtadDFKS2g1S0FwX3E2QkQxVW1vSmoybENiZWZQaUJSV2RZWHFmOWEtOUdIWDdYdU9KR0l6LTFWZ3RXaWctWFVlaWFqdnlOOVRWRHVMQjVZd29rOERIc0N5a2QwSHhyeHk5TdIBb0FVX3lxTE9zV2NIYWtadDFKS2g1S0FwX3E2QkQxVW1vSmoybENiZWZQaUJSV2RZWHFmOWEtOUdIWDdYdU9KR0l6LTFWZ3RXaWctWFVlaWFqdnlOOVRWRHVMQjVZd29rOERIc0N5a2QwSHhyeHk5TQ?oc=5"
-        },
-        {
-          "title": "한은 기준금리 3.25%로 인상…내년 성장률 전망 4.1% : 외환.금리.유가.선물.채권",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TSjdLUGJJUEhqNlRhWEpPSmdSSVdCc3hmRnVHQlpERF9GbFhtWlJQOGc2bEtZeEJSbHJpNHVkSHdtN0Q1QWxNUlpIWQ?oc=5"
+          "title": "원화, 수출 불확실성 속 박스권 흐름 지속…한은 금리 인상 후 1,343원대 보합",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOUdESnVsUzFVSnV0eUVXVjlOcWIzMzIyeWNwaWlIZVA3WWk5TkFWcnUxTk85b1FXWERIX0RKaTVPNUdvMDY5alRRZDRCR05sUTlBQTVSVm1acXo2ZGgyNVRwdFdmVFg4cFltRTBUdTVtT0s3WWdaa2s2RFBFYzhFWUZPVVJyU1pvUi0zSGZjYU5QbzMwRmxULXBrTnlJaXV4MnNpMmlHWjZZVTl0ZGkwSnhxUmxfQ2dtQ2g5ZW56Y3F4bkdXNUE?oc=5"
         }
       ]
     },
     {
       "name": "미국 통화정책",
       "emoji": "🇺🇸",
-      "impact": 2,
-      "impact_reason": "연준의 12월 긴축 우려가 남아 있어 환율의 가파른 추가 하락을 막아서는 하단 지지선 역할을 함",
-      "headline": "미 연준의 12월 추가 긴축 경계감이 환율 추가 하락을 방어했다",
+      "impact": 3,
+      "impact_reason": "미 연준의 긴축 경계감이 남아있어 하락폭을 일부 제한함",
+      "headline": "미국 연준 12월 회의 앞두고 추가 긴축 경계감 상존",
       "bullets": [
-        "미국 연방준비제도(Fed)가 12월 회의에서 기준금리를 추가로 올릴 수 있다는 관측이 시장에 번지며 미국 국채 금리와 달러 가치를 지지했다.",
-        "미국의 긴축 기조가 장기화할 수 있다는 경계감이 유지되면서 원/달러 환율이 더 큰 폭으로 떨어지는 것을 방어했다."
+        "12월 미국 연방공개시장위원회(FOMC) 회의를 앞두고 추가 금리 인상설이 확산되며 시장의 긴장감이 이어졌다.",
+        "연준의 매파적 통화정책 기조가 유지될 수 있다는 경계감이 달러화의 하락 폭을 제한하는 요인으로 작용했다."
       ],
       "sources": [
         {
@@ -127,39 +90,87 @@
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaMmVGZTR3LWVDZ2Iwa2JyWFgzT2JQeENuOHV4WWlDQTFld2pSTXBLY1lTQ2VhNWtjZ09rakd2Rzg1NmF4cHJsTE5QVWcyeDFuRVhCUlY1MF9sRk03aFRkV0RqeXlGWDlRUVE?oc=5"
         },
         {
-          "title": "[뉴욕환시] 달러, 위험선호 회복·연준 긴축 전망에 상승",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtbm84TktVTUR2Zm1nZWZaQ0MyQllna2U3ZzVyaXAxY0NBbWtreFUwTlFjTVMybnZCdFhWZFk2a294V2Q5RF9fOWtvdkhvc0N6NXd2UFgtVzQ2Rml3cnNBdGlaNWNEaWgyMFZxRGc2bVlYdw?oc=5"
+          "title": "[이번주 환율] 한은 금리 인상에 1330원대로…美 고용·증시 변동성 주목",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3LWJLNGtaTzU0Ni1aWW5LLWpydWgxcnIwLUpPMGh1RGNBYTM1OVg1N2RsQ2c0MDJ6Qk9iQTN4Xy0yUGVZNnJiMVpSYnFGZXBpQjNKTmZ4MVBoLTUwV3dFUDBTZkwySi1wVnlLLUJfaVUwQQ?oc=5"
         },
         {
-          "title": "[뉴욕마켓워치] 블프엔 AI주 쇼핑…주식·달러↑채권↓",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WUFpsOEZuYTBJV0NqOXRjTjl2ZmxsS3dfTi1JZ183VV9YNVJPYml0MUFmZm5IWTZyS290MTFxYVlNMEFrcEkteEx5SW9iRUx0SG12RkRzSUYybzlfLWJNcnhORTY5azZIazlhRW94X1Nmdw?oc=5"
-        },
+          "title": "파운드화 1.3075달러…연준 12월 인상 가능성 97%",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiYnJsZjJ4amo4eUFKa3pyNHM0LUxmYXlHbG4yQXcwTkxDazRJU3U4M1pjaFNwdnBRMTNpa3NsREtROWJUZWVkNXh5TGtpOXBDcTZmeGsxaWo5YVYz0gFcQVVfeXFMUGJicmxmMnhqajh5QUprenI0czQtTGZheUdsbjJBdzBOTENrNElTdTgzWmNoU3B2cFExM2lrc2xES1E5YlRlZWQ1eHlMa2k5cENxNmZ4azFpajlhVjM?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "미국 경제지표",
+      "emoji": "📊",
+      "impact": 2,
+      "impact_reason": "주 후반 주요 지표 발표를 앞두고 관망세가 형성됨",
+      "headline": "미국 11월 고용보고서 발표 앞두고 시장 주목",
+      "bullets": [
+        "이번 주 발표 예정인 미국의 11월 비농업 고용보고서와 실업률 지표를 앞두고 외환시장에 관망세가 형성됐다.",
+        "미국 노동시장 지표의 둔화 여부가 향후 연준의 통화정책 방향을 가늠할 핵심 변수로 지목됐다."
+      ],
+      "sources": [
         {
           "title": "[이번주 환율] 한은 금리 인상에 1330원대로…美 고용·증시 변동성 주목",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3LWJLNGtaTzU0Ni1aWW5LLWpydWgxcnIwLUpPMGh1RGNBYTM1OVg1N2RsQ2c0MDJ6Qk9iQTN4Xy0yUGVZNnJiMVpSYnFGZXBpQjNKTmZ4MVBoLTUwV3dFUDBTZkwySi1wVnlLLUJfaVUwQQ?oc=5"
+        },
+        {
+          "title": "[뉴욕환시-주간] '160엔' 경계 속 美 고용 발표…BOJ·RBA 총재도 주목",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfeDJ4ci1ITjRBcEdhX29YOVNHZFJwQmVaSXh3Mnp3dUJTX2QtWGFYdDVlMkZkT21DaXphRDYwYUhMRE9FWUtrQXVjV0JmSUJBZURHS2VSRXBOQ2N3LWJLU1Yxd1hCQUgwYzVZYnM4Rzg?oc=5"
+        },
+        {
+          "title": "[한주간 주요 경제·암호화폐 일정] 美 신규 실업수당청구건수·실업률 外",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wcjB6Vko5VnN5Rm16MmJoajY3YnBSWGRqU1ZYSmYtR0QtRnVrVUpBNjdtVllKMV93RHVwVl9QaVJxLXJjWENuMERuQTNSUDlB?oc=5"
         }
       ]
     }
   ],
   "calendar": {
-    "guide": "다음 주 가장 중요한 변수는 12월 4일(금) 발표되는 미국 11월 고용보고서다. 12월 연준 금리 결정을 앞두고 노동시장 둔화 여부에 따라 달러화 방향성이 결정될 전망이다. 달러 실수요자는 지표 발표 전 변동성을 피해 분할 환전하고 급격한 환율 등락에 대비해야 한다.",
+    "guide": "이번 주 가장 큰 변수는 12월 4일(금) 발표되는 미국의 11월 고용보고서다. 고용 지표 결과에 따라 다음 주 예정된 연준의 12월 FOMC 금리 결정 기대감이 크게 흔들릴 수 있다. 지표 발표 전후로 환율 변동성이 확대될 수 있으므로 달러 환전이 필요한 경우 분할 매수로 대응하는 것이 안전하다.",
     "events": [
+      {
+        "date": "2026-11-26",
+        "time": "",
+        "name": "한국은행 금융통화위원회 기준금리 결정",
+        "importance": 3,
+        "summary": "한국은행의 기준금리 인상으로 원화 강세가 나타나며 환율이 하락했다.",
+        "why": "한미 금리차와 국내 통화정책 긴축 기조를 확인해 외국인 자금 흐름과 원화 가치에 직접적인 영향을 준다.",
+        "result": "한국은행 금융통화위원회가 기준금리를 3.25%로 인상했으나, 원/달러 환율은 전날보다 0.5원 내리며 1,340원대 보합권을 나타냈다.",
+        "scenarios": [],
+        "sources": [
+          {
+            "title": "내일 금통위, 기준금리 3.25%로 오를까… 반도체 호황이 부른 금리 인상, 과거 25번은 '왜 올리느냐'가 갈랐다",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNUl6MGIwT1lrUTA0Q3hkbUd0dzhzQzQxRnVVTGhUaThaLW1YS2x5YTdaTzFINVdwbTliYTBLY2RXQzd4NDd3cUxyenl2WndidWFqOG9CZFBhcEMwaEtmUERFWEl0QldWcTFuRTdTMGV1Q0gzdG9PTldNOHhhSmpkZ0xXY0tYNHE2YUF3bWZiellXYU93?oc=5",
+            "snippet": "내일 금통위, 기준금리 3.25%로 오를까… 반도체 호황이 부른 금리 인상, 과거 25번은 '왜 올리느냐'가 갈랐다 네이버 프리미엄콘텐츠"
+          },
+          {
+            "title": "원/달러 환율, 금통위 금리 인상에 1,340원선 하회",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXalhYaVBaQkoxQnVneGdxTG1JR1dUb0QwdklDRW1GOE91RVExOFVZd1IzVU82dzhjZmJYVnBBYTlTRGZIY3VyRW9Wa2U4NDVIY3hrOFl3MzkxSnBGMFB2Uzlxa09qMzVMTHc?oc=5",
+            "snippet": "원/달러 환율, 금통위 금리 인상에 1,340원선 하회 nbn 시사경제"
+          },
+          {
+            "title": "한은 26일 금통위 '3.25% 인상' 전망 우세…증권사 10곳 모두 인상, 내년 최종금리 3.50% 9곳",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hS3lsNGpQWlY1c3pTUlNVVHBCRVA1czhCXy0xbEZNR0lud1pGZW9NNEVyZXlaOXZkNUUyTzVxaHR3M2lMUmdqaXRUSVg1ZF90YnVUNHJPRjhDSmdQbFJ3UWhma0E4aXN2U2NJ?oc=5",
+            "snippet": "한은 26일 금통위 '3.25% 인상' 전망 우세…증권사 10곳 모두 인상, 내년 최종금리 3.50% 9곳 ISSUE ON (이슈온)"
+          }
+        ]
+      },
       {
         "date": "2026-12-04",
         "time": "22:30",
         "name": "미국 11월 고용보고서",
         "importance": 3,
-        "summary": "미국 노동시장 둔화 여부를 가늠하며 12월 연준 금리 결정과 달러화 방향을 결정지을 핵심 지표다.",
-        "why": "비농업 고용과 실업률 지표는 연준 통화정책 경로의 핵심 근거로 달러화 가치와 원/달러 환율에 직접적인 영향을 미친다.",
+        "summary": "미국 노동시장 강도에 따라 연준의 금리 정책 경로와 달러화 방향이 결정된다.",
+        "why": "연준 통화정책의 핵심 기준인 비농업 고용과 실업률이 달러화 강세 여부를 직접 좌우한다.",
         "result": "",
         "scenarios": [
           {
-            "cond": "신규 고용이 예상을 웃돌고 실업률이 낮게 유지될 경우",
-            "effect": "금리 인하 기대 후퇴로 달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
+            "cond": "비농업 일자리 증가세가 예상치를 웃돌며 견조하게 나올 경우",
+            "effect": "연준의 긴축 기조 지속 우려로 국채 금리와 달러가 동반 상승하며 원/달러 환율이 오를 수 있다."
           },
           {
-            "cond": "고용 증가세가 예상치를 밑돌고 실업률이 상승할 경우",
-            "effect": "12월 금리 인하 기대가 확산되며 달러화가 약세를 나타내고 원/달러 환율이 하락할 수 있다."
+            "cond": "고용 증가폭이 둔화되고 실업률이 상승할 경우",
+            "effect": "금리 인상 부담 완화로 달러화가 약세를 나타내며 원/달러 환율이 하락할 수 있다."
           }
         ],
         "sources": [
@@ -169,9 +180,9 @@
             "snippet": "다음주 한국·미국 증시 주요 일정｜미국 고용보고서·한국 CPI·마벨·크레도 AI 반도체 실적 주목 네이버 프리미엄콘텐츠"
           },
           {
-            "title": "[12월1주 글로벌 증시 캘린더] AI 실적만 볼 때 아니다…12월 첫 주 글로벌 증시, 고용·물가가 가른다",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yWTMxMEFMUjBtcVo2NXNiZTFwdFJaNlNiWmVNUVBidnZFaThFbVNjMDJyTW8yOE14WGwtRGZLMUxnSHllQXYteEczTnN4ekpEeHZ3RmJseE9YeVY5Unl3Yg?oc=5",
-            "snippet": "[12월1주 글로벌 증시 캘린더] AI 실적만 볼 때 아니다…12월 첫 주 글로벌 증시, 고용·물가가 가른다 https://www.theconnectmoney.com/"
+            "title": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXRnT0xXN2c2MURtdGZ1LURXMGRHcnIxYnFtX2IzeGVBSW5ZRklnOWtnNEY0eXZjSF91NV9zYldHd2RJVGtoT2VOMGlYajdfZmVJcmJZOE1WNFEtV3ZEUlFiRklwcDlDR1k3Rk1hQllCaUI2QWVlbTBIZHdqMTJJVA?oc=5",
+            "snippet": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각 이데일리"
           },
           {
             "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대",
@@ -179,8 +190,39 @@
             "snippet": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대 연합뉴스"
           }
         ]
+      },
+      {
+        "date": "2026-12-10",
+        "time": "04:00",
+        "name": "미국 12월 FOMC 기준금리 결정",
+        "importance": 3,
+        "summary": "연준의 연말 기준금리 결정과 점도표 공개가 달러화의 중장기 추세를 결정짓는다.",
+        "why": "글로벌 기축통화국의 기준금리 향방과 점도표를 통한 통화정책 기조가 외환시장 전반을 좌우한다.",
+        "result": "",
+        "scenarios": [
+          {
+            "cond": "매파적 금리 전망이나 추가 긴축 신호가 나올 경우",
+            "effect": "글로벌 달러 선호 심리가 재점화되며 원/달러 환율이 급등할 수 있다."
+          },
+          {
+            "cond": "금리 동결과 함께 긴축 종료를 시사하는 비둘기파적 메시지가 나올 경우",
+            "effect": "달러화가 약세로 돌아서며 원/달러 환율이 가파르게 하락할 수 있다."
+          }
+        ],
+        "sources": [
+          {
+            "title": "美 연준, 12월 금리회의 앞두고 통화정책 발언 제한",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wTWlFakpwSnFQeFBHMUVoU2VuMmI5N01Wd0pZNkJySFhxczhHQWpCVFB3MWc0dzVZSGxzaWVTUWFqc21saGRRS1pqQV85R0stZmhsVVR1NmJpVUU20gFcQVVfeXFMTzBNaUVqSnBKcVB4UEcxRWhTZW4yYjk3TVZ3Slk2QnJIWHFzOEdBakJUUHcxZzR3NVlIbHNpZVNRYWpzbWxoZFFLWmpBXzlHSy1maGxVVHU2YmlVRTY?oc=5",
+            "snippet": "美 연준, 12월 금리회의 앞두고 통화정책 발언 제한 토큰포스트"
+          },
+          {
+            "title": "[크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVTB4UDg0YzdCUDdDNnJpZHZMVnlRbGhabV9RRzBXX3VWNjl5ZmVJTHZQSTVQNGdTdGR6cTlLUUtmY0RLekpLTUFDcTBlOUtFZ2hZR3l3?oc=5",
+            "snippet": "[크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까 지디넷코리아"
+          }
+        ]
       }
     ],
-    "today_kst": "2026-11-29"
+    "today_kst": "2026-11-30"
   }
 }
