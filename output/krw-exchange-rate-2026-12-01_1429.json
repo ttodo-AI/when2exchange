@@ -1,0 +1,75 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-01T14:29:18.649472+00:00",
+  "window_hours": 24,
+  "count": 9,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChbAX3RgTQ6vecBrj5L3r'})"
+  },
+  "articles": [
+    {
+      "title": "[환율 전망] 달러는 연준빨, 원화는 수출빨",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55NzNKTm5iMkJZZ2tqVzFlUDRLMnBGaDU5M1VMY0pPbnVrdndVMHF4NkQzU2Z2SjR1bVJlYmZVQkUzeGZhY0NHaC1rUl9PM01GV0oyQzdjemd2bElGVkhLNg?oc=5",
+      "summary": "[환율 전망] 달러는 연준빨, 원화는 수출빨 KB Think",
+      "source": "KB Think",
+      "date": "2026-11-30T23:03:47+00:00"
+    },
+    {
+      "title": "5개월 연속 하락한 달러-원…연말 수급지형 뒤흔들 요인은 |",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZOWtzSDB4Y2tZVkdXdDlseGx0bWU4cWFEc0hzY2hmb2tWbG5LUWk3c1RJaXNlVVhKUGxxbEpoZ2RSeV85V3BjTDlkdW9CR2tKSVZXeFIxRWNXMlJ5S2J1RzVGSXR4VzU4bW01eUxrOE5WNnhS?oc=5",
+      "summary": "5개월 연속 하락한 달러-원…연말 수급지형 뒤흔들 요인은 | 연합인포맥스",
+      "source": "연합인포맥스",
+      "date": "2026-12-01T01:48:19+00:00"
+    },
+    {
+      "title": "원·달러 환율, 1.3원 오른 1326.1원 마감",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JN3hrSjQ4Zzc1bjFiVUExY3RlZFg0MXBMbnhOQ3JaOUE2WS15N2E0UFpfcFdxYnNqUmQ2a3p1eUVwSld2aHhxVUp6ZTYyTUpPS0paaTNlWG96cHMwZ21xYVVld09nckZteHFVYjFWVW1rdkFhU1B1b9IBeEFVX3lxTE5JN3hrSjQ4Zzc1bjFiVUExY3RlZFg0MXBMbnhOQ3JaOUE2WS15N2E0UFpfcFdxYnNqUmQ2a3p1eUVwSld2aHhxVUp6ZTYyTUpPS0paaTNlWG96cHMwZ21xYVVld09nckZteHFVYjFWVW1rdkFhU1B1bw?oc=5",
+      "summary": "원·달러 환율, 1.3원 오른 1326.1원 마감 뉴시스",
+      "source": "뉴시스",
+      "date": "2026-12-01T06:43:50+00:00"
+    },
+    {
+      "title": "AI 관련주 저가매수 유입에 증시 상승⋯\"1320원 저점 테스트\" [환율전망]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BSVJsMU9WZ1B2cE43OUtKb1ZsYkh4Smc5N3ZfOUUxT29uOXZJTkFNUzBvNVV6dkQzT3o5ajd5MHptVVZWendwZmFrcVpSYjFSV29aUA?oc=5",
+      "summary": "AI 관련주 저가매수 유입에 증시 상승⋯\"1320원 저점 테스트\" [환율전망] 이투데이",
+      "source": "이투데이",
+      "date": "2026-11-30T23:04:00+00:00"
+    },
+    {
+      "title": "\"기업 외화예금 증가…원·달러 환율 추가 하락 가능성\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNmxyOHVYZHRmTVoxbzNneEZ3dXFRcTRGQTljMUIwNThYbnF2eGdlN0JIdnhsdGt3bXJKMWMxQTZqTUx1bWhIWFB5MFdPYlhOQ3FCTlNvdGxNLWR6N1E?oc=5",
+      "summary": "\"기업 외화예금 증가…원·달러 환율 추가 하락 가능성\" 뉴스투데이",
+      "source": "뉴스투데이",
+      "date": "2026-12-01T00:36:00+00:00"
+    },
+    {
+      "title": "일본 엔화, 19년 만에 가장 싸졌다…100엔당 820원대",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcGgxX2d2NktHeFE3STNDYXBIS19mLUlwOFlnX2hDbENXYTRFbHI4U1pQMWlCcmF1UDZNT3FwUWZZRS1yYnJZZ0xNNl9qOWR2NExDUnppYlRudlFCWnIyT2xFQWNGMzd1bEFpNXFWRnQ3LUJtbGNLUDlMSE9CZVVjVw?oc=5",
+      "summary": "일본 엔화, 19년 만에 가장 싸졌다…100엔당 820원대 이데일리",
+      "source": "이데일리",
+      "date": "2026-12-01T06:24:08+00:00"
+    },
+    {
+      "title": "11분기만에 최저…4분기 환율 '1330원대 안착', 남은 변수는",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzNFFnY3RRXzdMWm5YTFFJWVR5SGJ3OWtnb2NBbVJpWXh5SWZvc3VvQVdpT1RnTVR4b053YVNJZ1NMaVE5eHo5N0NVR0htY2pRa1hDRVlKeG5fZ0UzUWtKYw?oc=5",
+      "summary": "11분기만에 최저…4분기 환율 '1330원대 안착', 남은 변수는 아시아경제",
+      "source": "아시아경제",
+      "date": "2026-12-01T02:40:46+00:00"
+    },
+    {
+      "title": "하나증권 “반도체株 내년 1분기까지 반등…코스피 상단 8500”",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4VF9JQ1NKVjZJQjZ2OVVXVGlacTJRN2VqdUpROEh5ZWt4SXRxNkNab2hDTXVsM01jZFN0TEJVY1BYMnJrTURVblg2Szd2QQ?oc=5",
+      "summary": "하나증권 “반도체株 내년 1분기까지 반등…코스피 상단 8500” 전자신문",
+      "source": "전자신문",
+      "date": "2026-12-01T04:38:41+00:00"
+    },
+    {
+      "title": "美 기술주 랠리에 환율 하락 압력…달러 저가매수 변수[외환브리핑]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQUF6RGVpTTEwVlRUWlhMcy1ZNzVLR3ZXOE9tNEFfV3hpemYtS09VbUotamRKSGtXWGRLeG9VRTRGd3JZMEZUV0hLczVtQlo1SndSZjRsTWFnM2VVUGNia3BtQWh2aThrS3h0Q3hwaDhBOHdfSFZ6Nkd2cThzSFNVTQ?oc=5",
+      "summary": "美 기술주 랠리에 환율 하락 압력…달러 저가매수 변수[외환브리핑] 이데일리",
+      "source": "이데일리",
+      "date": "2026-11-30T23:04:04+00:00"
+    }
+  ]
+}
