@@ -1,0 +1,26 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-02T20:16:57.183904+00:00",
+  "window_hours": 24,
+  "count": 2,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdWqTuuqY7RSw7sFdd9p'})"
+  },
+  "articles": [
+    {
+      "title": "AI 트레이드 복귀에 달러 강세⋯\"1330원 상회할 것\" [환율전망]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tUzhZM21UOWFpVDFIcmQ1OHVLRjNFWHFGOFA1dklUaENDLW5zWmlkQXFwbFdvenBWQjZzMDNrczVSTFRsUHlVZkJwNWJvSkNSM1FVSg?oc=5",
+      "summary": "AI 트레이드 복귀에 달러 강세⋯\"1330원 상회할 것\" [환율전망] 이투데이",
+      "source": "이투데이",
+      "date": "2026-12-01T23:34:00+00:00"
+    },
+    {
+      "title": "원·달러 환율, 9.7원 오른 1335.8원",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLTdUdGVwTm03bTA1VFV1RUE1VjhkTHlSNGVnLWdXdVgxMUVKWUpObW5OTGZ0SlRYc2FySjZEM283OXQ4dHZENlRONXlCYVFZSGt2R2x4SHJHVFlNcHk1blFiUDhSTTVNamNMTlNtbnJRVF8zeGhvd2lvRnhsUm9ITmNLZXhOUdIBmgFBVV95cUxNTjRIQVd6LWF4eV9XWVdvdmh0aGZqTjItbHI2MWNCT1ItTUxJUGFoaFFDYUhUbDQ5UnB5OWVDdzVZRUt1V1RKcExySTlBZVIyTkwwSWFvWDdNdk1xTHJGZ0Z3b29DaUs2MG9XVDV2WU5HdTQzaUtuM1pWUXA3NEZnbnMwOXdHUUNDZl9KOGZ0VzV6Y25NWlBoWmJB?oc=5",
+      "summary": "원·달러 환율, 9.7원 오른 1335.8원 Chosunbiz",
+      "source": "Chosunbiz",
+      "date": "2026-12-02T00:31:00+00:00"
+    }
+  ]
+}

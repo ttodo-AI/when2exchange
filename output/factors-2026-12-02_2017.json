@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-12-02T20:17:51.931440+00:00",
+  "card_title": "미 고용 하루 앞 강달러에도 선방",
+  "tldr": [
+    "원/달러 환율은 어제보다 내린 1,327원 수준에서 움직이고 있어요.",
+    "미국 연준의 긴축 우려로 달러가 강세를 나타냈지만 국내 증시에서 외국인이 주식을 대거 사들이며 상승 압력을 막아냈어요.",
+    "내일 발표될 미국 11월 고용보고서 결과에 따라 연준의 금리 방향과 환율 흐름이 다시 크게 요동칠 수 있어요."
+  ],
+  "overall_why": "미국 연방준비제도(Fed)의 추가 금리 인상 우려로 미국 국채금리가 오르고 달러화가 강세를 보였으나, **국내 증시 외국인의 대규모 주식 매수세**가 유입되며 환율을 끌어내렸다. 여기에 기업 외화예금 증가 등 수급 호재가 더해지며 환율은 **글로벌 강달러 속에서도 소폭 내린 1,327원**에서 안정적인 흐름을 유지했다.",
+  "factors": [
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 5,
+      "impact_reason": "글로벌 외환시장에서 달러화 강세를 자극한 근본적인 통화정책 요인으로 작용했기 때문",
+      "headline": "연준의 추가 금리 인상 우려가 미국 국채금리를 밀어 올렸다",
+      "bullets": [
+        "미국 국채금리가 5% 수준으로 치솟고 유가까지 뛰면서 연방준비제도(Fed)가 추가로 기준금리를 올릴 수 있다는 경계감이 되살아났다.",
+        "물가 압력으로 인해 미국 금리가 더 오를 수 있다는 관측이 퍼지며 미국 달러화에 직접적인 상승 압력을 가했다."
+      ],
+      "sources": [
+        {
+          "title": "[외환] 美 빅스텝 우려 속에 1,320원대 후반…달러-엔 160엔 돌파 |",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaT3p4VkRXTUJNaEM5cFpEZnVnWlBkZWpOZnRnMWFWMFFXUHM5eGRFNmpoYXBFOEJVcmdtWWNWQXhKNzlEd1B4UjVvdGtMdzJVYmRaOTlVT1VSRjcxNlFCVVR0d3RvTk8tZGZlZU83LTlmN1Y3?oc=5"
+        },
+        {
+          "title": "국채금리 5퍼센트에 유가 급등까지, 연준 다음 주 금리 인상 기정사실화",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kZzFPcTVNNV9NaUUyTkdKMDZaNXo3WVllRmt6OVpQbFZsMHJsa3J2cExrVDlFQnVEUHhpcDVHVFZ1bUZDRi1GVDAwRFpRd3ZiVTJ3?oc=5"
+        },
+        {
+          "title": "[로드픽] 물가에 발 묶인 美 연준…AI 시장 흔들려도 금리 인상할까",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yczRpV0UtaDFXZS1LVlJJMGdGWDBFWkNNZEtLVHFXQ0MwRGp4aXVtTi0yY2wwTTZ4bjJqdy1TTC13cThnWHJFbDN3YTVNU0wtUHA3VllMOFoyZk1CSWFKZjdrd1g2QU9iaGtIdkhDWdIBb0FVX3lxTE1yczRpV0UtaDFXZS1LVlJJMGdGWDBFWkNNZEtLVHFXQ0MwRGp4aXVtTi0yY2wwTTZ4bjJqdy1TTC13cThnWHJFbDN3YTVNU0wtUHA3VllMOFoyZk1CSWFKZjdrd1g2QU9iaGtIdkhDWQ?oc=5"
+        },
+        {
+          "title": "환율, 1320원대 초중반으로 하락…국내 증시 반등에 강달러 압력 상쇄",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CemxzR0o5akQtVDhhVDQ3WDJNd0pReFl6QUExTG9MdFYzd0NXNl85N1VERlVEQXFqaXBLdTZXc3ZqU1paRmNQcE4zeDZlNGMyaDN4STk0OVNQUldkcUE?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 4,
+      "impact_reason": "주요국 통화 대비 달러화 가치 전반이 크게 뛰면서 환율 상승 압력을 키웠기 때문",
+      "headline": "달러·엔 환율이 160엔을 돌파하는 등 글로벌 달러 강세가 이어졌다",
+      "bullets": [
+        "달러화가 주요국 통화 대비 일제히 강세를 보이면서 달러·엔 환율이 160엔을 돌파하는 등 엔화 가치가 크게 떨어졌다.",
+        "글로벌 강달러 기조에도 원/달러 환율은 전일 대비 내린 현재 1,327원 1,320원대 중반에서 안정적인 흐름을 유지했다."
+      ],
+      "sources": [
+        {
+          "title": "[외환] 美 빅스텝 우려 속에 1,320원대 후반…달러-엔 160엔 돌파 |",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaT3p4VkRXTUJNaEM5cFpEZnVnWlBkZWpOZnRnMWFWMFFXUHM5eGRFNmpoYXBFOEJVcmdtWWNWQXhKNzlEd1B4UjVvdGtMdzJVYmRaOTlVT1VSRjcxNlFCVVR0d3RvTk8tZGZlZU83LTlmN1Y3?oc=5"
+        },
+        {
+          "title": "달러 강세에도 원/달러 환율 보합권…원/엔 또 최저치",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1b0xIYlp3YnBfdmFhN2NoeXV4bzR1N0dCOWNHOGJldW1EbjlkR3dfQzhwZ0hPTTRFdWM5MnBmLWd1YlBkUkc5QW1NVXUtQnAweXUxQ3BnTlZWT2PSAWBBVV95cUxQbWx2UVY0QWltbUs3ZFdINTlOQ0NkUV96aENhY3V0WHpkMkZwQzNLUDVkdUVJRHNIWl96RENNZnBGdk5mWHp1RldsYmtxUmsxMDZtOHBhWDJkaWpQdkh3cG8?oc=5"
+        },
+        {
+          "title": "원·달러 환율 1326.2원 보합 마감…엔화 약세에 원·엔 환율 19년 만에 최저",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5leXVxRDlTNm1XaVY0Q2lqZmpRbGNOZXVuS3dac29wcG5HNHowLXVwQ0dRa0hiVWtJRUU5enJ6LXFZRWMtV2tIVG03cTJUNTZGZ3VkVmRyaHREUnpta3NBTWNpY18?oc=5"
+        },
+        {
+          "title": "글로벌 달러 강세에도 원·달러 보합…원·엔 환율 19년 만에 최저 [김혜란의 FX]",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45U05pb01ya1FlcG85OWV1OC1GMDdYX0ZXZldUdjZTN3ExR2tFZGUzQlpwQlg2TEZpOHdnRW9DSUNUOXk5cXl0akFhXzM4QjI5MVHSAVNBVV95cUxQNkY1RXRRd1RQYmFKbmJ2T0VFb3hiVGQ4aExiWlJfdVBTLWZJU0w1V0V6RTNPcmVmWDB1VXQ2OTNkWTFvSEJaQW1hVFFqWGtpak9qMA?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "그 외 환율 이슈",
+      "emoji": "🔎",
+      "impact": 3,
+      "impact_reason": "강달러 속에서도 원화 가치가 밀리지 않고 소폭 하락할 수 있었던 핵심 수급 요인이었기 때문",
+      "headline": "국내 증시에서 외국인이 9천억 원대 주식을 사들이며 환율을 방어했다",
+      "bullets": [
+        "외국인 투자자가 코스피 시장에서 9,300억 원 이상 주식을 순매수하며 나흘 연속 매수 우위를 이어가 원화 가치를 뒷받침했다.",
+        "위험자산을 사들이려는 투자 심리가 살아나면서 글로벌 달러 강세로 인한 환율 상승 압력을 상당 부분 상쇄했다."
+      ],
+      "sources": [
+        {
+          "title": "[더나은미래 경제브리핑]사랑의 온도탑 불 켜졌다, 4대 금융 1000억 쾌척…‘코스피’ 외국인 9300억 순매수에 나흘째 강세, 5300문턱 도착",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OVWVYQWE3WHpxdi1TNjdNOHJNV2FQeVBpS2VWR2R2RTVXWUZqeUxQNmx0RVFXelh3TGRYYzBlVUNQb01ldnA4ODFjbllMZUNXdlE?oc=5"
+        },
+        {
+          "title": "코스피, 외국인 9300억 순매수에 나흘째 강세…5300선 문턱서 주춤",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94MkdIcE9PU0Q2Z1NMZ3J1dUlGdE1nQVhGYmstNXRQLTlOLWNwM0JIUEhzaHJiaE12RExqdzh4aUtNcDRrNURPTnBfTnI0ZFhlUXc?oc=5"
+        },
+        {
+          "title": "환율, 위험선호 회복에 1320원대…美 증시 반등에도 달러는 강세",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LWEtabmpNNHl0VnNGRHUzQ0hGYnpxcGp3eTB4b2R3NXBQRThGX3l2c3NCRWZoSlJ2TlFtTjB1UThCWWFhRkduY3Jod2p4RjM3R2I1TzYxYldNQdIBWEFVX3lxTE9CQVNVdWtNLWtSU2I0RDFfT2Y4OUNwN3Y5eGRoY1RoZzVtb3dHRThlWkZmaHUxQTkzUzNYRTducUdNY0ZMbFRIdXF3NFlfRWxFTDRJTTRycEU?oc=5"
+        },
+        {
+          "title": "코스피, 外人 '사자'에 나흘 연속↑…차익실현 매물에 5300선 안착은 실패",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14UlhrcEhCNDdFYUx6Z1BsbWdQRXdSM3l1RWZSODlaMFhFU2E1UWxVV1hJTUVLQlU2akRqYXZRSm11SG5lM1VnUGZ4OWx4aVFXWDJxdTJlRi03UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 경제·수출",
+      "emoji": "🏭",
+      "impact": 2,
+      "impact_reason": "수출 대금 유입과 예금 확대로 환율 상단을 누르는 보조적 하락 동력을 제공했기 때문",
+      "headline": "기업 외화예금 증가와 환율 하향 안정 전망이 지지력을 더했다",
+      "bullets": [
+        "기업들의 외화예금이 늘어나고 수출 호조의 온기가 이어지면서 원/달러 환율이 추가로 낮아질 수 있다는 기대가 형성됐다.",
+        "한국은행 관계자 등이 내년 환율의 하향 안정 가능성을 언급하면서 시장 참가자들의 환율 불안 심리를 가라앉혔다."
+      ],
+      "sources": [
+        {
+          "title": "강달러에도 1320원대 내려온 환율…원화 실질가치 코로나 이전보다 5.8% 낮아",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vMmUtQ29sYzVoN1R1ZmJrNk1IbXo3dzNJWDZvODk0bU4zQnRoY0d0Wnh0eDRRdDFERXYtdnYyS1VVNUtRYXp3WE42MFFncW16eGtWd3JFX0VNQdIBWEFVX3lxTE9USkN2SUpZTnM4cC1wN0FUdzdUaHd3OUtIM05SamYxcVBOYTdDNVE3VDVldjhBQzltdlVleDByNERqdHR3YVpwdUJFaVdyR0lISGVIV3plM0c?oc=5"
+        },
+        {
+          "title": "\"기업 외화예금 증가…원·달러 환율 추가 하락 가능성\"",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNmxyOHVYZHRmTVoxbzNneEZ3dXFRcTRGQTljMUIwNThYbnF2eGdlN0JIdnhsdGt3bXJKMWMxQTZqTUx1bWhIWFB5MFdPYlhOQ3FCTlNvdGxNLWR6N1E?oc=5"
+        },
+        {
+          "title": "[아주초대석] 윤경수 한은 수석이코노미스트 겸 경제연구원장 내년 환율 하향 안정 가능성 커…외국인 매도 셀 코리아로 보기 어려워",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tbzFqUGhsS2tEa1F6Q01pcUQyNlpfa3hQR1JCeGkwWWIzRkVXUVpIZkRIQzN5bTIxZnFnNlFpZzE2ck9ZZWs4TEg1aThiNWt5THdQQ1dCYWxCZ9IBWEFVX3lxTFByd05Md0FfWGdaazZQdlJxQWp5anNkOWctRFVmd05wcWg3bGV5YlV1dC13cnB0VmhqSndZaXRyUlhRenV1RlI1YXRIejVpdWk0cE45NmtoVTA?oc=5"
+        },
+        {
+          "title": "[아주초대석] 윤경수 한은 수석이코노미스트 겸 경제연구원장 반도체 호황 온기 결국 퍼질 것…네덜란드병과 거리 멀어",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XWkllbW1PdkZDenluRlN2dmY5R3J5VU9qM09aUDFnc2t0Wk51LVplU0xIN2lMc2Z2T0dDYXR3S3hDQ0dFbG5nMUZuMXJPM0VOWFcxWmNicjhPd9IBWEFVX3lxTE1HRFcxbzUwSk1NQXYyQ3QxU2NfT3k1RkJTRG1JdHlwLTdHN0N1X3RWdHl5M1BMdUF3dHFlbmlyR1J5Qmp1QlVyR210MUtfSHEzYjY3cGw5UjQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "high",
+  "heat_reason": "미국 11월 고용보고서 D-1",
+  "title_badge": "⚡ 오늘 주목",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": []
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}

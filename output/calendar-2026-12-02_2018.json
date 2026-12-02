@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-02T20:18:29.481126+00:00",
+  "today_kst": "2026-12-03",
+  "guide": "이번 주 금요일(4일) 발표되는 미국 11월 고용보고서와 다음 주 목요일(10일) 예정된 12월 FOMC 금리 결정이 환율의 최대 변수다. 미국 고용 지표가 견고해 연준의 추가 금리 인상 우려가 커지면 달러 강세로 환율이 상승 압력을 받을 수 있다. 달러 실수요자라면 지표 발표 전후 변동성에 대비해 분할 환전으로 대응하는 것이 안전하다.",
+  "events": [
+    {
+      "date": "2026-12-04",
+      "time": "22:30",
+      "name": "미국 11월 고용보고서(비농업 고용·실업률)",
+      "importance": 3,
+      "summary": "미국 노동시장 과열 지속 여부에 따라 연준의 긴축 기조가 갈려 달러화 방향을 결정짓는다.",
+      "why": "미국의 신규 고용과 실업률 지표는 연준의 통화정책 경로를 좌우해 달러화 가치와 환율에 즉각적인 영향을 미친다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "비농업 일자리 증가폭이 예상을 웃돌고 실업률이 낮게 유지될 경우",
+          "effect": "연준의 추가 금리 인상 기대가 확산되며 달러화 강세로 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "신규 고용이 둔화되고 실업률이 예상보다 상승할 경우",
+          "effect": "긴축 완화 기대감이 부각되며 달러화 약세로 원/달러 환율이 하락 압력을 받을 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "다음주 한국·미국 증시 주요 일정｜미국 고용보고서·한국 CPI·마벨·크레도 AI 반도체 실적 주목",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BR3otZ3llZEtDcTRyQlkzTWJIRE81bi01aTJTcUY0dVY5N2o4X0IxcDlYWWZWOVlEcWlucWZFSWh0aERHOWJsRTNlN0ZOQTdfb195bDhqWUFqdzZaclA1SU1CVUlaQjlKcU9mNWk4R0pXREx5RjdUMk5vYi1UZw?oc=5",
+          "snippet": "다음주 한국·미국 증시 주요 일정｜미국 고용보고서·한국 CPI·마벨·크레도 AI 반도체 실적 주목 네이버 프리미엄콘텐츠"
+        },
+        {
+          "title": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXRnT0xXN2c2MURtdGZ1LURXMGRHcnIxYnFtX2IzeGVBSW5ZRklnOWtnNEY0eXZjSF91NV9zYldHd2RJVGtoT2VOMGlYajdfZmVJcmJZOE1WNFEtV3ZEUlFiRklwcDlDR1k3Rk1hQllCaUI2QWVlbTBIZHdqMTJJVA?oc=5",
+          "snippet": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각 이데일리"
+        },
+        {
+          "title": "[한주간 주요 경제·암호화폐 일정] 美 신규 실업수당청구건수·실업률 外",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wcjB6Vko5VnN5Rm16MmJoajY3YnBSWGRqU1ZYSmYtR0QtRnVrVUpBNjdtVllKMV93RHVwVl9QaVJxLXJjWENuMERuQTNSUDlB?oc=5",
+          "snippet": "[한주간 주요 경제·암호화폐 일정] 美 신규 실업수당청구건수·실업률 外 블루밍비트"
+        },
+        {
+          "title": "이번 주 주요 일정: 젠슨 황 의회 청문회 출석, 엔비디아 GTC 워싱턴 및 AWS 개막, 미국 11월 비농업 고용지표 주목",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb2xOU1VZNXotUFF4VXJiOVhJVFdKemlhRG9nc1NER1JyTUp1WXNWcmVlR1daOG1DYTR2TDBEaEdUbWY2eW9Nd3k4WDNRRlF6SzM5OXdxMWx0RkVKdFFiWUI5SUotci0zaWZXQktmTEtSZmZfdWhSSzNCMVhiVkVKa3djMk9RVlFtbjhTUFRUdkFHQkNRNGtDUWRqdHJnaG9rV2ozUWtsLXU0UTV2b3hvWWhIS0tGdUdfMGJsYnBZSWhReTdzUlU2b2I3ODM2UlFQ?oc=5",
+          "snippet": "이번 주 주요 일정: 젠슨 황 의회 청문회 출석, 엔비디아 GTC 워싱턴 및 AWS 개막, 미국 11월 비농업 고용지표 주목 TradingKey"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "04:00",
+      "name": "미국 12월 FOMC 기준금리 결정",
+      "importance": 3,
+      "summary": "연준의 기준금리 결정과 점도표 공개로 글로벌 통화정책 경로가 재확인되며 환율 변동성이 커질 전망이다.",
+      "why": "연준의 기준금리 인상 여부와 향후 금리 전망치는 한미 금리차를 좌우해 외국인 자금 흐름과 원/달러 환율을 직접 흔든다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "추가 금리 인상을 단행하거나 매파적(긴축 지속) 점도표를 발표할 경우",
+          "effect": "한미 금리차 확대 우려와 달러화 강세가 심화되며 원/달러 환율이 급등할 수 있다."
+        },
+        {
+          "cond": "금리를 동결하거나 비둘기파적(완화 선호) 신호를 제시할 경우",
+          "effect": "긴축 장기화 우려가 해소되며 달러화가 조정을 받고 원/달러 환율이 하락할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "금값, 11월 낙폭 10년 만에 최대…美 금리인상 앞두고 약세",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajNubEtVTUx0OExlbzJfX1BkQ2c1SW5TN2x2dDI5LTViNVhaM2tsLUJRR0RMVTF1VWRFYkswWS1QWmxSS0F4eFR5MmVCTE9vZjlNRFpYTllQNmIzMmYyeFJJaklON0p1cEw4elFoLUVXT2g0dmF2NVcyNmp4a3Y3VA?oc=5",
+          "snippet": "금값, 11월 낙폭 10년 만에 최대…美 금리인상 앞두고 약세 m.edaily.co.kr"
+        },
+        {
+          "title": "[크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVTB4UDg0YzdCUDdDNnJpZHZMVnlRbGhabV9RRzBXX3VWNjl5ZmVJTHZQSTVQNGdTdGR6cTlLUUtmY0RLekpLTUFDcTBlOUtFZ2hZR3l3?oc=5",
+          "snippet": "[크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까 지디넷코리아"
+        }
+      ]
+    }
+  ]
+}
