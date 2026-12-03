@@ -1,153 +1,161 @@
 {
-  "generated_at": "2026-12-03T11:01:29.651797+00:00",
-  "asof": "2026-12-03 20:01 KST",
+  "generated_at": "2026-12-03T23:57:04.716992+00:00",
+  "asof": "2026-12-04 08:55 KST",
   "stale_days": 0,
-  "card_title": "미 고용 하루 앞 강달러에도 선방",
-  "overall_why": "미국 연방준비제도(Fed)의 추가 금리 인상 우려로 미국 국채금리가 오르고 달러화가 강세를 보였으나, **국내 증시 외국인의 대규모 주식 매수세**가 유입되며 환율을 끌어내렸다. 여기에 기업 외화예금 증가 등 수급 호재가 더해지며 환율은 **글로벌 강달러 속에서도 소폭 내린 1,327원**에서 안정적인 흐름을 유지했다.",
+  "card_title": "수출 달러 쏟아지며 원화 선방",
+  "overall_why": "오늘 밤 발표되는 미국 고용 지표를 앞두고 달러화 지수가 21개월 만에 최고 수준으로 오르는 등 글로벌 강달러 기조가 유지됐다. 하지만 국내 외환시장에서는 **수출 호조에 따른 기업들의 달러 매도 물량**이 집중적으로 쏟아지며 환율을 2년 2개월 만의 최저 수준으로 끌어내렸다. 엔화가 달러당 160엔을 넘어서며 아시아 통화가 전반적인 약세 압력을 받는 상황 속에서도 국내 수급 우위가 원화의 **독자적인 선방 흐름**을 지지했다.",
   "tldr": [
-    "원/달러 환율은 어제보다 내린 1,327원 수준에서 움직이고 있어요.",
-    "미국 연준의 긴축 우려로 달러가 강세를 나타냈지만 국내 증시에서 외국인이 주식을 대거 사들이며 상승 압력을 막아냈어요.",
-    "내일 발표될 미국 11월 고용보고서 결과에 따라 연준의 금리 방향과 환율 흐름이 다시 크게 요동칠 수 있어요."
+    "원/달러 환율은 어제보다 내린 현재 1,318원으로 2년 2개월 만에 가장 낮은 수준을 보였어요.",
+    "미국 달러화가 전 세계적으로 강세를 이어갔지만, 국내 수출기업들이 쌓아둔 달러를 원화로 바꾸는 매도 물량이 쏟아지며 환율을 끌어내렸어요.",
+    "오늘 밤 미국 11월 고용보고서가 발표되면 미국의 금리 인하 경로에 대한 기대가 달라지며 시장이 크게 반응할 수 있어요."
   ],
   "heat": "high",
   "title_badge": "⚡ 오늘 주목",
   "factors": [
     {
-      "name": "미국 통화정책",
-      "emoji": "🇺🇸",
+      "name": "한국 경제·수출",
+      "emoji": "🏭",
       "impact": 5,
-      "impact_reason": "글로벌 외환시장에서 달러화 강세를 자극한 근본적인 통화정책 요인으로 작용했기 때문",
-      "headline": "연준의 추가 금리 인상 우려가 미국 국채금리를 밀어 올렸다",
+      "impact_reason": "사상 최대 수출 실적과 기업들의 대규모 달러 매도 물량이 환율 하락을 이끈 1순위 동인이다.",
+      "headline": "반도체 등 사상 최대 수출에 기업들의 달러 매도 물량이 대거 쏟아졌다",
       "bullets": [
-        "미국 국채금리가 5% 수준으로 치솟고 유가까지 뛰면서 연방준비제도(Fed)가 추가로 기준금리를 올릴 수 있다는 경계감이 되살아났다.",
-        "물가 압력으로 인해 미국 금리가 더 오를 수 있다는 관측이 퍼지며 미국 달러화에 직접적인 상승 압력을 가했다."
+        "수출 호조로 벌어들인 달러가 국내 시장에 풍부하게 공급되며 기업들이 달러를 팔고 원화를 사들이는 주문이 집중됐다.",
+        "쏟아진 달러 매도 물량에 힘입어 원/달러 환율은 장중 1,318원대까지 밀리며 2년 2개월 만에 가장 낮은 수준을 기록했다."
       ],
       "sources": [
         {
-          "title": "[외환] 美 빅스텝 우려 속에 1,320원대 후반…달러-엔 160엔 돌파 |",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaT3p4VkRXTUJNaEM5cFpEZnVnWlBkZWpOZnRnMWFWMFFXUHM5eGRFNmpoYXBFOEJVcmdtWWNWQXhKNzlEd1B4UjVvdGtMdzJVYmRaOTlVT1VSRjcxNlFCVVR0d3RvTk8tZGZlZU83LTlmN1Y3?oc=5"
+          "title": "사상 최대 수출 풍부한 달러... 환율 2년 2개월 만에 장중 1310원대",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjhvV2cxV0Y3NEVxNlZ4YWZuOUlRQjF6RG1fVmZHWHp6WUNfOGxfd1BxdHBXRnBtbjdTNkR5OFBZTXpMT1VXcEVtOVg3Nmc2c0dfN0hva1U1M2wwRDVfS242cTBRWFc4X1dTM1ZzU0RnNm1iTGNBN0JrWDFkVDdFOENSSjc?oc=5"
         },
         {
-          "title": "국채금리 5퍼센트에 유가 급등까지, 연준 다음 주 금리 인상 기정사실화",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kZzFPcTVNNV9NaUUyTkdKMDZaNXo3WVllRmt6OVpQbFZsMHJsa3J2cExrVDlFQnVEUHhpcDVHVFZ1bUZDRi1GVDAwRFpRd3ZiVTJ3?oc=5"
+          "title": "[외환] 원·달러 장중 1318.5원…수출 달러 매도 몰려",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMkkzWXhleGVOalJrYTVBVExpWmdKV3E4QnBJS2M5MHAzQVJsNDRFTjh1Q0FqTDlodnVuVXZiQXZnOVhKcTdpOVYtWkltZUpwNU5kNE9KSHZJM09Nc3F0SVFaWEJaWG8?oc=5"
         },
         {
-          "title": "[로드픽] 물가에 발 묶인 美 연준…AI 시장 흔들려도 금리 인상할까",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yczRpV0UtaDFXZS1LVlJJMGdGWDBFWkNNZEtLVHFXQ0MwRGp4aXVtTi0yY2wwTTZ4bjJqdy1TTC13cThnWHJFbDN3YTVNU0wtUHA3VllMOFoyZk1CSWFKZjdrd1g2QU9iaGtIdkhDWdIBb0FVX3lxTE1yczRpV0UtaDFXZS1LVlJJMGdGWDBFWkNNZEtLVHFXQ0MwRGp4aXVtTi0yY2wwTTZ4bjJqdy1TTC13cThnWHJFbDN3YTVNU0wtUHA3VllMOFoyZk1CSWFKZjdrd1g2QU9iaGtIdkhDWQ?oc=5"
+          "title": "강달러에도 반도체 네고…환율 연저점 또 낮추나[외환브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakVXWEp1eWtjWDNMVXBuejA1ZnloX0tsMkNuWF9URkoyZWg3NzdsU3JZMzB4b1FzTE5iei0tVkVMcXN5bF9ZZGhtX3JLeDdsejNUS2dWajZLdVJQcFd5YUNESF9acDlMTUFMdHkyWDBnQ0xZVHlRT2d1dld1RjlHbw?oc=5"
         },
         {
-          "title": "환율, 1320원대 초중반으로 하락…국내 증시 반등에 강달러 압력 상쇄",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CemxzR0o5akQtVDhhVDQ3WDJNd0pReFl6QUExTG9MdFYzd0NXNl85N1VERlVEQXFqaXBLdTZXc3ZqU1paRmNQcE4zeDZlNGMyaDN4STk0OVNQUldkcUE?oc=5"
+          "title": "달러·원 환율 1321.3원 '26개월만 최저'…수출기업 달러 매도(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Zb3otaUtFX3V1cFFSb3Q1MVpQMndmcnd2UV9GTnhuRzRILXZSQWdLemJlVzNXRHBwQmc3T1NBOEt5OTJpOHdxQUhIdDhUTnBzemE3Zm1LSHp2VDNGN2NR?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "미국 경제지표",
+      "emoji": "📊",
+      "impact": 4,
+      "impact_reason": "오늘 밤 발표되는 미국 고용보고서가 미국 중앙은행의 차기 금리 결정을 가를 최대 분수령이다.",
+      "headline": "오늘 밤 발표될 미국 11월 고용보고서를 앞두고 경계감이 극대화됐다",
+      "bullets": [
+        "미국 주간 실업수당 청구 건수가 57년 만에 최저 수준으로 떨어지며 미국의 견고한 일자리 여건이 재확인됐다.",
+        "투자자들은 연준의 12월 금리 결정을 앞두고 오늘 밤 공개될 11월 비농업 고용과 임금 상승률 숫자에 촉각을 곤두세우고 있다."
+      ],
+      "sources": [
+        {
+          "title": "[채권/외환] 미 국채 수익률 고용보고서 앞두고 보합권…달러 21개월 만에 최고",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82MG9TS0czTTROS2VWSUFwaFllT0ktNURSMFh5bmNLSE9yNUc4U2xOVDM3cWpzZlMxckRLYzB6MEwzWEFaTktOc3VRaHVJMkdub0xkaEd6ZXFZQ3Vr?oc=5"
+        },
+        {
+          "title": "미국 고용지표 11월분 내일 밤 발표, 연준 인상 직전 마지막 숫자… 저는 일자리보다 임금 상승률을 먼저 봅니다",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0VuRFJlY2tYM1h0WlY0WlFPb2RURWdzbEdFTG1wNlpEc2o3cWpQNEFEZ1BHQW9jeTg4aExGcHlMYTh3MWx5cFVTeUJjQW0xSVFScTdUWHBBT2JMeFY2bTcydC1KNXh0MmlnZWpUOFRZMklscUpob3dULUg2aWcwaEtWRm9lcUE1d2pMVjV1MzBBNlBp?oc=5"
+        },
+        {
+          "title": "美 실업수당 청구 57년 만에 최저…강한 미국 경제가 부른 '고금리 역설'",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WcDFxaG40Rk9vY2tqTnRGY1A1WFNMOWpfZld5c0h4SjlWZzhuRGNBRmxSY2Q2Vmk2OGM4SlozT1AxRXhJdTdwaDZmb1pmc3hueXNNVlMwRDVRTGFYZ0F0X3g2R2FjWUk?oc=5"
+        },
+        {
+          "title": "오늘의 외환시장: 주요 경제지표 발표 앞두고 미 달러화 21개월 만에 최고치 경신",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa3BvNm05VkJQUEhIYTZFRnRrT3NSa1RKV3VpNDh1WlY0ZmZOelR5NDJMcnQ5QXhaeS1DLTlXVnB5d3hYeUl0U0NjQ2NXbnV5alpTbFktUlJkbHQ0TjBabUZOMG9xcFMxS2hXR3NEYTVQYmRMQlRUdmJkVGpQV3lIckxUUTJ3MXBXNkxPOFNjUDFQdDNvNjhHSGg2UVdHVmlaNHBWbUdUdEUxMHB3R3Y0aHFCSjFDeUllY3U5Z1k5VkhWRk0wbzVKRnRTWDlhN1dZWVpmbkhHRzBFbm5k?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "아시아 통화 동조",
+      "emoji": "🌏",
+      "impact": 3,
+      "impact_reason": "엔화가 달러당 160엔대로 추락하며 원/엔 환율이 급락했으나 원화는 엔화 약세에 휩쓸리지 않았다.",
+      "headline": "엔화가 달러당 160엔을 돌파했으나 원화는 독자적인 강세 흐름을 보였다",
+      "bullets": [
+        "달러 대비 엔화 가치가 크게 떨어져 달러-엔 환율이 160엔을 넘어서자 원/엔 재정환율이 100엔당 820원대로 밀려 19년 만의 최저치를 경신했다.",
+        "원화가 과거처럼 엔화 약세에 동조하지 않고 국내 수급 요인에 힘입어 차별화된 흐름을 나타냈다."
+      ],
+      "sources": [
+        {
+          "title": "환시｜달러·엔 161엔 돌파…원·엔 환율 19년 만에 최저",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JYkJyb3gxNFEtM19KSExZczFnaUx2MlZBMUNYem85dmppRlQ1V1h3Y2NaMEt6a0pKdnRZZkxrLVZfRjJzZE9NcHFwLVJNQjhYTjd5Z2UySnQweHFaNzVnUmpDRzdiUEo5REE?oc=5"
+        },
+        {
+          "title": "100엔당 820원, 엔화 19년 만에 최저",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa09UVUZZV1pWNmZIRkF6Y3h2YnlHQ2M4azhKSVV0Z0hBM0t4d2QxQ3JsNDFlQjNBNi1VSnhMUS1kZGJDeUVGV2pHUWNMTVIyVEY5aFRHOHNpUEI1Tk1XUnlmMV9aSHhJVzZjR0t3MVI3ekpyQ2Z6Ni1lZ2dPRXlSQXkzT09HQzV3bDg4a0xn?oc=5"
+        },
+        {
+          "title": "‘원화 강세’…달러 대비 26개월만에 최고, 원·엔 환율 19년만에 최저",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCblNDRTY3MG1CRlhSWG5adlJET1NDbDRweVpwbkRtNDlRLXJtZU1CZGtmM2pfTlhabVMxNFZOVXpqSHpxTTQyVl9zLWFtVXJ4Tk9PRmxxbkdmYWhtdkFDNU9iVjdaVlNHVzhoVg?oc=5"
+        },
+        {
+          "title": "19년 만에 최저 엔·원 환율…iM證 “800원 위협, 원·달러는 내년 1200원대”",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSHNwYktGUnRETDdaTS04cHJxeENmY0NyUWxvaVlNbEFxVUJ3czY4UDRiMDNMbkRYUjAtQS0yRFZqZE5LeGdXbDdmRkppdTc2OEtJNktUVXRvOE1XY3V1Vy1IVTRqS2FaTVUwanRfZFRITmRRWmdlRGFLZ2lYbkgweFJFSk9rTWZ30gGcAUFVX3lxTE1hb2xZaVRTV1pTZWFZdFRwUUo3cm1oYTNkZ19FV1FHMmZ2Y3d4NlhOZ1YzNUpPMU5jWEhoMEptbzItOXBIU2lZZ1B3R3EzNkRnTHZCTXNpMWsxX3pVRFo5RlJiWl9oNkNzVFFxRVFrYVFTWTFJNlBwdmhOQno0TmYzZXRZaUhrNFFBbU1hSnYyQS1lN2FxZHZBUFluUQ?oc=5"
+        },
+        {
+          "title": "\"매크로 안 봐요\"…수급장이 만든 달라진 환시 풍경",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xOTNmNnc1WFBCTVdHLUoxOGZ2TmlkamxWRW9JUE11YnBxNXJMb3JvSkdDSEZ6MDNXSTVGQ0kxbXJ1T0VoeGJGTWIzc3ByTlJGUWszd1gzQTlmLVFIUkNLekZyejNGUmhVUDNOMWI5bzVyQQ?oc=5"
         }
       ]
     },
     {
       "name": "달러 강세(달러인덱스)",
       "emoji": "💵",
-      "impact": 4,
-      "impact_reason": "주요국 통화 대비 달러화 가치 전반이 크게 뛰면서 환율 상승 압력을 키웠기 때문",
-      "headline": "달러·엔 환율이 160엔을 돌파하는 등 글로벌 달러 강세가 이어졌다",
-      "bullets": [
-        "달러화가 주요국 통화 대비 일제히 강세를 보이면서 달러·엔 환율이 160엔을 돌파하는 등 엔화 가치가 크게 떨어졌다.",
-        "글로벌 강달러 기조에도 원/달러 환율은 전일 대비 내린 현재 1,327원 1,320원대 중반에서 안정적인 흐름을 유지했다."
-      ],
-      "sources": [
-        {
-          "title": "[외환] 美 빅스텝 우려 속에 1,320원대 후반…달러-엔 160엔 돌파 |",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaT3p4VkRXTUJNaEM5cFpEZnVnWlBkZWpOZnRnMWFWMFFXUHM5eGRFNmpoYXBFOEJVcmdtWWNWQXhKNzlEd1B4UjVvdGtMdzJVYmRaOTlVT1VSRjcxNlFCVVR0d3RvTk8tZGZlZU83LTlmN1Y3?oc=5"
-        },
-        {
-          "title": "달러 강세에도 원/달러 환율 보합권…원/엔 또 최저치",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1b0xIYlp3YnBfdmFhN2NoeXV4bzR1N0dCOWNHOGJldW1EbjlkR3dfQzhwZ0hPTTRFdWM5MnBmLWd1YlBkUkc5QW1NVXUtQnAweXUxQ3BnTlZWT2PSAWBBVV95cUxQbWx2UVY0QWltbUs3ZFdINTlOQ0NkUV96aENhY3V0WHpkMkZwQzNLUDVkdUVJRHNIWl96RENNZnBGdk5mWHp1RldsYmtxUmsxMDZtOHBhWDJkaWpQdkh3cG8?oc=5"
-        },
-        {
-          "title": "원·달러 환율 1326.2원 보합 마감…엔화 약세에 원·엔 환율 19년 만에 최저",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5leXVxRDlTNm1XaVY0Q2lqZmpRbGNOZXVuS3dac29wcG5HNHowLXVwQ0dRa0hiVWtJRUU5enJ6LXFZRWMtV2tIVG03cTJUNTZGZ3VkVmRyaHREUnpta3NBTWNpY18?oc=5"
-        },
-        {
-          "title": "글로벌 달러 강세에도 원·달러 보합…원·엔 환율 19년 만에 최저 [김혜란의 FX]",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45U05pb01ya1FlcG85OWV1OC1GMDdYX0ZXZldUdjZTN3ExR2tFZGUzQlpwQlg2TEZpOHdnRW9DSUNUOXk5cXl0akFhXzM4QjI5MVHSAVNBVV95cUxQNkY1RXRRd1RQYmFKbmJ2T0VFb3hiVGQ4aExiWlJfdVBTLWZJU0w1V0V6RTNPcmVmWDB1VXQ2OTNkWTFvSEJaQW1hVFFqWGtpak9qMA?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "그 외 환율 이슈",
-      "emoji": "🔎",
-      "impact": 3,
-      "impact_reason": "강달러 속에서도 원화 가치가 밀리지 않고 소폭 하락할 수 있었던 핵심 수급 요인이었기 때문",
-      "headline": "국내 증시에서 외국인이 9천억 원대 주식을 사들이며 환율을 방어했다",
-      "bullets": [
-        "외국인 투자자가 코스피 시장에서 9,300억 원 이상 주식을 순매수하며 나흘 연속 매수 우위를 이어가 원화 가치를 뒷받침했다.",
-        "위험자산을 사들이려는 투자 심리가 살아나면서 글로벌 달러 강세로 인한 환율 상승 압력을 상당 부분 상쇄했다."
-      ],
-      "sources": [
-        {
-          "title": "[더나은미래 경제브리핑]사랑의 온도탑 불 켜졌다, 4대 금융 1000억 쾌척…‘코스피’ 외국인 9300억 순매수에 나흘째 강세, 5300문턱 도착",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OVWVYQWE3WHpxdi1TNjdNOHJNV2FQeVBpS2VWR2R2RTVXWUZqeUxQNmx0RVFXelh3TGRYYzBlVUNQb01ldnA4ODFjbllMZUNXdlE?oc=5"
-        },
-        {
-          "title": "코스피, 외국인 9300억 순매수에 나흘째 강세…5300선 문턱서 주춤",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94MkdIcE9PU0Q2Z1NMZ3J1dUlGdE1nQVhGYmstNXRQLTlOLWNwM0JIUEhzaHJiaE12RExqdzh4aUtNcDRrNURPTnBfTnI0ZFhlUXc?oc=5"
-        },
-        {
-          "title": "환율, 위험선호 회복에 1320원대…美 증시 반등에도 달러는 강세",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LWEtabmpNNHl0VnNGRHUzQ0hGYnpxcGp3eTB4b2R3NXBQRThGX3l2c3NCRWZoSlJ2TlFtTjB1UThCWWFhRkduY3Jod2p4RjM3R2I1TzYxYldNQdIBWEFVX3lxTE9CQVNVdWtNLWtSU2I0RDFfT2Y4OUNwN3Y5eGRoY1RoZzVtb3dHRThlWkZmaHUxQTkzUzNYRTducUdNY0ZMbFRIdXF3NFlfRWxFTDRJTTRycEU?oc=5"
-        },
-        {
-          "title": "코스피, 外人 '사자'에 나흘 연속↑…차익실현 매물에 5300선 안착은 실패",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14UlhrcEhCNDdFYUx6Z1BsbWdQRXdSM3l1RWZSODlaMFhFU2E1UWxVV1hJTUVLQlU2akRqYXZRSm11SG5lM1VnUGZ4OWx4aVFXWDJxdTJlRi03UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "한국 경제·수출",
-      "emoji": "🏭",
       "impact": 2,
-      "impact_reason": "수출 대금 유입과 예금 확대로 환율 상단을 누르는 보조적 하락 동력을 제공했기 때문",
-      "headline": "기업 외화예금 증가와 환율 하향 안정 전망이 지지력을 더했다",
+      "impact_reason": "글로벌 달러화 가치가 21개월 만에 최고치로 치솟았으나 국내 수급 압력에 가로막혔다.",
+      "headline": "미국 달러화가 21개월 만에 최고 수준을 나타냈으나 원/달러를 밀어 올리지 못했다",
       "bullets": [
-        "기업들의 외화예금이 늘어나고 수출 호조의 온기가 이어지면서 원/달러 환율이 추가로 낮아질 수 있다는 기대가 형성됐다.",
-        "한국은행 관계자 등이 내년 환율의 하향 안정 가능성을 언급하면서 시장 참가자들의 환율 불안 심리를 가라앉혔다."
+        "미국의 탄탄한 경제 상황에 힘입어 주요국 통화 대비 달러 가치를 나타내는 달러화 지수가 21개월 만의 최고치 부근에 도달했다.",
+        "글로벌 강달러 흐름에도 불구하고 국내 외환시장에 출회된 수출업체들의 매도 압력이 더 강하게 작용하며 환율 상승이 제한됐다."
       ],
       "sources": [
         {
-          "title": "강달러에도 1320원대 내려온 환율…원화 실질가치 코로나 이전보다 5.8% 낮아",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vMmUtQ29sYzVoN1R1ZmJrNk1IbXo3dzNJWDZvODk0bU4zQnRoY0d0Wnh0eDRRdDFERXYtdnYyS1VVNUtRYXp3WE42MFFncW16eGtWd3JFX0VNQdIBWEFVX3lxTE9USkN2SUpZTnM4cC1wN0FUdzdUaHd3OUtIM05SamYxcVBOYTdDNVE3VDVldjhBQzltdlVleDByNERqdHR3YVpwdUJFaVdyR0lISGVIV3plM0c?oc=5"
+          "title": "[채권/외환] 미 국채 수익률 고용보고서 앞두고 보합권…달러 21개월 만에 최고",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82MG9TS0czTTROS2VWSUFwaFllT0ktNURSMFh5bmNLSE9yNUc4U2xOVDM3cWpzZlMxckRLYzB6MEwzWEFaTktOc3VRaHVJMkdub0xkaEd6ZXFZQ3Vr?oc=5"
         },
         {
-          "title": "\"기업 외화예금 증가…원·달러 환율 추가 하락 가능성\"",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNmxyOHVYZHRmTVoxbzNneEZ3dXFRcTRGQTljMUIwNThYbnF2eGdlN0JIdnhsdGt3bXJKMWMxQTZqTUx1bWhIWFB5MFdPYlhOQ3FCTlNvdGxNLWR6N1E?oc=5"
+          "title": "오늘의 외환시장: 주요 경제지표 발표 앞두고 미 달러화 21개월 만에 최고치 경신",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa3BvNm05VkJQUEhIYTZFRnRrT3NSa1RKV3VpNDh1WlY0ZmZOelR5NDJMcnQ5QXhaeS1DLTlXVnB5d3hYeUl0U0NjQ2NXbnV5alpTbFktUlJkbHQ0TjBabUZOMG9xcFMxS2hXR3NEYTVQYmRMQlRUdmJkVGpQV3lIckxUUTJ3MXBXNkxPOFNjUDFQdDNvNjhHSGg2UVdHVmlaNHBWbUdUdEUxMHB3R3Y0aHFCSjFDeUllY3U5Z1k5VkhWRk0wbzVKRnRTWDlhN1dZWVpmbkhHRzBFbm5k?oc=5"
         },
         {
-          "title": "[아주초대석] 윤경수 한은 수석이코노미스트 겸 경제연구원장 내년 환율 하향 안정 가능성 커…외국인 매도 셀 코리아로 보기 어려워",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tbzFqUGhsS2tEa1F6Q01pcUQyNlpfa3hQR1JCeGkwWWIzRkVXUVpIZkRIQzN5bTIxZnFnNlFpZzE2ck9ZZWs4TEg1aThiNWt5THdQQ1dCYWxCZ9IBWEFVX3lxTFByd05Md0FfWGdaazZQdlJxQWp5anNkOWctRFVmd05wcWg3bGV5YlV1dC13cnB0VmhqSndZaXRyUlhRenV1RlI1YXRIejVpdWk0cE45NmtoVTA?oc=5"
+          "title": "[외환-마감] 쏟아진 매도 물량에 연저점 경신…한때 1,320원 하회 |",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DSXpFZFpxU0lHWFJTOHNEUXVKTEduN3hQb2ZSdXU2UVIyLWJoTHl3UkhoYkVfQ01YS2FKcGF3MUV3WXJEdjMyZ3dwbnFLajJpdFBzUGNyLVhyRl9uWDdwQTNRYU1XVElPNjdmN28teWV5eTUw?oc=5"
         },
         {
-          "title": "[아주초대석] 윤경수 한은 수석이코노미스트 겸 경제연구원장 반도체 호황 온기 결국 퍼질 것…네덜란드병과 거리 멀어",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XWkllbW1PdkZDenluRlN2dmY5R3J5VU9qM09aUDFnc2t0Wk51LVplU0xIN2lMc2Z2T0dDYXR3S3hDQ0dFbG5nMUZuMXJPM0VOWFcxWmNicjhPd9IBWEFVX3lxTE1HRFcxbzUwSk1NQXYyQ3QxU2NfT3k1RkJTRG1JdHlwLTdHN0N1X3RWdHl5M1BMdUF3dHFlbmlyR1J5Qmp1QlVyR210MUtfSHEzYjY3cGw5UjQ?oc=5"
+          "title": "강달러에도 반도체 네고…환율 연저점 또 낮추나[외환브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakVXWEp1eWtjWDNMVXBuejA1ZnloX0tsMkNuWF9URkoyZWg3NzdsU3JZMzB4b1FzTE5iei0tVkVMcXN5bF9ZZGhtX3JLeDdsejNUS2dWajZLdVJQcFd5YUNESF9acDlMTUFMdHkyWDBnQ0xZVHlRT2d1dld1RjlHbw?oc=5"
+        },
+        {
+          "title": "美 달러 21개월 만에 최고…원·달러 환율 1320원대 공방 전망",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95dHlNY21sUFd0b2ZoZkZEZG1LeUFYanE2TWRVaU82ZzJrU21yQ1RMenFIaDRNRDEySGhjYUs3eWxscVAzSkI0MmExbk9WYmVvaWk5LWF4bV9BemxpN2E4VTh4NzVuMkQybzNONHNuYw?oc=5"
         }
       ]
     }
   ],
   "calendar": {
-    "guide": "이번 주 금요일(4일) 발표되는 미국 11월 고용보고서와 다음 주 목요일(10일) 예정된 12월 FOMC 금리 결정이 환율의 최대 변수다. 미국 고용 지표가 견고해 연준의 추가 금리 인상 우려가 커지면 달러 강세로 환율이 상승 압력을 받을 수 있다. 달러 실수요자라면 지표 발표 전후 변동성에 대비해 분할 환전으로 대응하는 것이 안전하다.",
+    "guide": "오늘(4일) 밤 발표되는 미국 11월 고용보고서가 이번 주 원/달러 환율의 최대 분수령입니다. 다음 주에는 미국 11월 소비자물가지수(CPI)와 12월 FOMC 회의가 연이어 대기하고 있어 변동성이 극대화될 수 있습니다. 단기 결제 수요가 있는 환전 고객은 오늘 고용지표 발표 전후의 급변동에 대비해 분할 매매로 접근하는 것이 바람직합니다.",
     "events": [
       {
         "date": "2026-12-04",
         "time": "22:30",
-        "name": "미국 11월 고용보고서(비농업 고용·실업률)",
+        "name": "미국 11월 고용보고서",
         "importance": 3,
-        "summary": "미국 노동시장 과열 지속 여부에 따라 연준의 긴축 기조가 갈려 달러화 방향을 결정짓는다.",
-        "why": "미국의 신규 고용과 실업률 지표는 연준의 통화정책 경로를 좌우해 달러화 가치와 환율에 즉각적인 영향을 미친다.",
+        "summary": "미국 비농업 고용과 실업률 지표로 연준의 금리 경로를 좌우할 핵심 지표다.",
+        "why": "미국 노동시장의 냉각 여부에 따라 연준의 향후 기준금리 인하 속도가 결정되므로 환율 방향성에 직접적인 영향을 준다.",
         "result": "",
         "scenarios": [
           {
-            "cond": "비농업 일자리 증가폭이 예상을 웃돌고 실업률이 낮게 유지될 경우",
-            "effect": "연준의 추가 금리 인상 기대가 확산되며 달러화 강세로 원/달러 환율이 상승할 수 있다."
+            "cond": "신규 고용이 예상을 크게 웃돌고 실업률이 낮게 유지될 경우",
+            "effect": "연준의 긴축 지속 우려가 번지며 달러화 강세로 원/달러 환율이 상승할 수 있다."
           },
           {
-            "cond": "신규 고용이 둔화되고 실업률이 예상보다 상승할 경우",
-            "effect": "긴축 완화 기대감이 부각되며 달러화 약세로 원/달러 환율이 하락 압력을 받을 수 있다."
+            "cond": "고용 증가세가 둔화하고 실업률이 상승할 경우",
+            "effect": "금리 인하 기대감이 강화되며 달러화 약세로 원/달러 환율이 하락할 수 있다."
           }
         ],
         "sources": [
@@ -162,9 +170,9 @@
             "snippet": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각 이데일리"
           },
           {
-            "title": "[한주간 주요 경제·암호화폐 일정] 美 신규 실업수당청구건수·실업률 外",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wcjB6Vko5VnN5Rm16MmJoajY3YnBSWGRqU1ZYSmYtR0QtRnVrVUpBNjdtVllKMV93RHVwVl9QaVJxLXJjWENuMERuQTNSUDlB?oc=5",
-            "snippet": "[한주간 주요 경제·암호화폐 일정] 美 신규 실업수당청구건수·실업률 外 블루밍비트"
+            "title": "[외환-주간] 젠슨 황에게 마이크를…美 고용 숫자는",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JOURpeV9PWW5lTEVZRE1xZmx6eTdjWlFmeWNFOElmX1JFQkVqSGdiMlQzbUpNQWhWRUxtc0tjaTVFT1o3S1NpNVo2RTNqMXBtNkNOSWZLVjQtUzZWMVdRSDhDN05keFFMekRrYjlUalc?oc=5",
+            "snippet": "[외환-주간] 젠슨 황에게 마이크를…美 고용 숫자는 연합인포맥스"
           },
           {
             "title": "이번 주 주요 일정: 젠슨 황 의회 청문회 출석, 엔비디아 GTC 워싱턴 및 AWS 개막, 미국 11월 비농업 고용지표 주목",
@@ -175,27 +183,58 @@
       },
       {
         "date": "2026-12-10",
-        "time": "04:00",
-        "name": "미국 12월 FOMC 기준금리 결정",
+        "time": "22:30",
+        "name": "미국 11월 소비자물가지수(CPI)",
         "importance": 3,
-        "summary": "연준의 기준금리 결정과 점도표 공개로 글로벌 통화정책 경로가 재확인되며 환율 변동성이 커질 전망이다.",
-        "why": "연준의 기준금리 인상 여부와 향후 금리 전망치는 한미 금리차를 좌우해 외국인 자금 흐름과 원/달러 환율을 직접 흔든다.",
+        "summary": "미국 인플레이션 추세를 보여주는 물가 지표로 통화정책의 핵심 기준이다.",
+        "why": "물가 상승률이 둔화세를 이어가는지에 따라 연준의 추가 금리 인하 명분이 확인되며 달러화 가치에 큰 변동을 준다.",
         "result": "",
         "scenarios": [
           {
-            "cond": "추가 금리 인상을 단행하거나 매파적(긴축 지속) 점도표를 발표할 경우",
-            "effect": "한미 금리차 확대 우려와 달러화 강세가 심화되며 원/달러 환율이 급등할 수 있다."
+            "cond": "소비자물가가 예상치보다 높게 나올 경우",
+            "effect": "인플레이션 재반등 우려로 달러화가 강세를 보이며 원/달러 환율이 상승 압력을 받는다."
           },
           {
-            "cond": "금리를 동결하거나 비둘기파적(완화 선호) 신호를 제시할 경우",
-            "effect": "긴축 장기화 우려가 해소되며 달러화가 조정을 받고 원/달러 환율이 하락할 수 있다."
+            "cond": "소비자물가가 예상치를 밑돌며 둔화세를 나타낼 경우",
+            "effect": "금리 인하 경로가 지지받아 달러화 약세와 함께 원/달러 환율이 하락할 수 있다."
           }
         ],
         "sources": [
           {
-            "title": "금값, 11월 낙폭 10년 만에 최대…美 금리인상 앞두고 약세",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajNubEtVTUx0OExlbzJfX1BkQ2c1SW5TN2x2dDI5LTViNVhaM2tsLUJRR0RMVTF1VWRFYkswWS1QWmxSS0F4eFR5MmVCTE9vZjlNRFpYTllQNmIzMmYyeFJJaklON0p1cEw4elFoLUVXT2g0dmF2NVcyNmp4a3Y3VA?oc=5",
-            "snippet": "금값, 11월 낙폭 10년 만에 최대…美 금리인상 앞두고 약세 m.edaily.co.kr"
+            "title": "다음주 한국·미국 증시 주요 일정｜미국 고용보고서·한국 CPI·마벨·크레도 AI 반도체 실적 주목",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BR3otZ3llZEtDcTRyQlkzTWJIRE81bi01aTJTcUY0dVY5N2o4X0IxcDlYWWZWOVlEcWlucWZFSWh0aERHOWJsRTNlN0ZOQTdfb195bDhqWUFqdzZaclA1SU1CVUlaQjlKcU9mNWk4R0pXREx5RjdUMk5vYi1UZw?oc=5",
+            "snippet": "다음주 한국·미국 증시 주요 일정｜미국 고용보고서·한국 CPI·마벨·크레도 AI 반도체 실적 주목 네이버 프리미엄콘텐츠"
+          },
+          {
+            "title": "[12월1주 글로벌 증시 캘린더] AI 실적만 볼 때 아니다…12월 첫 주 글로벌 증시, 고용·물가가 가른다",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yWTMxMEFMUjBtcVo2NXNiZTFwdFJaNlNiWmVNUVBidnZFaThFbVNjMDJyTW8yOE14WGwtRGZLMUxnSHllQXYteEczTnN4ekpEeHZ3RmJseE9YeVY5Unl3Yg?oc=5",
+            "snippet": "[12월1주 글로벌 증시 캘린더] AI 실적만 볼 때 아니다…12월 첫 주 글로벌 증시, 고용·물가가 가른다 https://www.theconnectmoney.com/"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "time": "04:00",
+        "name": "미국 12월 FOMC 금리결정",
+        "importance": 3,
+        "summary": "연준의 연내 마지막 기준금리 결정과 점도표가 공개된다.",
+        "why": "연준의 금리 결정과 향후 통화정책 가이던스가 향후 글로벌 유동성과 달러화 가치를 결정하는 최우선 변수다.",
+        "result": "",
+        "scenarios": [
+          {
+            "cond": "매파적 통화정책 기조가 확인되거나 금리 인상·동결 가능성이 커질 경우",
+            "effect": "미국 국채 금리 상승과 함께 강달러 기조가 재점화되며 원/달러 환율이 급등할 수 있다."
+          },
+          {
+            "cond": "비둘기파적 기조와 함께 완화적 메시지가 나올 경우",
+            "effect": "달러화가 약세로 돌아서며 원/달러 환율이 하향 안정될 수 있다."
+          }
+        ],
+        "sources": [
+          {
+            "title": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXRnT0xXN2c2MURtdGZ1LURXMGRHcnIxYnFtX2IzeGVBSW5ZRklnOWtnNEY0eXZjSF91NV9zYldHd2RJVGtoT2VOMGlYajdfZmVJcmJZOE1WNFEtV3ZEUlFiRklwcDlDR1k3Rk1hQllCaUI2QWVlbTBIZHdqMTJJVA?oc=5",
+            "snippet": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각 이데일리"
           },
           {
             "title": "[크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까",
@@ -205,6 +244,6 @@
         ]
       }
     ],
-    "today_kst": "2026-12-03"
+    "today_kst": "2026-12-04"
   }
 }

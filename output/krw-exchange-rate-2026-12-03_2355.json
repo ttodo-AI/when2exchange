@@ -1,0 +1,75 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-03T23:55:46.065099+00:00",
+  "window_hours": 24,
+  "count": 9,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfhLEeSAUtdDvMTL4UN8, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "“달러 환전해둘까” 2년만에 가장 싸다…내년 전망 ‘보나마나’라는데",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9POWM3NFlIdTZnSVpMU1JMUzJpa0RXQkpJRjItRERXVWV2ZFZnMWU2R1liS3NqLVRMOFA1MnJMT0ItbFJBVkttdlM5MkhDbFFmeTI5UQ?oc=5",
+      "summary": "“달러 환전해둘까” 2년만에 가장 싸다…내년 전망 ‘보나마나’라는데 매일경제",
+      "source": "매일경제",
+      "date": "2026-12-03T20:49:52+00:00"
+    },
+    {
+      "title": "국금센터 \"내년 세계경제 3%대 중반 성장…원화 강세 압력 지속\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96MmZ0Q1BHZ0JGaHBKVzNQYW1LSjJzeFRLU0YyQ19pcVpveW1HSlgzZERKN210RTF3R3E3RHUwdDRQZW1jVUpNcnBESXZtUjc3cXpfZ2ZsM1oyelNKcDVOa1JrYWVPVEFsbmxENg?oc=5",
+      "summary": "국금센터 \"내년 세계경제 3%대 중반 성장…원화 강세 압력 지속\" ER 이코노믹리뷰",
+      "source": "ER 이코노믹리뷰",
+      "date": "2026-12-03T21:50:00+00:00"
+    },
+    {
+      "title": "원·엔 820원대·19년 만에 최저 수준…연말 '일본 여행' 수요↑",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaUDFkUWhzWFVONFg5UllxdS1xaElteVBhYm4tOTJEVnluVTlGZGlrWHZfUDIteUVMSzdZWTJuOUc2X2tsekpTWUlsZEpvMG11M1lzZnluNUxmWlhUc202LVpseGJyOXgwWmc?oc=5",
+      "summary": "원·엔 820원대·19년 만에 최저 수준…연말 '일본 여행' 수요↑ 청년일보",
+      "source": "청년일보",
+      "date": "2026-12-03T01:48:53+00:00"
+    },
+    {
+      "title": "엔화 달러당 161엔대…韓서도 100엔당 824원 수준",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXajdydTlnSEYtbHBOLWJIaVc1a281S2ozd3JYTDg4c0ljM1VWUWdQWk9YZkl4cVFTbHlNdi1lNGxWM0JQWTNmM3ZvU1JtOG9DcVp4cFJ1M1ZtcW5MdFFzY0N1WG52YXo4eU5iYml3?oc=5",
+      "summary": "엔화 달러당 161엔대…韓서도 100엔당 824원 수준 아시아투데이",
+      "source": "아시아투데이",
+      "date": "2026-12-03T02:08:18+00:00"
+    },
+    {
+      "title": "“연말 일본여행이나 가볼까”…10만엔 환전 82만원대 ‘19년 만에 최저’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yNUs4WTBnTFJRbkw5VW5OdW9DTVJ0ZVFWQUZEVDZGZDRlcVNzVWptekVWVlRuQ1pEY2tHVnlRUVV6dkQyLVpKM2FlVG9QSkFmMXhqNQ?oc=5",
+      "summary": "“연말 일본여행이나 가볼까”…10만엔 환전 82만원대 ‘19년 만에 최저’ 매일경제",
+      "source": "매일경제",
+      "date": "2026-12-03T00:03:11+00:00"
+    },
+    {
+      "title": "2026년, 2027~2028년 및 향후 EURUSD 예측 및 전망",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORi11ZUotZm1OV0JYQ0FDYjJyUGJuUGdNdEtub0FDZm44YVJ4b01CN2UyTTctUl92aUp5b2t0eDlheGFQVWR0SzRKZVFxWWtwQUNWa1VIcUZpVThxLWEyNS1LMGhwaTlqOUI3cWtlRzVIQVoydVc0TGpmaGdSZzBuNkRQd1JQeFhxSHg5cXZUNTQ4Zw?oc=5",
+      "summary": "2026년, 2027~2028년 및 향후 EURUSD 예측 및 전망 LiteFinance",
+      "source": "LiteFinance",
+      "date": "2026-12-03T00:22:48+00:00"
+    },
+    {
+      "title": "엔화 환율 전망 800원·850원·900원, 일본 여행 환전 시기와 비용 비교하세요 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PSXhiVzZldTh2bWVPbXJFMUVyYXdfbnRYdmpicnVvU0hBWnRiLVhCT0lYZlNzMUtQYTdXZ2M1TU56T3RHTDJ6Wk4tZ2x4eEU5M2NTM3lNcXFFQXRRaUJ4TTJiM2VBUjNxNVZNazBxMHlNRkQxYXVzRDMzblc?oc=5",
+      "summary": "엔화 환율 전망 800원·850원·900원, 일본 여행 환전 시기와 비용 비교하세요 > 뉴스 진해신문",
+      "source": "진해신문",
+      "date": "2026-12-03T04:49:00+00:00"
+    },
+    {
+      "title": "원/달러 환율 2년 만에 1310원대 진입…내년 전망은 엇갈려",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ybk9MbXhKdFp2WTN5Mk5sQ3BsTUNGajk2b09mZEhJOXp2Yl8tZnprdTh4alR1UHgzdmIyYlRuTGd4MzlyRFZlQmtYYzlvZ1VFdUtTRnYwcUxseUl3aG5fVmh2N1NjUFV6dnc?oc=5",
+      "summary": "원/달러 환율 2년 만에 1310원대 진입…내년 전망은 엇갈려 Dosya Haber",
+      "source": "Dosya Haber",
+      "date": "2026-12-03T21:50:00+00:00"
+    },
+    {
+      "title": "엔화 환율 820원대, 19년 만에 최저 수준으로 떨어진 이유 확인하세요 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aVHZmZGFiTlJuSmRmbVlhOXhXc3RMeWpDejJpd080WHdmWjVIZjJxaF9GaXZMYk1Bc0hfZTJiZjhKY2t3ZDZlZUg1MzdZT0pRWVdodTZaTGxCQ2tIeEFXcTB3eXNGTGJoSk90cnlhRnhROFhVOWtIQmZLaFY?oc=5",
+      "summary": "엔화 환율 820원대, 19년 만에 최저 수준으로 떨어진 이유 확인하세요 > 뉴스 진해신문",
+      "source": "진해신문",
+      "date": "2026-12-03T04:40:00+00:00"
+    }
+  ]
+}

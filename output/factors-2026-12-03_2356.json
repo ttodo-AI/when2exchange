@@ -1,0 +1,146 @@
+{
+  "generated_at": "2026-12-03T23:56:34.778128+00:00",
+  "card_title": "수출 달러 쏟아지며 원화 선방",
+  "tldr": [
+    "원/달러 환율은 어제보다 내린 현재 1,318원으로 2년 2개월 만에 가장 낮은 수준을 보였어요.",
+    "미국 달러화가 전 세계적으로 강세를 이어갔지만, 국내 수출기업들이 쌓아둔 달러를 원화로 바꾸는 매도 물량이 쏟아지며 환율을 끌어내렸어요.",
+    "오늘 밤 미국 11월 고용보고서가 발표되면 미국의 금리 인하 경로에 대한 기대가 달라지며 시장이 크게 반응할 수 있어요."
+  ],
+  "overall_why": "오늘 밤 발표되는 미국 고용 지표를 앞두고 달러화 지수가 21개월 만에 최고 수준으로 오르는 등 글로벌 강달러 기조가 유지됐다. 하지만 국내 외환시장에서는 **수출 호조에 따른 기업들의 달러 매도 물량**이 집중적으로 쏟아지며 환율을 2년 2개월 만의 최저 수준으로 끌어내렸다. 엔화가 달러당 160엔을 넘어서며 아시아 통화가 전반적인 약세 압력을 받는 상황 속에서도 국내 수급 우위가 원화의 **독자적인 선방 흐름**을 지지했다.",
+  "factors": [
+    {
+      "name": "한국 경제·수출",
+      "emoji": "🏭",
+      "impact": 5,
+      "impact_reason": "사상 최대 수출 실적과 기업들의 대규모 달러 매도 물량이 환율 하락을 이끈 1순위 동인이다.",
+      "headline": "반도체 등 사상 최대 수출에 기업들의 달러 매도 물량이 대거 쏟아졌다",
+      "bullets": [
+        "수출 호조로 벌어들인 달러가 국내 시장에 풍부하게 공급되며 기업들이 달러를 팔고 원화를 사들이는 주문이 집중됐다.",
+        "쏟아진 달러 매도 물량에 힘입어 원/달러 환율은 장중 1,318원대까지 밀리며 2년 2개월 만에 가장 낮은 수준을 기록했다."
+      ],
+      "sources": [
+        {
+          "title": "사상 최대 수출 풍부한 달러... 환율 2년 2개월 만에 장중 1310원대",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjhvV2cxV0Y3NEVxNlZ4YWZuOUlRQjF6RG1fVmZHWHp6WUNfOGxfd1BxdHBXRnBtbjdTNkR5OFBZTXpMT1VXcEVtOVg3Nmc2c0dfN0hva1U1M2wwRDVfS242cTBRWFc4X1dTM1ZzU0RnNm1iTGNBN0JrWDFkVDdFOENSSjc?oc=5"
+        },
+        {
+          "title": "[외환] 원·달러 장중 1318.5원…수출 달러 매도 몰려",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMkkzWXhleGVOalJrYTVBVExpWmdKV3E4QnBJS2M5MHAzQVJsNDRFTjh1Q0FqTDlodnVuVXZiQXZnOVhKcTdpOVYtWkltZUpwNU5kNE9KSHZJM09Nc3F0SVFaWEJaWG8?oc=5"
+        },
+        {
+          "title": "강달러에도 반도체 네고…환율 연저점 또 낮추나[외환브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakVXWEp1eWtjWDNMVXBuejA1ZnloX0tsMkNuWF9URkoyZWg3NzdsU3JZMzB4b1FzTE5iei0tVkVMcXN5bF9ZZGhtX3JLeDdsejNUS2dWajZLdVJQcFd5YUNESF9acDlMTUFMdHkyWDBnQ0xZVHlRT2d1dld1RjlHbw?oc=5"
+        },
+        {
+          "title": "달러·원 환율 1321.3원 '26개월만 최저'…수출기업 달러 매도(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Zb3otaUtFX3V1cFFSb3Q1MVpQMndmcnd2UV9GTnhuRzRILXZSQWdLemJlVzNXRHBwQmc3T1NBOEt5OTJpOHdxQUhIdDhUTnBzemE3Zm1LSHp2VDNGN2NR?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "미국 경제지표",
+      "emoji": "📊",
+      "impact": 4,
+      "impact_reason": "오늘 밤 발표되는 미국 고용보고서가 미국 중앙은행의 차기 금리 결정을 가를 최대 분수령이다.",
+      "headline": "오늘 밤 발표될 미국 11월 고용보고서를 앞두고 경계감이 극대화됐다",
+      "bullets": [
+        "미국 주간 실업수당 청구 건수가 57년 만에 최저 수준으로 떨어지며 미국의 견고한 일자리 여건이 재확인됐다.",
+        "투자자들은 연준의 12월 금리 결정을 앞두고 오늘 밤 공개될 11월 비농업 고용과 임금 상승률 숫자에 촉각을 곤두세우고 있다."
+      ],
+      "sources": [
+        {
+          "title": "[채권/외환] 미 국채 수익률 고용보고서 앞두고 보합권…달러 21개월 만에 최고",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82MG9TS0czTTROS2VWSUFwaFllT0ktNURSMFh5bmNLSE9yNUc4U2xOVDM3cWpzZlMxckRLYzB6MEwzWEFaTktOc3VRaHVJMkdub0xkaEd6ZXFZQ3Vr?oc=5"
+        },
+        {
+          "title": "미국 고용지표 11월분 내일 밤 발표, 연준 인상 직전 마지막 숫자… 저는 일자리보다 임금 상승률을 먼저 봅니다",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0VuRFJlY2tYM1h0WlY0WlFPb2RURWdzbEdFTG1wNlpEc2o3cWpQNEFEZ1BHQW9jeTg4aExGcHlMYTh3MWx5cFVTeUJjQW0xSVFScTdUWHBBT2JMeFY2bTcydC1KNXh0MmlnZWpUOFRZMklscUpob3dULUg2aWcwaEtWRm9lcUE1d2pMVjV1MzBBNlBp?oc=5"
+        },
+        {
+          "title": "美 실업수당 청구 57년 만에 최저…강한 미국 경제가 부른 '고금리 역설'",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WcDFxaG40Rk9vY2tqTnRGY1A1WFNMOWpfZld5c0h4SjlWZzhuRGNBRmxSY2Q2Vmk2OGM4SlozT1AxRXhJdTdwaDZmb1pmc3hueXNNVlMwRDVRTGFYZ0F0X3g2R2FjWUk?oc=5"
+        },
+        {
+          "title": "오늘의 외환시장: 주요 경제지표 발표 앞두고 미 달러화 21개월 만에 최고치 경신",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa3BvNm05VkJQUEhIYTZFRnRrT3NSa1RKV3VpNDh1WlY0ZmZOelR5NDJMcnQ5QXhaeS1DLTlXVnB5d3hYeUl0U0NjQ2NXbnV5alpTbFktUlJkbHQ0TjBabUZOMG9xcFMxS2hXR3NEYTVQYmRMQlRUdmJkVGpQV3lIckxUUTJ3MXBXNkxPOFNjUDFQdDNvNjhHSGg2UVdHVmlaNHBWbUdUdEUxMHB3R3Y0aHFCSjFDeUllY3U5Z1k5VkhWRk0wbzVKRnRTWDlhN1dZWVpmbkhHRzBFbm5k?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "아시아 통화 동조",
+      "emoji": "🌏",
+      "impact": 3,
+      "impact_reason": "엔화가 달러당 160엔대로 추락하며 원/엔 환율이 급락했으나 원화는 엔화 약세에 휩쓸리지 않았다.",
+      "headline": "엔화가 달러당 160엔을 돌파했으나 원화는 독자적인 강세 흐름을 보였다",
+      "bullets": [
+        "달러 대비 엔화 가치가 크게 떨어져 달러-엔 환율이 160엔을 넘어서자 원/엔 재정환율이 100엔당 820원대로 밀려 19년 만의 최저치를 경신했다.",
+        "원화가 과거처럼 엔화 약세에 동조하지 않고 국내 수급 요인에 힘입어 차별화된 흐름을 나타냈다."
+      ],
+      "sources": [
+        {
+          "title": "환시｜달러·엔 161엔 돌파…원·엔 환율 19년 만에 최저",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JYkJyb3gxNFEtM19KSExZczFnaUx2MlZBMUNYem85dmppRlQ1V1h3Y2NaMEt6a0pKdnRZZkxrLVZfRjJzZE9NcHFwLVJNQjhYTjd5Z2UySnQweHFaNzVnUmpDRzdiUEo5REE?oc=5"
+        },
+        {
+          "title": "100엔당 820원, 엔화 19년 만에 최저",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa09UVUZZV1pWNmZIRkF6Y3h2YnlHQ2M4azhKSVV0Z0hBM0t4d2QxQ3JsNDFlQjNBNi1VSnhMUS1kZGJDeUVGV2pHUWNMTVIyVEY5aFRHOHNpUEI1Tk1XUnlmMV9aSHhJVzZjR0t3MVI3ekpyQ2Z6Ni1lZ2dPRXlSQXkzT09HQzV3bDg4a0xn?oc=5"
+        },
+        {
+          "title": "‘원화 강세’…달러 대비 26개월만에 최고, 원·엔 환율 19년만에 최저",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCblNDRTY3MG1CRlhSWG5adlJET1NDbDRweVpwbkRtNDlRLXJtZU1CZGtmM2pfTlhabVMxNFZOVXpqSHpxTTQyVl9zLWFtVXJ4Tk9PRmxxbkdmYWhtdkFDNU9iVjdaVlNHVzhoVg?oc=5"
+        },
+        {
+          "title": "19년 만에 최저 엔·원 환율…iM證 “800원 위협, 원·달러는 내년 1200원대”",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSHNwYktGUnRETDdaTS04cHJxeENmY0NyUWxvaVlNbEFxVUJ3czY4UDRiMDNMbkRYUjAtQS0yRFZqZE5LeGdXbDdmRkppdTc2OEtJNktUVXRvOE1XY3V1Vy1IVTRqS2FaTVUwanRfZFRITmRRWmdlRGFLZ2lYbkgweFJFSk9rTWZ30gGcAUFVX3lxTE1hb2xZaVRTV1pTZWFZdFRwUUo3cm1oYTNkZ19FV1FHMmZ2Y3d4NlhOZ1YzNUpPMU5jWEhoMEptbzItOXBIU2lZZ1B3R3EzNkRnTHZCTXNpMWsxX3pVRFo5RlJiWl9oNkNzVFFxRVFrYVFTWTFJNlBwdmhOQno0TmYzZXRZaUhrNFFBbU1hSnYyQS1lN2FxZHZBUFluUQ?oc=5"
+        },
+        {
+          "title": "\"매크로 안 봐요\"…수급장이 만든 달라진 환시 풍경",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xOTNmNnc1WFBCTVdHLUoxOGZ2TmlkamxWRW9JUE11YnBxNXJMb3JvSkdDSEZ6MDNXSTVGQ0kxbXJ1T0VoeGJGTWIzc3ByTlJGUWszd1gzQTlmLVFIUkNLekZyejNGUmhVUDNOMWI5bzVyQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 2,
+      "impact_reason": "글로벌 달러화 가치가 21개월 만에 최고치로 치솟았으나 국내 수급 압력에 가로막혔다.",
+      "headline": "미국 달러화가 21개월 만에 최고 수준을 나타냈으나 원/달러를 밀어 올리지 못했다",
+      "bullets": [
+        "미국의 탄탄한 경제 상황에 힘입어 주요국 통화 대비 달러 가치를 나타내는 달러화 지수가 21개월 만의 최고치 부근에 도달했다.",
+        "글로벌 강달러 흐름에도 불구하고 국내 외환시장에 출회된 수출업체들의 매도 압력이 더 강하게 작용하며 환율 상승이 제한됐다."
+      ],
+      "sources": [
+        {
+          "title": "[채권/외환] 미 국채 수익률 고용보고서 앞두고 보합권…달러 21개월 만에 최고",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82MG9TS0czTTROS2VWSUFwaFllT0ktNURSMFh5bmNLSE9yNUc4U2xOVDM3cWpzZlMxckRLYzB6MEwzWEFaTktOc3VRaHVJMkdub0xkaEd6ZXFZQ3Vr?oc=5"
+        },
+        {
+          "title": "오늘의 외환시장: 주요 경제지표 발표 앞두고 미 달러화 21개월 만에 최고치 경신",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa3BvNm05VkJQUEhIYTZFRnRrT3NSa1RKV3VpNDh1WlY0ZmZOelR5NDJMcnQ5QXhaeS1DLTlXVnB5d3hYeUl0U0NjQ2NXbnV5alpTbFktUlJkbHQ0TjBabUZOMG9xcFMxS2hXR3NEYTVQYmRMQlRUdmJkVGpQV3lIckxUUTJ3MXBXNkxPOFNjUDFQdDNvNjhHSGg2UVdHVmlaNHBWbUdUdEUxMHB3R3Y0aHFCSjFDeUllY3U5Z1k5VkhWRk0wbzVKRnRTWDlhN1dZWVpmbkhHRzBFbm5k?oc=5"
+        },
+        {
+          "title": "[외환-마감] 쏟아진 매도 물량에 연저점 경신…한때 1,320원 하회 |",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DSXpFZFpxU0lHWFJTOHNEUXVKTEduN3hQb2ZSdXU2UVIyLWJoTHl3UkhoYkVfQ01YS2FKcGF3MUV3WXJEdjMyZ3dwbnFLajJpdFBzUGNyLVhyRl9uWDdwQTNRYU1XVElPNjdmN28teWV5eTUw?oc=5"
+        },
+        {
+          "title": "강달러에도 반도체 네고…환율 연저점 또 낮추나[외환브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakVXWEp1eWtjWDNMVXBuejA1ZnloX0tsMkNuWF9URkoyZWg3NzdsU3JZMzB4b1FzTE5iei0tVkVMcXN5bF9ZZGhtX3JLeDdsejNUS2dWajZLdVJQcFd5YUNESF9acDlMTUFMdHkyWDBnQ0xZVHlRT2d1dld1RjlHbw?oc=5"
+        },
+        {
+          "title": "美 달러 21개월 만에 최고…원·달러 환율 1320원대 공방 전망",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95dHlNY21sUFd0b2ZoZkZEZG1LeUFYanE2TWRVaU82ZzJrU21yQ1RMenFIaDRNRDEySGhjYUs3eWxscVAzSkI0MmExbk9WYmVvaWk5LWF4bV9BemxpN2E4VTh4NzVuMkQybzNONHNuYw?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "high",
+  "heat_reason": "미국 11월 고용보고서(비 D-0",
+  "title_badge": "⚡ 오늘 주목",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": []
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}
