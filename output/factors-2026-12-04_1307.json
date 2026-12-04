@@ -1,0 +1,142 @@
+{
+  "generated_at": "2026-12-04T13:07:20.641788+00:00",
+  "card_title": "미 고용 발표 날 팽팽한 힘겨루기",
+  "tldr": [
+    "원/달러 환율은 어제보다 내린 1,320원으로 제자리걸음 수준에서 마감했어요.",
+    "오늘 밤 미국 고용보고서 발표를 앞두고 글로벌 달러가 강세를 이어갔지만 국내 수출업체의 달러 매도 물량이 맞서며 상승을 막았어요.",
+    "오늘 밤 공개되는 미국 11월 일자리 성적표에 따라 연준의 금리 방향과 다음 주 환율 흐름이 결정될 예정이에요."
+  ],
+  "overall_why": "오늘 밤 예정된 **미국 11월 고용보고서 발표**를 앞두고 달러화가 21개월 만에 최고치 수준을 유지했으나, 사상 최대 수출에 힘입은 **수출업체의 달러 매도 물량**이 맞서며 환율을 1,320원 보합권에 묶어두었다. 국내 증시 조정과 외국인 주식 매도가 장중 1,310원대 중반까지 내려갔던 환율을 다시 끌어올리면서 상하방 압력이 팽팽하게 맞물렸다.",
+  "factors": [
+    {
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 5,
+      "impact_reason": "글로벌 달러화 강세와 원화의 탄탄한 방어가 오늘 환율의 주된 줄다리기를 형성",
+      "headline": "글로벌 달러 강세 속 원·달러 환율 1,320원 마감",
+      "bullets": [
+        "미국 주요 지표 발표를 앞두고 달러화가 강세를 보이며 21개월 만에 가장 높은 수준을 기록했다.",
+        "원·달러 환율은 장중 1,310원대로 내려가며 2년 2개월 만에 최저치를 찍었으나 이후 반등해 전일대비 내린 1,320원에 장을 마쳤다."
+      ],
+      "sources": [
+        {
+          "title": "오늘의 외환시장: 주요 경제지표 발표 앞두고 미 달러화 21개월 만에 최고치 경신",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa3BvNm05VkJQUEhIYTZFRnRrT3NSa1RKV3VpNDh1WlY0ZmZOelR5NDJMcnQ5QXhaeS1DLTlXVnB5d3hYeUl0U0NjQ2NXbnV5alpTbFktUlJkbHQ0TjBabUZOMG9xcFMxS2hXR3NEYTVQYmRMQlRUdmJkVGpQV3lIckxUUTJ3MXBXNkxPOFNjUDFQdDNvNjhHSGg2UVdHVmlaNHBWbUdUdEUxMHB3R3Y0aHFCSjFDeUllY3U5Z1k5VkhWRk0wbzVKRnRTWDlhN1dZWVpmbkhHRzBFbm5k?oc=5"
+        },
+        {
+          "title": "[외환] 强달러에도 '킹원화' 유지…1,320원 하회 마감",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LX2MwUHVOQmxUTFZ5a2JUeHhHOWZES3ZETkxTUE14VXQ3aVIxaHNrNlBjNmhJRTB0ZzNheXJxSndycGRDMThEVHVibXowMGZ1VjI3M1dtRUJuaG5Eb0R4Q3BOM1hrVktubHExTi1IWElOR1pG0gF0QVVfeXFMTktfYzBQdU5CbFRMVnlrYlR4eEc5ZkRLdkROTFNQTXhVdDdpUjFoc2s2UGM2aElFMHRnM2F5cnFKd3JwZEMxOERUdWJtejAwZnVWMjczV21FQm5obkRvRHhDcE4zWGtWS25scTFOLUhYSU5HWkY?oc=5"
+        },
+        {
+          "title": "강달러에도 원·달러 환율 하락 … 수출 네고·외국인 매수 맞물려",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTjdyWVVhVFNTSmpQNV9sY25FUWQ1ZVBVSExtUzQzXzU5bmYwMWpEV0xyZEQ4dzFHd3g3eTd1SmsxNE9MSkRfTEliZ1l3RzdJdEhMdXY0MkhIeGZqVG5nUlV0M0hyOHIxVHB5Z2RQa3JBcVhDLXJlR3J1Vk9iWmtrZ9IBgAFBVV95cUxOTjdyWVVhVFNTSmpQNV9sY25FUWQ1ZVBVSExtUzQzXzU5bmYwMWpEV0xyZEQ4dzFHd3g3eTd1SmsxNE9MSkRfTEliZ1l3RzdJdEhMdXY0MkhIeGZqVG5nUlV0M0hyOHIxVHB5Z2RQa3JBcVhDLXJlR3J1Vk9iWmtrZw?oc=5"
+        },
+        {
+          "title": "원/달러 환율 장중 1,320원 밑으로…2년 2개월만 처음",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wclo0UjJtVXBZSXJGZ0VCTWd0aEpxSDZaazYyN0xoNGNVUlVmdTZScXJqVGpoTk5NUHVkeEZOcUtxSlhoaW9WN2wtZ2dQQlplZXQxS0x1bFdJSF9fRnBJWtIBYEFVX3lxTE5wclo0UjJtVXBZSXJGZ0VCTWd0aEpxSDZaazYyN0xoNGNVUlVmdTZScXJqVGpoTk5NUHVkeEZOcUtxSlhoaW9WN2wtZ2dQQlplZXQxS0x1bFdJSF9fRnBJWg?oc=5"
+        },
+        {
+          "title": "원/달러 환율 장중 1310원대로 내려와…2년2개월 만에 최저",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wVzN3c1FoWElXRkl1cnpLczRlMVB6dmlGR2NXaEtra1pQYjMwbmRJcXk4YTBHZjl4U05qaUFQUnNNcjhmSzlPRFZiLXB3MXBjU2JWeVBfTlR2ZDh2MndEVWxMb0h5dkpFWW1HaFBqY0LSAXBBVV95cUxOcFczd3NRaFhJV0ZJdXJ6S3M0ZTFQenZpRkdjV2hLa2taUGIzMG5kSXF5OGEwR2Y5eFNOamlBUFJzTXI4Zks5T0RWYi1wdzFwY1NiVnlQX05UdmQ4djJ3RFVsTG9IeXZKRVltR2hQamNC?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 4,
+      "impact_reason": "오늘 밤 미국 고용지표와 차주 FOMC를 앞둔 경계감이 시장 전반을 지배",
+      "headline": "미 고용보고서와 다음 주 FOMC 앞두고 관망세",
+      "bullets": [
+        "미국의 비농업 고용보고서와 다음 주 연방공개시장위원회(FOMC) 회의를 앞두고 시장의 경계감이 이어졌다.",
+        "미 국채 수익률이 보합권에 머문 가운데 연준의 매파적 통화정책 기조가 이어질 수 있다는 경계가 달러화를 지지했다."
+      ],
+      "sources": [
+        {
+          "title": "[채권/외환] 미 국채 수익률 고용보고서 앞두고 보합권…달러 21개월 만에 최고",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82MG9TS0czTTROS2VWSUFwaFllT0ktNURSMFh5bmNLSE9yNUc4U2xOVDM3cWpzZlMxckRLYzB6MEwzWEFaTktOc3VRaHVJMkdub0xkaEd6ZXFZQ3Vr?oc=5"
+        },
+        {
+          "title": "연준 12월 인상 확률 97% 안팎, 10년물 5% 재돌파… 지금 미국 주식 새로 산다면, 들고 있다면 제 판정",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWF3MVFnM2lmTVVKNGpYbDZndm1JSkxNOUJCM0xFbnh2bGV2WkMxVkxRTVpWbVhrbU9lcGJsc1l6VWNhUjdncmdwekNIVHNndS1VT2djcms4OVFZeTl3MHNEekxlWGNCWG5VbjA1ZktESHU2ZEFiWURtdUQtOVFJYWo0WnFVQU5WYzAzNm1NT3otSjRz?oc=5"
+        },
+        {
+          "title": "원·달러 NDF 보합, 넌펌·내주 FOMC 대기",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nMzd0TTNFNEFKMEJnc3l0LWNzLUxJSVpWaWFWSkVRRXkyang4eUFiWlFwcVdpTXRobUEta2txbTFxZVJIT2ViZEg2V0Rvb1VtT2JhZg?oc=5"
+        },
+        {
+          "title": "[미리보는 FOMC] 빅스텝 가능성 낮아졌지만 매파 기조 불변",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zYk02bDlKWUk2cFo1XzJjMlI3R3hCZHVVNnAzeWU3blBGLUlMQTJjYmdsOV8waFk2ZERmcUxjMGk5YWw0eFJ3YXhGWWtpelQtT2RXdFRkaE1xdjMyLVBua2pVeGFYY193cGc?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "그 외 환율 이슈",
+      "emoji": "🔎",
+      "impact": 3,
+      "impact_reason": "수출 기업의 달러 매도 물량이 유입되며 장중 1,310원대 진입을 견인",
+      "headline": "수출업체 네고 물량 유입에 장중 연저점 경신",
+      "bullets": [
+        "반도체를 비롯한 수출 호조에 힘입어 달러를 매도하려는 수출업체의 네고 물량이 시장에 유입됐다.",
+        "이 같은 매도세에 원·달러 환율은 장중 한때 1,314원대까지 하락하며 연저점을 경신했다."
+      ],
+      "sources": [
+        {
+          "title": "[외환] 원·달러 장중 1318.5원…수출 달러 매도 몰려",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMkkzWXhleGVOalJrYTVBVExpWmdKV3E4QnBJS2M5MHAzQVJsNDRFTjh1Q0FqTDlodnVuVXZiQXZnOVhKcTdpOVYtWkltZUpwNU5kNE9KSHZJM09Nc3F0SVFaWEJaWG8?oc=5"
+        },
+        {
+          "title": "강달러에도 반도체 네고…환율 연저점 또 낮추나[외환브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakVXWEp1eWtjWDNMVXBuejA1ZnloX0tsMkNuWF9URkoyZWg3NzdsU3JZMzB4b1FzTE5iei0tVkVMcXN5bF9ZZGhtX3JLeDdsejNUS2dWajZLdVJQcFd5YUNESF9acDlMTUFMdHkyWDBnQ0xZVHlRT2d1dld1RjlHbw?oc=5"
+        },
+        {
+          "title": "원·달러 환율, 전날에 이어 장중 2년2개월 만에 최저...1314원대 찍고 반등",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90ZjY0MXhPbkh1VTExa1lDaFJUY0RxYlhlT3JpeGN5VzU4VXFtb1pEc3A3UjdCekRVQnlweWhDM3kyamJxTEJpbGg4U3lvNWhWVXAzeFBCV29RZDNCQndJeFJwMEk?oc=5"
+        },
+        {
+          "title": "환율, 수출업체 네고 물량에 연저점 경신…1310원대 중반까지 하락",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wcnowSWZwWkkzS1JEVU1SbUlnYWxOMTRUUUFhQVU2M0I0aHdkLXU3WERzc2ZGcXd0VVo5b1VpYjVhWE9Cd1psa1d2cExZYmpYbXAxcEFPVUFUUdIBWEFVX3lxTFBLeDMteGctR0xlVF8zR2x5SlliTldIT2oyTHdaNFFodE9MdEwzdHlYcUxzVFJ0cUZjQnMwMXlveUFDMUJHbmJzaWxWWDVwMElCWUhjOWRXWFY?oc=5"
+        },
+        {
+          "title": "[외환] 네고·코스피 상승에 1,310원대 진입…2년 2개월래 최저",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEakhrbkFqMVQyVUNRdTVMc3l3dWJHem5JYnlRbTk1aWVrWW9MUE1Pdlcwck5Db1lDYThIR2RVWUxrQ25mYnBTY1FkNURNOTFJY2oxRkppRHg3WHV4NEZDRDRhZVN5b1BHTVE4WTRscmrSAXRBVV95cUxOZmFDSXRyZS1HaVRJMFotYVNXdTFQbkZReTVuN2JUXzFSZWtnOHFtdDgwNi1VX25IMFdkYkNhbWRoUkFqTWo4SVhjNnVVSjZGempITHltcnB0OWxQclJ3OGFkdzJKR2dRdmN3NHpkOXNBajJ5dw?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "외국인 증시 수급",
+      "emoji": "📈",
+      "impact": 2,
+      "impact_reason": "국내 증시 급락과 외국인 매도세가 원화의 추가 강세를 제한",
+      "headline": "증시 급락과 외국인 매도세에 환율 낙폭 축소",
+      "bullets": [
+        "국내 주식시장에서 코스피가 급락하고 외국인 투자자의 대규모 매도세가 이어지며 환율 하락을 제한했다.",
+        "장중 저점을 기록했던 원·달러 환율은 증시 약세와 달러 매수 공세에 낙폭을 되돌리며 1,320원으로 마감했다."
+      ],
+      "sources": [
+        {
+          "title": "'암호 공포'에 오픈AI 쇼크까지…돌변한 외국인, 1.4조 팔아치웠다",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjdTQyUWk2V2ttZjFFVHRKald3WXduVkUyZ1oyaTFvWWhhRTY0ZW9ldXVUaHJVMk83NXZlRmY4MjhJWnFXRkcxbV9FSDQyUW80?oc=5"
+        },
+        {
+          "title": "원·달러 환율, 2년 2개월 만에 최저치 경신…증시 급락에 반등",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55ams0RWVYQlBLb2RFcGZ0WE5CSmxORUlCWlZHOE05R1BEUEJMbFJtMTdBSHJyb2RBOER4VEJrNi1hcWNhclk4M0h6NTZBRVc1TnNrVHliVHhfMVRaOVQ0dVFKb1hkZEZ2dE9qd2hOanTSAXRBVV95cUxPRlhFQlEwZEVfbnhydEYwQzhSOUhnOUs3X3FDcUdkUTkyaFRFcjFtN3k3SXk0aGM0YVJjSzJzYVcxeGpJZDBKWFBSS3E0bTNHdzhpVEEzbk5WY2FrQ3paME81OFp4VUFjXzdzV3lObXRWRVpMTw?oc=5"
+        },
+        {
+          "title": "외환｜원화 강세 꺾였다…증시 폭락에 달러 매수 공세",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uMGRMYTZYVko2b0pyVGJZRW5kb21XMUFlRXI1bkZ6ZGVvUzctU0FvOUQ0NVBnNVJUN085OTVsSFVMa0dTMEFWdWtLUU1DOVVFOFdIOFJhZFNGa2hJanNWNmpsdERXU0hiS0E?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "high",
+  "heat_reason": "미국 11월 고용보고서 D-0",
+  "title_badge": "⚡ 오늘 주목",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": []
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}

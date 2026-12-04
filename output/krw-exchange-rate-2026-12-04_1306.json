@@ -1,0 +1,82 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-04T13:06:47.650396+00:00",
+  "window_hours": 24,
+  "count": 10,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgjexphePjKEfQtzvvAE, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "“달러 환전해둘까” 2년만에 가장 싸다…내년 전망 ‘보나마나’라는데",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9POWM3NFlIdTZnSVpMU1JMUzJpa0RXQkpJRjItRERXVWV2ZFZnMWU2R1liS3NqLVRMOFA1MnJMT0ItbFJBVkttdlM5MkhDbFFmeTI5UQ?oc=5",
+      "summary": "“달러 환전해둘까” 2년만에 가장 싸다…내년 전망 ‘보나마나’라는데 매일경제",
+      "source": "매일경제",
+      "date": "2026-12-03T20:49:52+00:00"
+    },
+    {
+      "title": "엔화 820원에 환전하려 했는데 “700원대까지 떨어진다고?”…증권가 전망 보니",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5INjdSeHMyWjdHczJNOEQtVFlSUEM1RVBLaWkxLUU0NzBkS29ycGF3Z3piQTFmblVaakQ0ZXhxOFFiQzlodS1lb3N4LUpCOHRWWHfSAVNBVV95cUxOTjlvRnhnTmxET015LUtOTUhDclBrTGI1bHJ3Q1JqOG1TTDJ6SEFYNWJBQWlpOHVkYlprSnRpYTdpbGdaS0xEZG9LYURJTjBkS0hpVQ?oc=5",
+      "summary": "엔화 820원에 환전하려 했는데 “700원대까지 떨어진다고?”…증권가 전망 보니 서울경제",
+      "source": "서울경제",
+      "date": "2026-12-04T01:20:59+00:00"
+    },
+    {
+      "title": "오늘 달러 환율·엔화 환율 12월 4일 전망...원달러 1315원대·엔화 19년 만에 최저 : 일반",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wdlJXVW8zN0ZGanZpZ3Nlc1VFVWQ0MUZZeGdFRG5NSzRzaDlDaEhlOTVla01mR0V6eEFwc2Z5U0VDeWZtRUp3ODVUbU02QjZydHpUUVRzSQ?oc=5",
+      "summary": "오늘 달러 환율·엔화 환율 12월 4일 전망...원달러 1315원대·엔화 19년 만에 최저 : 일반 크리스천투데이",
+      "source": "크리스천투데이",
+      "date": "2026-12-04T03:30:05+00:00"
+    },
+    {
+      "title": "글로벌 긴축 종료에 원화 강세 무게…내년 1200원대 가나",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nOXFaVm1iYmNMSmt3WjZiMG1MM21xZWZFcEFQRTQ4Wlh6TnZuV1RkeUI2RUdZMnp2RUoteDBobENpVTBSUjhJOHdNVERxSzliY2JsZEg1SElpRFI3SzR2YzdDOERDcDZ6VE85TC10MWdWcjk30gF0QVVfeXFMTWc5cVpWbWJiY0xKa3daNmIwbUwzbXFlZkVwQVBFNDhaWHpOdm5XVGR5QjZFR1kyenZFSi14MGhsQ2lVMFJSOEk4d01URHFLOWJjYmxkSDVISWlEUjdLNHZjN0M4RENwNnpUTzlMLXQxZ1ZyOTc?oc=5",
+      "summary": "글로벌 긴축 종료에 원화 강세 무게…내년 1200원대 가나 포인트데일리",
+      "source": "포인트데일리",
+      "date": "2026-12-04T07:32:50+00:00"
+    },
+    {
+      "title": "국금센터 \"내년 세계경제 3%대 중반 성장…원화 강세 압력 지속\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96MmZ0Q1BHZ0JGaHBKVzNQYW1LSjJzeFRLU0YyQ19pcVpveW1HSlgzZERKN210RTF3R3E3RHUwdDRQZW1jVUpNcnBESXZtUjc3cXpfZ2ZsM1oyelNKcDVOa1JrYWVPVEFsbmxENg?oc=5",
+      "summary": "국금센터 \"내년 세계경제 3%대 중반 성장…원화 강세 압력 지속\" ER 이코노믹리뷰",
+      "source": "ER 이코노믹리뷰",
+      "date": "2026-12-03T21:50:00+00:00"
+    },
+    {
+      "title": "[신윤우의 외환분석] 네고 업고 한 걸음씩 아래로 |",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qc1pVNGQxbzJmaXBkZ01JUHFkZlZfSTNOWUg1cmU3VGo3ZTFBa3hRVUc5emNFMU9QQTNIVkJLc2pHYmFseC1FNTJURHU4VTVKbFhDRTZpVWNvUUVmZ3ZUSGtzZ0Z2cWR3OGJJc01BUkhQOGtu?oc=5",
+      "summary": "[신윤우의 외환분석] 네고 업고 한 걸음씩 아래로 | 연합인포맥스",
+      "source": "연합인포맥스",
+      "date": "2026-12-04T01:02:38+00:00"
+    },
+    {
+      "title": "美 달러 21개월 만에 최고…원·달러 환율 1320원대 공방 전망",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TZzlOXy1kd1l0YlVxTGFQejJ2dnFJaTJJZmRXSUxtUWZTSVVYb0c1VjVSRDduSWlQNWJ0XzVjVzUtOEJvMDNQVUExUjFVZXU4TEM5Y3ZVUlAybEhlaWp3?oc=5",
+      "summary": "美 달러 21개월 만에 최고…원·달러 환율 1320원대 공방 전망 조세일보",
+      "source": "조세일보",
+      "date": "2026-12-03T23:33:44+00:00"
+    },
+    {
+      "title": "160엔 vs 147엔 — 2027년 엔화 환율, 기관 전망이 갈리는 세 가지 이유",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkFaSURFMjlmUVlqcGVUbUNMY0ZWTmRtVDRBbzNJdXU3M3NfUWtuak9GLW1Mc0tvRzZZTmR0aHNVdXppOTZUTUdXYzYyUjRVeWc2anctUFF5QlZhSFFMRkoyUS1EMWVXRm1WVk9hTnNPQ2NoSEFLMzRWdWZfclBaRjNqUlFXcWZ4c2c?oc=5",
+      "summary": "160엔 vs 147엔 — 2027년 엔화 환율, 기관 전망이 갈리는 세 가지 이유 Mitrade",
+      "source": "Mitrade",
+      "date": "2026-12-03T15:34:00+00:00"
+    },
+    {
+      "title": "820원대 원·엔 환율 19년만에 '최저'…\"당분간 엔화 약세 불가피\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5X1pldE9qNUl0ZUpTUWZZdnk1Y3h6YmVTaVNxTDV4clE0ZmVvYTRLYnk2aF9VWDNaYkVGUlNfZnBpNmxtLUpxdnRXNHgzQ1BneGNOdndOc19aQTZVZC00atIBeEFVX3lxTFBneHk5TjFBZmhNbExQbXhlY3ZwVjBTQWNKZjJhZnpYRGtJZlNwMDY2NnQ4cHRRZGUtTTVRcm5JLWE0Y0E0WWRkRldFZ3g1NVdPc2lMbFg2QnVORGtoYXpPV0RLcTdxYUNzeWVMTUM5ZDlxSC1GR0swSg?oc=5",
+      "summary": "820원대 원·엔 환율 19년만에 '최저'…\"당분간 엔화 약세 불가피\" 뉴시스",
+      "source": "뉴시스",
+      "date": "2026-12-04T01:51:06+00:00"
+    },
+    {
+      "title": "외환｜원화 강세 꺾였다…증시 폭락에 달러 매수 공세",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uMGRMYTZYVko2b0pyVGJZRW5kb21XMUFlRXI1bkZ6ZGVvUzctU0FvOUQ0NVBnNVJUN085OTVsSFVMa0dTMEFWdWtLUU1DOVVFOFdIOFJhZFNGa2hJanNWNmpsdERXU0hiS0E?oc=5",
+      "summary": "외환｜원화 강세 꺾였다…증시 폭락에 달러 매수 공세 OBC 뉴스",
+      "source": "OBC 뉴스",
+      "date": "2026-12-04T10:53:10+00:00"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-04T13:07:42.292462+00:00",
+  "today_kst": "2026-12-04",
+  "guide": "오늘 밤 발표되는 미국 11월 고용보고서가 이번 주 원/달러 환율의 최대 분수령입니다. 고용 지표 결과에 따라 연준의 통화정책 전망과 달러화 방향성이 급변할 수 있으므로 발표 전 무리한 포지션 진입은 피해야 합니다. 급한 환전 수요가 아니라면 오늘 밤 시장 반응을 확인한 뒤 다음 주 예정된 굵직한 물가 및 통화정책 이벤트에 대비해 분할 매매로 대응하는 것이 안전합니다.",
+  "events": [
+    {
+      "date": "2026-12-04",
+      "time": "22:30",
+      "name": "미국 11월 고용보고서(비농업 취업자 수·실업률)",
+      "importance": 3,
+      "summary": "미국 연준의 금리 정책 경로를 가를 핵심 고용 지표로 결과에 따라 환율 변동성이 크게 확대될 수 있다.",
+      "why": "미국 노동시장의 냉각 여부는 연준의 향후 기준금리 결정과 직결되어 달러화의 방향성을 결정하는 핵심 변수이기 때문이다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "비농업 일자리가 예상치를 웃돌고 실업률이 낮게 나타나면",
+          "effect": "금리 인하 지연 우려로 달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "일자리 증가폭이 예상보다 둔화되고 실업률이 오르면",
+          "effect": "연준의 완화적 정책 기대가 커지며 달러화 약세로 원/달러 환율이 하락할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "반등 이어갈까…12월 첫 주 증시 가를 4대 이벤트, 한국 시간으로 총정리",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WOVN6elJYUEtGa1hzT1BWTDNyZEd0WkFEeHp0RzZtT1p0VkptYjJqOTlJeVVYc3lRVjYwbjFoVEo0SUJWRDYwZWpzMWo2aGRfVWV5REVucTc4c1kxdW5rN2l2WGtoeUZ3OVdmZDJuUXc?oc=5",
+          "snippet": "반등 이어갈까…12월 첫 주 증시 가를 4대 이벤트, 한국 시간으로 총정리 Investing.com 한국어"
+        },
+        {
+          "title": "[12월1주 글로벌 증시 캘린더] AI 실적만 볼 때 아니다…12월 첫 주 글로벌 증시, 고용·물가가 가른다",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yWTMxMEFMUjBtcVo2NXNiZTFwdFJaNlNiWmVNUVBidnZFaThFbVNjMDJyTW8yOE14WGwtRGZLMUxnSHllQXYteEczTnN4ekpEeHZ3RmJseE9YeVY5Unl3Yg?oc=5",
+          "snippet": "[12월1주 글로벌 증시 캘린더] AI 실적만 볼 때 아니다…12월 첫 주 글로벌 증시, 고용·물가가 가른다 https://www.theconnectmoney.com/"
+        },
+        {
+          "title": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXRnT0xXN2c2MURtdGZ1LURXMGRHcnIxYnFtX2IzeGVBSW5ZRklnOWtnNEY0eXZjSF91NV9zYldHd2RJVGtoT2VOMGlYajdfZmVJcmJZOE1WNFEtV3ZEUlFiRklwcDlDR1k3Rk1hQllCaUI2QWVlbTBIZHdqMTJJVA?oc=5",
+          "snippet": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각 이데일리"
+        },
+        {
+          "title": "[외환-주간] 젠슨 황에게 마이크를…美 고용 숫자는",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JOURpeV9PWW5lTEVZRE1xZmx6eTdjWlFmeWNFOElmX1JFQkVqSGdiMlQzbUpNQWhWRUxtc0tjaTVFT1o3S1NpNVo2RTNqMXBtNkNOSWZLVjQtUzZWMVdRSDhDN05keFFMekRrYjlUalc?oc=5",
+          "snippet": "[외환-주간] 젠슨 황에게 마이크를…美 고용 숫자는 연합인포맥스"
+        }
+      ]
+    }
+  ]
+}
