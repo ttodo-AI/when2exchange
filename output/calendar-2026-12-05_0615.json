@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-12-05T06:15:06.101491+00:00",
+  "today_kst": "2026-12-05",
+  "guide": "다음 주 가장 중요한 변수는 12월 10일 예정된 미국 12월 FOMC 기준금리 결정과 점도표 공개다. 이번 주 고용지표 소화 이후 연준의 추가 금리 인상 및 긴축 경로 전망에 따라 원/달러 환율이 크게 출렁일 수 있다. 달러 결제나 환전 수요가 있다면 이벤트 전후 변동성 확대를 감안해 분할 환전으로 위험을 분산하는 것이 바람직하다.",
+  "events": [
+    {
+      "date": "2026-12-04",
+      "time": "22:30",
+      "name": "미국 11월 고용보고서(비농업·실업률)",
+      "importance": 3,
+      "summary": "미국 노동시장 둔화 여부 확인에 따른 연준 금리 경로 가늠",
+      "why": "미국의 신규 고용과 실업률 변화는 연준의 통화정책 긴축 지속 여부를 좌우해 달러화 방향성에 직접적인 영향을 준다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "비농업 고용이 견조하고 실업률이 낮게 유지될 경우",
+          "effect": "긴축 장기화 우려로 미국 국채 금리와 달러화가 상승하며 원/달러 환율 상승 압력"
+        },
+        {
+          "cond": "고용 증가세가 크게 둔화될 경우",
+          "effect": "경기 둔화 및 금리 인하 기대가 부각되며 달러 약세로 원/달러 환율 하락 압력"
+        }
+      ],
+      "sources": [
+        {
+          "title": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXRnT0xXN2c2MURtdGZ1LURXMGRHcnIxYnFtX2IzeGVBSW5ZRklnOWtnNEY0eXZjSF91NV9zYldHd2RJVGtoT2VOMGlYajdfZmVJcmJZOE1WNFEtV3ZEUlFiRklwcDlDR1k3Rk1hQllCaUI2QWVlbTBIZHdqMTJJVA?oc=5",
+          "snippet": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각 이데일리"
+        },
+        {
+          "title": "[외환-주간] 젠슨 황에게 마이크를…美 고용 숫자는",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JOURpeV9PWW5lTEVZRE1xZmx6eTdjWlFmeWNFOElmX1JFQkVqSGdiMlQzbUpNQWhWRUxtc0tjaTVFT1o3S1NpNVo2RTNqMXBtNkNOSWZLVjQtUzZWMVdRSDhDN05keFFMekRrYjlUalc?oc=5",
+          "snippet": "[외환-주간] 젠슨 황에게 마이크를…美 고용 숫자는 연합인포맥스"
+        },
+        {
+          "title": "이번 주 주요 일정: 젠슨 황 의회 청문회 출석, 엔비디아 GTC 워싱턴 및 AWS 개막, 미국 11월 비농업 고용지표 주목",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb2xOU1VZNXotUFF4VXJiOVhJVFdKemlhRG9nc1NER1JyTUp1WXNWcmVlR1daOG1DYTR2TDBEaEdUbWY2eW9Nd3k4WDNRRlF6SzM5OXdxMWx0RkVKdFFiWUI5SUotci0zaWZXQktmTEtSZmZfdWhSSzNCMVhiVkVKa3djMk9RVlFtbjhTUFRUdkFHQkNRNGtDUWRqdHJnaG9rV2ozUWtsLXU0UTV2b3hvWWhIS0tGdUdfMGJsYnBZSWhReTdzUlU2b2I3ODM2UlFQ?oc=5",
+          "snippet": "이번 주 주요 일정: 젠슨 황 의회 청문회 출석, 엔비디아 GTC 워싱턴 및 AWS 개막, 미국 11월 비농업 고용지표 주목 TradingKey"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "04:00",
+      "name": "미국 12월 FOMC 기준금리 결정",
+      "importance": 3,
+      "summary": "연준의 기준금리 결정 및 점도표를 통한 향후 통화정책 경로 확인",
+      "why": "연준의 금리 결정과 함께 공개되는 경제전망 점도표는 한미 금리차와 글로벌 달러화 향방을 결정짓는 핵심 분기점이다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "매파적 동결 또는 추가 인상 신사 및 점도표 상향 조정 시",
+          "effect": "달러화 강세가 심화되며 원/달러 환율 상승 압력 확대"
+        },
+        {
+          "cond": "금리 인상 사이클 종료 시사 및 비둘기파적 발언 시",
+          "effect": "긴축 우려 완화로 위험선호가 회복되며 원/달러 환율 하락 압력"
+        }
+      ],
+      "sources": [
+        {
+          "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
+          "snippet": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대 https://www.theconnectmoney.com/"
+        },
+        {
+          "title": "[크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVTB4UDg0YzdCUDdDNnJpZHZMVnlRbGhabV9RRzBXX3VWNjl5ZmVJTHZQSTVQNGdTdGR6cTlLUUtmY0RLekpLTUFDcTBlOUtFZ2hZR3l3?oc=5",
+          "snippet": "[크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까 지디넷코리아"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-05T06:13:44.471690+00:00",
+  "window_hours": 24,
+  "count": 3,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chi5xnShEQQJsFgA2cWxR, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "반도체가 벌어온 달러에 원화값 1320원대로…내년 1200원대 전망도",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJTHJPTnI3RHFldmdZOHRUbkV2eXVJUmp2Y2ZWdG9GZ1JYZnN4NE1kMExYamRBd2s4RjZXYjN0WGNrTExEcVNyVVQteXd1WVc4dTEwTWpTU1lxa0gzSFRIRNIBeEFVX3lxTFBhTzVTN3lyenBMaGlENjM2UExrbGFYQlBSd2RkVExzYllBOWEwRnFWN3dMTkZGdXhCcXh6X3FWS0FPdzhWUDYwbXp3OG1iN1hTcXh3azhBdHljR0daLTExaGpxcXhuRnJWb092dzlsWkxfYi00T1gzeA?oc=5",
+      "summary": "반도체가 벌어온 달러에 원화값 1320원대로…내년 1200원대 전망도 뉴시스",
+      "source": "뉴시스",
+      "date": "2026-12-04T22:00:00+00:00"
+    },
+    {
+      "title": "글로벌 긴축 종료에 원화 강세 무게…내년 1200원대 가나",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nOXFaVm1iYmNMSmt3WjZiMG1MM21xZWZFcEFQRTQ4Wlh6TnZuV1RkeUI2RUdZMnp2RUoteDBobENpVTBSUjhJOHdNVERxSzliY2JsZEg1SElpRFI3SzR2YzdDOERDcDZ6VE85TC10MWdWcjk30gF0QVVfeXFMTWc5cVpWbWJiY0xKa3daNmIwbUwzbXFlZkVwQVBFNDhaWHpOdm5XVGR5QjZFR1kyenZFSi14MGhsQ2lVMFJSOEk4d01URHFLOWJjYmxkSDVISWlEUjdLNHZjN0M4RENwNnpUTzlMLXQxZ1ZyOTc?oc=5",
+      "summary": "글로벌 긴축 종료에 원화 강세 무게…내년 1200원대 가나 포인트데일리",
+      "source": "포인트데일리",
+      "date": "2026-12-04T07:32:50+00:00"
+    },
+    {
+      "title": "외환｜원화 강세 꺾였다…증시 폭락에 달러 매수 공세",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uMGRMYTZYVko2b0pyVGJZRW5kb21XMUFlRXI1bkZ6ZGVvUzctU0FvOUQ0NVBnNVJUN085OTVsSFVMa0dTMEFWdWtLUU1DOVVFOFdIOFJhZFNGa2hJanNWNmpsdERXU0hiS0E?oc=5",
+      "summary": "외환｜원화 강세 꺾였다…증시 폭락에 달러 매수 공세 OBC 뉴스",
+      "source": "OBC 뉴스",
+      "date": "2026-12-04T10:53:10+00:00"
+    }
+  ]
+}

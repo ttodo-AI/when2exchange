@@ -1,0 +1,132 @@
+{
+  "generated_at": "2026-12-05T06:14:30.817034+00:00",
+  "card_title": "수출 네고 쏟아지며 장중 연저점",
+  "tldr": [
+    "원/달러 환율은 수출업체의 달러 매도에 장중 1,310원대까지 떨어졌으나 장 막판 되돌려 어제보다 내린 1,320원에 마감했어요.",
+    "미국의 11월 일자리가 감소세로 돌아서며 달러가 약해진 데다 반도체 수출 대금이 쏟아졌지만, 국내 증시 폭락에 외국인이 주식을 팔며 하락폭을 줄였어요.",
+    "다음 주 미국 연방공개시장위원회(FOMC) 회의에서 연준이 금리에 대해 어떤 태도를 보일지가 다음 흐름의 핵심이에요."
+  ],
+  "overall_why": "미국 11월 일자리가 6천 개 감소하는 고용 쇼크로 달러 약세 압력이 커진 가운데, **반도체 수출 호조에 따른 달러 매도 물량**이 쏟아지며 환율은 장중 2년 2개월 만의 최저치인 1,310원대까지 밀려났다. 하지만 국내 증시가 5% 넘게 급락하고 외국인이 1조 4천억 원 이상 주식을 순매도하자 **외국계 은행의 달러 매수 공세**가 유입되면서 전일대비 하락한 1,320원으로 마감했다.",
+  "factors": [
+    {
+      "name": "한국 경제·수출",
+      "emoji": "🏭",
+      "impact": 5,
+      "impact_reason": "반도체 중심의 수출 호조와 달러 매도 물량이 장중 2년 2개월 만의 최저치를 이끈 핵심 동력으로 작용",
+      "headline": "반도체 수출 달러 유입에 환율 장중 1,310원대 진입",
+      "bullets": [
+        "반도체를 비롯한 사상 최대 수출 호조에 힘입어 기업들이 보유한 달러를 원화로 바꾸는 매도 물량이 대거 쏟아졌다.",
+        "수출업체 네고 물량이 시장을 주도하면서 환율은 장중 1,318.5원까지 떨어져 2년 2개월 만에 가장 낮은 수준을 기록했다."
+      ],
+      "sources": [
+        {
+          "title": "[외환] 원·달러 장중 1318.5원…수출 달러 매도 몰려",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMkkzWXhleGVOalJrYTVBVExpWmdKV3E4QnBJS2M5MHAzQVJsNDRFTjh1Q0FqTDlodnVuVXZiQXZnOVhKcTdpOVYtWkltZUpwNU5kNE9KSHZJM09Nc3F0SVFaWEJaWG8?oc=5"
+        },
+        {
+          "title": "반도체가 벌어온 달러에 원화값 1320원대로…내년 1200원대 전망도",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJTHJPTnI3RHFldmdZOHRUbkV2eXVJUmp2Y2ZWdG9GZ1JYZnN4NE1kMExYamRBd2s4RjZXYjN0WGNrTExEcVNyVVQteXd1WVc4dTEwTWpTU1lxa0gzSFRIRNIBeEFVX3lxTFBhTzVTN3lyenBMaGlENjM2UExrbGFYQlBSd2RkVExzYllBOWEwRnFWN3dMTkZGdXhCcXh6X3FWS0FPdzhWUDYwbXp3OG1iN1hTcXh3azhBdHljR0daLTExaGpxcXhuRnJWb092dzlsWkxfYi00T1gzeA?oc=5"
+        },
+        {
+          "title": "[외환] 强달러에도 '킹원화' 유지…1,320원 하회 마감",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LX2MwUHVOQmxUTFZ5a2JUeHhHOWZES3ZETkxTUE14VXQ3aVIxaHNrNlBjNmhJRTB0ZzNheXJxSndycGRDMThEVHVibXowMGZ1VjI3M1dtRUJuaG5Eb0R4Q3BOM1hrVktubHExTi1IWElOR1pG0gF0QVVfeXFMTktfYzBQdU5CbFRMVnlrYlR4eEc5ZkRLdkROTFNQTXhVdDdpUjFoc2s2UGM2aElFMHRnM2F5cnFKd3JwZEMxOERUdWJtejAwZnVWMjczV21FQm5obkRvRHhDcE4zWGtWS25scTFOLUhYSU5HWkY?oc=5"
+        },
+        {
+          "title": "사상 최대 수출 풍부한 달러... 환율 2년 2개월 만에 장중 1310원대",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjhvV2cxV0Y3NEVxNlZ4YWZuOUlRQjF6RG1fVmZHWHp6WUNfOGxfd1BxdHBXRnBtbjdTNkR5OFBZTXpMT1VXcEVtOVg3Nmc2c0dfN0hva1U1M2wwRDVfS242cTBRWFc4X1dTM1ZzU0RnNm1iTGNBN0JrWDFkVDdFOENSSjc?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 4,
+      "impact_reason": "미국 고용지표 쇼크로 연준의 금리 인하 기대가 부각되며 달러화와 미국 국채금리가 동반 하락",
+      "headline": "미 11월 고용 쇼크에 국채금리·달러 동반 하락",
+      "bullets": [
+        "미국 11월 비농업 일자리가 9만 개 증가할 것이라던 시장 예상과 달리 6천 개 감소로 발표되며 고용 충격을 안겼다.",
+        "고용 시장 냉각으로 연준의 긴축 완화 기대가 커지자 미국 국채금리가 급락하고 달러화도 하락세로 돌아섰다."
+      ],
+      "sources": [
+        {
+          "title": "미국 고용지표 11월 일자리 6천 개 감소, 임금 0.2%… 예상 9만 개 증가와 정반대, 저는 하루 기다렸다가 연준을 봅니다",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOE9BWW5CemoyY2daZGItTGF2cHM1enRVNDVyZFBMaEVWZnhYV3Q0UG9vNXk2cVNrb2NzWERxcHMySmhZNTFPM2pHeXF5YVlkNnY3Ylh6RVlZRHUxVlRpWGcyTnpYVENSM3lYT1lfSzRGWF9vcFMyZ2ZZaWJGZ0NGRDBJeVV4LWsxSDdoN3VqOVNYLXNR?oc=5"
+        },
+        {
+          "title": "[뉴욕 금·채권·달러] 미 고용 쇼크에 국채금리·달러 하락…금 3786달러 급반등",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FNzhvbFQwZUoyRjNfVFJzOE5vcC1mb0NGcnVCQmVZYk9YaFQ0T3JTclNkV25od09xU2dvcHdoNC1oTWRwbjU5NGYyTXhrcS1kT0t1WFYxUzA?oc=5"
+        },
+        {
+          "title": "[오늘의금시세] 금값 급락 뒤 반전…美 고용 충격에 월요일 국내 금값은",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RRnJYZ0NpamFtVDd5MkU1eTJLYk0tOXZ0TmhFV3Z5cWZPYmlUSFo1QUJZazhGWTg5SDVzTU9yUWRzUW5fcGlIVjAtLW8ya0tZSVd0M3Itb3dFNkhfRWVrakVDdHQwOVpteENSNlZGeUxLZw?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "외국인 증시 수급",
+      "emoji": "📈",
+      "impact": 3,
+      "impact_reason": "오픈AI발 기술주 쇼크로 국내 증시가 급락하고 외국인이 대규모 주식 순매도에 나서며 환율 하락을 제한",
+      "headline": "국내 증시 5% 급락에 외국인 1.4조 원 순매도",
+      "bullets": [
+        "오픈AI발 인공지능 충격과 암호화폐 급락 여파로 코스피 지수가 5% 넘게 폭락하며 5,300선을 내줬다.",
+        "외국인 투자자가 하루 만에 1조 4천억 원어치의 주식을 팔아치우며 환율의 추가 하락을 가로막고 반등을 이끌었다."
+      ],
+      "sources": [
+        {
+          "title": "'암호 공포'에 오픈AI 쇼크까지…돌변한 외국인, 1.4조 팔아치웠다",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjdTQyUWk2V2ttZjFFVHRKald3WXduVkUyZ1oyaTFvWWhhRTY0ZW9ldXVUaHJVMk83NXZlRmY4MjhJWnFXRkcxbV9FSDQyUW80?oc=5"
+        },
+        {
+          "title": "오픈AI발 충격에 코스피 5% 급락...5300선 내줘 [마감시황]",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oU3BOLVJsRlA2ZXRIbkV2M2FmUnFwaUwtd2hfeTVBYkJUU19LMjFqRGx0U1Q4YVlqalJya2gwUkF2ejRBbkVGcG03UVJIc3ZVdkdILV9qLURKUHBEVDF5S29rb2E?oc=5"
+        },
+        {
+          "title": "[마감시황]코스피 5,241.55로 5.01% 급락 마감…외국인·개인 동반 매도",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6enF4LUtzZWZNVU9vcE02ZEJSNXZyNlVNVEdsMzEta3J2ZDJwYkU1YnJoT2RpejIxRExlelYtWXMtNV8zX2preUFGaUx5dGxHdGZsMkgxMmxPaklFY28zeWZoWQ?oc=5"
+        },
+        {
+          "title": "[증시 인싸잇] 오픈AI發 AI 쇼크에 코스피 5% 급락… 양대 시장 매도 사이드카",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DQ2lEeUVFY1gtRk4tb0hfZFpSd1UxMHhYZGZqcVg0eW5GZkV3NjV0RzRTQjRxV0VWMDN5WDZ1SkhlZUU5aDJXbDQzMzBYbmJZRGFxakg1cC1CV3RUTDhGdnk0aw?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "그 외 환율 이슈",
+      "emoji": "🔎",
+      "impact": 2,
+      "impact_reason": "장 막판 외국계 은행의 달러 매수가 거세게 유입되며 연저점 부근에서 종가를 1,320원으로 끌어올림",
+      "headline": "연저점 터치 후 외국계 은행 매수세에 1,320원 마감",
+      "bullets": [
+        "장중 쏟아진 네고 물량으로 연저점을 경신했던 환율은 장 막판 외국계 은행의 집중적인 달러 매수 공세에 직면했다.",
+        "증시 급락에 따른 달러 매수 수요가 겹치며 장중 낙폭을 줄여 전일 대비 내린 1,320원으로 거래를 마쳤다."
+      ],
+      "sources": [
+        {
+          "title": "원·달러 환율, 2년 2개월 만에 최저치 경신…증시 급락에 반등",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55ams0RWVYQlBLb2RFcGZ0WE5CSmxORUlCWlZHOE05R1BEUEJMbFJtMTdBSHJyb2RBOER4VEJrNi1hcWNhclk4M0h6NTZBRVc1TnNrVHliVHhfMVRaOVQ0dVFKb1hkZEZ2dE9qd2hOanTSAXRBVV95cUxPRlhFQlEwZEVfbnhydEYwQzhSOUhnOUs3X3FDcUdkUTkyaFRFcjFtN3k3SXk0aGM0YVJjSzJzYVcxeGpJZDBKWFBSS3E0bTNHdzhpVEEzbk5WY2FrQ3paME81OFp4VUFjXzdzV3lObXRWRVpMTw?oc=5"
+        },
+        {
+          "title": "외환｜원화 강세 꺾였다…증시 폭락에 달러 매수 공세",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uMGRMYTZYVko2b0pyVGJZRW5kb21XMUFlRXI1bkZ6ZGVvUzctU0FvOUQ0NVBnNVJUN085OTVsSFVMa0dTMEFWdWtLUU1DOVVFOFdIOFJhZFNGa2hJanNWNmpsdERXU0hiS0E?oc=5"
+        },
+        {
+          "title": "[외환-마감] 연저점 봤지만…막판 '外銀 매수 공세'에 1,320원대로 상승",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40MlBkWkk5UVBibGVtS0QwanpiMlNyWmpQU2trYWR4NTR4RC1DMDNicWwtYlFBaWVpWlJtVVMzZzF2WmhaX0xmRmpoUURRU2FEcmNtejA2djRfWmJ3TTQtSFRsdnhSOFNGS2xGamplTlc?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "normal",
+  "heat_reason": "",
+  "title_badge": "",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": [
+      "주말(외환시장 휴장) — 변동 주장 주의"
+    ]
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}
