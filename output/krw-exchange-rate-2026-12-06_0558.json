@@ -1,0 +1,33 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-06T05:58:26.928337+00:00",
+  "window_hours": 24,
+  "count": 3,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chjxc3VB1kANGJeXAg7aR, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "[이번주 환율] 강달러 뚫고 2년여 만에 최저치…1300원선 향해 가나",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WZEJNWE40cFRoV05iUUhDSDlyX2UyYUU5Y2pLLVJMcEJ5Sl81UXhVNHlFMXh1SlFMX21RRzQ2QXdCdjhvYWptWXB1NEh3SkNPc0xYRXhaY0ZwVGxpcG5FSjZPSGltSXV1ZVdLS3hRRWNldw?oc=5",
+      "summary": "[이번주 환율] 강달러 뚫고 2년여 만에 최저치…1300원선 향해 가나 오피니언뉴스",
+      "source": "오피니언뉴스",
+      "date": "2026-12-06T03:28:27+00:00"
+    },
+    {
+      "title": "美금리인상에 물가까지…원화 강세 시험대[주간외환전망]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0JCcXl6X0lsaFFzai1za3VCQWtSczZXYnNnaG1UMlpPNWlZLTJVMllYWXBhNW5qdlNrRGJVZWNKX1YzN3l4d2Q4bEdzdm1OZU00Wjh5SV9yeTE2eTZuOTMzLW9FY1dwNmV1SnJGNWxwRFJ4RVFQUkxJR1dTSVh6ZA?oc=5",
+      "summary": "美금리인상에 물가까지…원화 강세 시험대[주간외환전망] 이데일리",
+      "source": "이데일리",
+      "date": "2026-12-05T22:00:03+00:00"
+    },
+    {
+      "title": "2026년, 2027~2028년 및 향후 EURUSD 예측 및 전망",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORi11ZUotZm1OV0JYQ0FDYjJyUGJuUGdNdEtub0FDZm44YVJ4b01CN2UyTTctUl92aUp5b2t0eDlheGFQVWR0SzRKZVFxWWtwQUNWa1VIcUZpVThxLWEyNS1LMGhwaTlqOUI3cWtlRzVIQVoydVc0TGpmaGdSZzBuNkRQd1JQeFhxSHg5cXZUNTQ4Zw?oc=5",
+      "summary": "2026년, 2027~2028년 및 향후 EURUSD 예측 및 전망 LiteFinance",
+      "source": "LiteFinance",
+      "date": "2026-12-05T18:19:10+00:00"
+    }
+  ]
+}

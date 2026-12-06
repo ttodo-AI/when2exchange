@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-06T05:59:40.350178+00:00",
+  "today_kst": "2026-12-06",
+  "guide": "다음 주에는 10일 새벽 미 연준의 12월 FOMC 회의 결과와 같은 날 밤 예정된 11월 CPI 발표가 겹쳐 원/달러 환율의 방향을 결정지을 최대 분수령이 될 전망이다. 통화정책 점도표와 물가 지표에 따라 환율 급등락이 나타날 수 있으므로, 달러 실수요자라면 발표 전후의 변동성을 경계하며 분할 매수로 대응하는 것이 안전하다.",
+  "events": [
+    {
+      "date": "2026-12-04",
+      "time": "22:30",
+      "name": "미국 11월 고용보고서",
+      "importance": 3,
+      "summary": "매파적 요소가 확인되며 연준의 금리 인하 기대가 일부 후퇴하고 달러화가 지지력을 받았다.",
+      "why": "미국의 고용 시장 둔화 속도는 연준의 기준금리 인하 속도를 직접 결정짓는 가장 중요한 지표다.",
+      "result": "미국의 11월 일자리가 예상치(9만 개 증가)와 달리 6천 개 감소하는 고용 쇼크를 나타내자, 원/달러 환율은 1,310원대로 하락했다.",
+      "scenarios": [],
+      "sources": [
+        {
+          "title": "반등 이어갈까…12월 첫 주 증시 가를 4대 이벤트, 한국 시간으로 총정리",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WOVN6elJYUEtGa1hzT1BWTDNyZEd0WkFEeHp0RzZtT1p0VkptYjJqOTlJeVVYc3lRVjYwbjFoVEo0SUJWRDYwZWpzMWo2aGRfVWV5REVucTc4c1kxdW5rN2l2WGtoeUZ3OVdmZDJuUXc?oc=5",
+          "snippet": "반등 이어갈까…12월 첫 주 증시 가를 4대 이벤트, 한국 시간으로 총정리 Investing.com 한국어"
+        },
+        {
+          "title": "[뉴욕채권-주간] 매파적 구석 있었던 고용보고서…FOMC의 선택은",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14aXNTSTU3cFdHS3lCeTNoMHZVUzhZSDJ4WUtUZDBHVERpSXRMZEpmWVFYVnlYbTVUckFVazBKOVVaN19nT3pqUzQwY0VwNmxJSnNDUXBadG0tQnBxbUo0STNSaXhiaF9tcDBjbUU3OHh6QQ?oc=5",
+          "snippet": "[뉴욕채권-주간] 매파적 구석 있었던 고용보고서…FOMC의 선택은 KB Think"
+        },
+        {
+          "title": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXRnT0xXN2c2MURtdGZ1LURXMGRHcnIxYnFtX2IzeGVBSW5ZRklnOWtnNEY0eXZjSF91NV9zYldHd2RJVGtoT2VOMGlYajdfZmVJcmJZOE1WNFEtV3ZEUlFiRklwcDlDR1k3Rk1hQllCaUI2QWVlbTBIZHdqMTJJVA?oc=5",
+          "snippet": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각 이데일리"
+        },
+        {
+          "title": "[외환-주간] 젠슨 황에게 마이크를…美 고용 숫자는",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JOURpeV9PWW5lTEVZRE1xZmx6eTdjWlFmeWNFOElmX1JFQkVqSGdiMlQzbUpNQWhWRUxtc0tjaTVFT1o3S1NpNVo2RTNqMXBtNkNOSWZLVjQtUzZWMVdRSDhDN05keFFMekRrYjlUalc?oc=5",
+          "snippet": "[외환-주간] 젠슨 황에게 마이크를…美 고용 숫자는 연합인포맥스"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "04:00",
+      "name": "미국 12월 FOMC 기준금리 결정 및 점도표 공개",
+      "importance": 3,
+      "summary": "연준의 올해 마지막 금리 결정과 향후 금리 전망에 따라 글로벌 달러화의 단기 추세가 결정된다.",
+      "why": "연준의 기준금리 방향성과 점도표상 최종 금리 수준은 한미 금리차와 달러화 가치에 절대적인 영향을 미친다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "점도표나 성명서가 매파적으로 해석되면",
+          "effect": "금리 인하 지연 우려에 달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "금리 인하 기조를 재확인하며 비둘기파적 신호를 주면",
+          "effect": "달러화가 약세를 나타내며 원/달러 환율이 하락 압력을 받을 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
+          "snippet": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대 https://www.theconnectmoney.com/"
+        },
+        {
+          "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZdIBYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZQ?oc=5",
+          "snippet": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI 연합뉴스"
+        },
+        {
+          "title": "[주간프리뷰] 금리 인상에 CPI, 브로드컴 실적까지…산타 랠리의 운명을 가른다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBQVdXVUFCRHlsejY2bG9rd3MzY1FKcHpSQ1R6TDF6czlqNy1oT2hWNXhoeWxYVWhWakc2eWRiQjlUZ3hnTmlwenJ0d2had0g0ZUxQNjkwSHV1YkZlTjhHWUxkWDRrNWI2Z0hHRzJGdHBCbEnSAXdBVV95cUxNYUxONU5IeEsycExWaW5CbGxMNW9OamMwMGNia240cENwVjdINy1KM3pkdjBNTFdJTWpDeXRzV0tsV1Q4WjlkSmxCM0JLbUhubFlCOFpzOXVEWTdkZkJiYjZRcy0wVHZzRXNQS2VnQW1sdzRyMWlqNA?oc=5",
+          "snippet": "[주간프리뷰] 금리 인상에 CPI, 브로드컴 실적까지…산타 랠리의 운명을 가른다 머니네버슬립"
+        },
+        {
+          "title": "금시세 6일, 금값시세 전망…10일 새벽 금리·밤 물가",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zQzF2VzBRR0N3TDlxdE5BNkktUWhDS1ZnMER1R2k1UEtoVHJ5XzBZTDVaaWxkZ2xYektTaWpvY3hUZGlfaE9kN1Z2V2trYU9pV0daMEw2OU8wekRYRVZBVmZmZmRCNFNCcmFWVWdOdE5Sdw?oc=5",
+          "snippet": "금시세 6일, 금값시세 전망…10일 새벽 금리·밤 물가 톱스타뉴스"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "22:30",
+      "name": "미국 11월 소비자물가지수(CPI)",
+      "importance": 3,
+      "summary": "소비자물가 둔화세가 이어지는지 여부에 따라 차기 연준의 통화정책 기대가 재조정된다.",
+      "why": "물가 둔화 추세의 지속 여부는 연준의 추가 금리 인하 여력을 가늠하는 핵심 잣대다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "물가 상승률이 시장 예상치를 웃돌면",
+          "effect": "인플레이션 경계감으로 달러화가 강세를 띠며 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "물가 상승률이 시장 예상치에 부합하거나 밑돌면",
+          "effect": "물가 안정 안도감에 달러화가 약세를 보이며 원/달러 환율이 하락할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
+          "snippet": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대 https://www.theconnectmoney.com/"
+        },
+        {
+          "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZdIBYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZQ?oc=5",
+          "snippet": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI 연합뉴스"
+        },
+        {
+          "title": "[주간프리뷰] 금리 인상에 CPI, 브로드컴 실적까지…산타 랠리의 운명을 가른다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBQVdXVUFCRHlsejY2bG9rd3MzY1FKcHpSQ1R6TDF6czlqNy1oT2hWNXhoeWxYVWhWakc2eWRiQjlUZ3hnTmlwenJ0d2had0g0ZUxQNjkwSHV1YkZlTjhHWUxkWDRrNWI2Z0hHRzJGdHBCbEnSAXdBVV95cUxNYUxONU5IeEsycExWaW5CbGxMNW9OamMwMGNia240cENwVjdINy1KM3pkdjBNTFdJTWpDeXRzV0tsV1Q4WjlkSmxCM0JLbUhubFlCOFpzOXVEWTdkZkJiYjZRcy0wVHZzRXNQS2VnQW1sdzRyMWlqNA?oc=5",
+          "snippet": "[주간프리뷰] 금리 인상에 CPI, 브로드컴 실적까지…산타 랠리의 운명을 가른다 머니네버슬립"
+        },
+        {
+          "title": "금시세 6일, 금값시세 전망…10일 새벽 금리·밤 물가",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zQzF2VzBRR0N3TDlxdE5BNkktUWhDS1ZnMER1R2k1UEtoVHJ5XzBZTDVaaWxkZ2xYektTaWpvY3hUZGlfaE9kN1Z2V2trYU9pV0daMEw2OU8wekRYRVZBVmZmZmRCNFNCcmFWVWdOdE5Sdw?oc=5",
+          "snippet": "금시세 6일, 금값시세 전망…10일 새벽 금리·밤 물가 톱스타뉴스"
+        }
+      ]
+    }
+  ]
+}
