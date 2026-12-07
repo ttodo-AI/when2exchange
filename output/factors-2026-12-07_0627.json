@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-12-07T06:27:31.865943+00:00",
+  "card_title": "미 고용 부진에 안도하며 하락",
+  "tldr": [
+    "원/달러 환율은 미국 고용 지표 둔화 소식에 어제보다 내린 1,315원 수준을 나타내고 있어요.",
+    "미국의 일자리 증가세가 주춤해지며 연준의 추가 긴축 우려가 누그러지자 달러를 사려는 수요가 줄어들었어요.",
+    "사흘 뒤 발표될 미국 12월 기준금리 결정과 소비자물가지수 결과에 따라 환율 흐름이 다시 요동칠 수 있어요."
+  ],
+  "overall_why": "미국의 11월 **고용 지표가 부진하게 나오며 연준의 긴축 우려가 완화**되자 달러화 강세 흐름에 제동이 걸렸다. 여기에 국내 반도체 중심의 **수출 호조세가 원화 가치를 든든하게 받쳐주면서** 원/달러 환율은 어제보다 내린 1,315원 수준에서 움직였다.",
+  "factors": [
+    {
+      "name": "미국 경제지표",
+      "emoji": "📊",
+      "impact": 5,
+      "impact_reason": "발표된 미국 11월 고용 지표 부진이 긴축 우려를 꺾으며 오늘 환율을 끌어내린 가장 직접적인 원인으로 작용",
+      "headline": "미국 고용 둔화 소화하며 긴축 우려 완화",
+      "bullets": [
+        "미국의 고용 지표 둔화가 확인되면서 시장을 짓누르던 연방준비제도의 긴축 우려가 누그러졌다.",
+        "약한 고용 지표가 반영되면서 달러화 강세 압력이 완화돼 원/달러 환율은 1,310원대로 내려앉았다."
+      ],
+      "sources": [
+        {
+          "title": "[외환] 약한 美 고용 소화하며 1,310원대로…5.80원↓ |",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95NDctV3piYzFhYWg5LURvN2pfbVI4VTFhNjlNTzFsX3VjZ2VZU3UwTE50a1FTaFVOWVFRc1NhV3psQ2JWV2RibVRZTXdEbmxWbnlrRWJpbUdHOWpqNzZKTmlhOU9XM2V0WmgwUTk5OGh1WHRT?oc=5"
+        },
+        {
+          "title": "환율, 1310원대 후반에서 횡보…美 고용 부진에 긴축 우려 완화",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMb0s1MWJTS25GN3BRZW9hWmZqblhPT29iWXhnWUgyay1oQk1WdklKTFhoMHkxZnJKT2dhazBNeDBPbmxoWkFuMWlSb1ZWUWVEOVdfb2N3ZXc4TnNQdVE?oc=5"
+        },
+        {
+          "title": "유로존 인플레이션 둔화와 견조한 미국 지표에 달러, 연준 결정 앞두고 강세 예상",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVzU2MFRYTjhXRDVSZVdLdnJHMGZQZ2I2R2Z1c0RwdWNPSVFCODlSeWhNRnl4c1hQLXE5ZHJHVUo5ZzgyMnRaSU5kMTZSVkoyX05VWG1HMHhJMk9GaDFlOWNQZTdMRWh0Q05DM2s3MTdYYzB2TTZvLUp0WFNMSzNuUlJuQjBXbGxIN0xYUFQ1OTZZSDFBazF3OVNVMkNSZUZ2SUQxSXhiVTQ2VDltR2VSWXVvcGFuMndTSHdfRlJnbGsxa2VFTG95OWNCdU9MdjB2UmY0?oc=5"
+        },
+        {
+          "title": "[주간환율전망] 美 긴축 경계감 속 강달러···1320원대 눈치게임",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OX1AwQ3FGR0FQbVBlWTlqNnUxRHJmV0tMd0lNSmZ4VS1fVUpxMDJsb1FKdzl0X1lZT05kSkFEVXZJREpqektkemFSbENaNzFkSHMtMF9wTVA1dGVBU2hKNTJEMmdiRWRtTGc?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 경제·수출",
+      "emoji": "🏭",
+      "impact": 4,
+      "impact_reason": "반도체 업황 개선과 수출 호조세가 원화 가치를 단단히 떠받치는 중장기 안전판 역할 수행",
+      "headline": "반도체 수출 호조에 따른 원화 강세 관측",
+      "bullets": [
+        "반도체 수출 호황이 이어지면서 원화 강세를 뒷받침하는 주요 요인으로 작용했다.",
+        "시장에서는 탄탄한 반도체 수출 호조를 바탕으로 내년 환율이 1,200원대까지 내려갈 수 있다는 전망이 나왔다."
+      ],
+      "sources": [
+        {
+          "title": "한국은 반도체로 달러 벌고 일본은 엔저 지속…100엔당 800원 시대 오나",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJZDJUbzc0azVJZThWektjT0tLY1M2bGF6ZWo2R2Y3ZzZ0Sl8weERORkJFcldlZjVoaDB4dk16Wnl2UzA3SjZuSWczTlFWZmJnZzVVcXhRRHN2azdZY0RpM0trNG1GUjh4TFhVWlY5bGRkWEdzQnUwMVpaY0c1QQ?oc=5"
+        },
+        {
+          "title": "반도체 수출이 떠받친 원화…내년 환율 1200원대 관측",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CUXlfb3RHTEtMaTNmVG9aZUU1Y0dLczFPNWl2S1MwbTA0U3lFTkNmWDRHejNySUh0M2tKOGx6cThVaUdiVkZJQlNJZDdEcXRtS2dNaVBXdU0wdFVYektDRUl1Y0lUaDNzM3U0TTliemrSAXRBVV95cUxOazRDelRLbGpaV3pLV2xzTjQwYmIzbUU0QTBOQ3MyZFp3MThaeTNMbTdDdTlLMEQwNEUxMWR3d01SNHN4aUpBeEtkbVN4c0MxcTJNeU1Bd1BNNl9Dcl9WcmdBcHQ3VTNMcFQ0U0I5VFhwYUNpZw?oc=5"
+        },
+        {
+          "title": "반도체 수출 호황에 원화 강세…환율 1200원대 전망",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsX1ZJSXZGRkRHRmRUTW42TDJod1FFd1NkRjVGX2FjOWFkbzRhR1NrQXBDSTZDMTVVRjY3UVl5bVdPdEJINnhnWnZuU1gxWmgtZ1JvMXpWSnNFNncwa0ZYVUtWZ2Q2THBlX0xEUA?oc=5"
+        },
+        {
+          "title": "\"내년 말 환율 1200원대로 내려간다\"",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnNVRVNQZmJCMWFodXM0elZmTnJ3S3BEZzN3ZHhQUkZZV0dfQmJHOExQM0JIaFhNSWtUaVV3NnJPcUl1UUszN2xKMjRrb0JYVzlSUXFaVnQyNFlSSGN0YmI5Sk9RaGR0cHRWWThWcFpfRmxJaVpSMjB1Ry04MmpyUw?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 3,
+      "impact_reason": "사흘 앞으로 다가온 미국 연준의 금리 결정을 앞두고 추가 긴축 신호에 대한 관망세 지속",
+      "headline": "미국 12월 FOMC 앞두고 짙어진 경계감",
+      "bullets": [
+        "미국 연방준비제도의 12월 기준금리 결정을 앞두고 추가 금리 인상 가능성과 통화정책 방향을 주시하는 분위기가 짙어졌다.",
+        "시장 전문가들은 이번 회의에서 연준의 추가 금리 인상 신호 여부가 환율의 주요 분수령이 될 것으로 내다봤다."
+      ],
+      "sources": [
+        {
+          "title": "12월 FOMC, 금리 0.25%p 인상 유력",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LZ3daYUxRbF9vV1Y2dEhkeHN6NmFtSE9wMWNUZVdwSDgwcUd4cGFfdGRzbXpKOGlsWjlIMVN2akVaNXRZeDZVQ0N6RUNMdHhXOHdBVGVxN0Jjd0JtbGk0dXpkbzJsYTFFa2hCeXZzVnI4S0RoQ2M00gF3QVVfeXFMTktnd1phTFFsX29XVjZ0SGR4c3o2YW1IT3AxY1RlV3BIODBxR3hwYV90ZHNteko4aWxaOUgxU3ZqRVo1dFl4NlVDQ3pFQ0x0eFc4d0FUZXE3QmN3Qm1saTR1emRvMmxhMUVraEJ5dnNWcjhLRGhDYzQ?oc=5"
+        },
+        {
+          "title": "iM증권 \"이번주 환율 1300~1350원 전망, 12월 FOMC에서 추가 금리인상 신호 주목\"",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FNlNEaHBzVDRWTXhoYnBrWkp2OTdlR0dqNTJMTDJXZl94TWdWaGdDTnRsX05NbGl1NVBJcnJxUE5zU2RqLVBtZlAtdXdlMnNoUFpCSm5Scnh0M05zVzBEeVZDa2RQb3l3ZzRSWVlQU3hYQW8?oc=5"
+        },
+        {
+          "title": "미국 연준 12월 금리 결정 임박…한국 경제 영향 주목",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPU0ozcGl2T2NaT2I4LXJkN282VHB4cHJOdkNka01PM2xKVzlXZUx2VzBLYkc4b1hVZDhKNE9sZFBEbUR0dmRlT3NXUkQzTUk?oc=5"
+        },
+        {
+          "title": "\"달러 추가 강세, 12월 FOMC 분수령\"",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WZkxtS2xyWURwWWNISXJSWUo1M2tEUFRBc2ppbWRiYmRWMVJqbDIyTFJ6VExNZDNWVTZUV2g2NEVGbnZmTXE5N1RyNmFLWEhxRnlRblFfTllhVi1RVlE?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 통화정책",
+      "emoji": "🇰🇷",
+      "impact": 2,
+      "impact_reason": "한국은행 금융통화위원의 긴축 선호 발언이 알려지며 원화 약세를 방어하는 보조 요인으로 작용",
+      "headline": "한국은행 금통위원의 금융안정 매파 발언",
+      "bullets": [
+        "한국은행 금융통화위원회에서 금융안정을 위해 높은 금리를 선호한다는 매파적 견해가 전해졌다.",
+        "동시에 불확실성과 내수 취약을 이유로 금리 인상에 반대하는 위원도 공존하는 등 금통위 내 엇갈린 시각이 확인됐다."
+      ],
+      "sources": [
+        {
+          "title": "[경제 포커스] 한은 금통위원 “불확실성 커져 기준금리 전망 ‘점도표’는 양날의 검”",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbjlJN19ULVE2LTlYM1A2UXo0SE5ZaTNScXN2TXlRZGs3V1dob1BJNVpUYUpKN2hMMTIxb0ZJdzdZaW9fVlRwSm5wdndmWnMyell2c2hDNEVBVXI3VDAzRl9laVVFWlR2TEIyQks3cGZSVmZHcjdNQUhuR2xxTzQyOVkwVzRRd9IBmgFBVV95cUxOYkpFZlpaeG50VGgzcmZZOU9USzctWktkRDV1dkFEVzFaTUFCSF9UV0VWTDd6aHFrZDhxbjdLNVVkc3BsbGRmUEh0SnpSTU10SHNVbzJhUzBqbnY4RE5NRzVIUWlwZEVkU19CUU9jY0FHMXBMRmFOTjJQNnYyN1FfZzBENUNKdUo4dlNnT0lQU093RWQzNTBJVk5n?oc=5"
+        },
+        {
+          "title": "김진일 위원 \"금통위원 2명, 불확실성-내수 취약 들어 금리 인상 반대\"",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CeXVybnNZbVgwWlZrWTdDeWJ6S2cxMlY1dGd3cjRzX2ZETDBGQU5DeW5iS0xTbW11VXVmcU5CdndOVHVIOXprZ1FkTjdWbzZpWkNBRlM0MUZLUQ?oc=5"
+        },
+        {
+          "title": "‘반클릭 매파’ 김진일 금통위원…“금융안정 위해 높은 금리 선호”",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWJBODdPNW9jSWhhVkhXS0N4WGd3UGl4N21jc2tNUEVPODlXdWlkSWI4N1dNZ0tPMTR0cW5WOU1aTm1GX1g1LUF4YlhZS3dXWk9sR0h2WnRrMnNLUkFyUDJRR2c3eENubTdSRXFsdTE3ZmZpdWdpc0hobFhkTTgyUg?oc=5"
+        },
+        {
+          "title": "'반클릭 위 매파' 김진일 위원 \"11월 전망 대체로 동의…금통위 내 거시·미시 우려 공존\"",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xakNpZE1fdUdIVjdheGRxT2JGYzU0R2NuMjVBNlh1S3JDM1hmNy1xUnZpamxuc1hrNEVVbjhHczc4RzdOZUc5RHRjZy1JSDh1OEdGLW4wZkJiNUJyWXV5Tg?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "normal",
+  "heat_reason": "",
+  "title_badge": "",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": []
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}

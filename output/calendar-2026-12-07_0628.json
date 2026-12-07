@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-12-07T06:28:09.747602+00:00",
+  "today_kst": "2026-12-07",
+  "guide": "이번 주 10일(목) 미국 11월 소비자물가지수(CPI)와 올해 마지막 연방공개시장위원회(FOMC) 금리 결정이 잇따라 예정되어 있어 주 후반 외환시장의 변동성이 크게 확대될 전망이다. 연준의 기준금리 결정과 내년 점도표 전망에 따라 달러화 방향이 급변할 수 있다. 달러 실수요자는 주요 이벤트 발표 전 분할 환전으로 변동성 위험을 낮추는 것이 유리하다.",
+  "events": [
+    {
+      "date": "2026-12-10",
+      "time": "22:30",
+      "name": "미국 11월 소비자물가지수(CPI)",
+      "importance": 3,
+      "summary": "미국 인플레이션 둔화 추세를 가늠할 핵심 지표가 발표된다.",
+      "why": "소비자물가 둔화 여부는 연준의 향후 금리 인하 속도와 달러화 가치에 직접적인 영향을 미치기 때문이다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "물가 상승률이 예상치를 웃돌 경우",
+          "effect": "금리 인하 지연 우려로 달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "물가 상승률이 예상치를 밑돌며 둔화세를 이어갈 경우",
+          "effect": "금리 인하 기대가 지속되며 원/달러 환율이 하락할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
+          "snippet": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대 https://www.theconnectmoney.com/"
+        },
+        {
+          "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZdIBYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZQ?oc=5",
+          "snippet": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI 연합뉴스"
+        },
+        {
+          "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5",
+          "snippet": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령 뉴시스"
+        },
+        {
+          "title": "[주간프리뷰] 금리 인상에 CPI, 브로드컴 실적까지…산타 랠리의 운명을 가른다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBQVdXVUFCRHlsejY2bG9rd3MzY1FKcHpSQ1R6TDF6czlqNy1oT2hWNXhoeWxYVWhWakc2eWRiQjlUZ3hnTmlwenJ0d2had0g0ZUxQNjkwSHV1YkZlTjhHWUxkWDRrNWI2Z0hHRzJGdHBCbEnSAXdBVV95cUxNYUxONU5IeEsycExWaW5CbGxMNW9OamMwMGNia240cENwVjdINy1KM3pkdjBNTFdJTWpDeXRzV0tsV1Q4WjlkSmxCM0JLbUhubFlCOFpzOXVEWTdkZkJiYjZRcy0wVHZzRXNQS2VnQW1sdzRyMWlqNA?oc=5",
+          "snippet": "[주간프리뷰] 금리 인상에 CPI, 브로드컴 실적까지…산타 랠리의 운명을 가른다 머니네버슬립"
+        },
+        {
+          "title": "주간 전망: 연준 금리 결정 이어 11월 CPI, 브로드컴 실적, 마이크론 자사주 매입, 스페이스X 락업 주목",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd3Z3V04xMEhDWi0yX0JHMHl4SDdNdGFBV2poVnlfR2ZZU1Z5Z3d2bnVCQzlsUHFPcTQ1eE1oVU15eC1TekVtMGQ2a1daR1Rrc3lIM1pPVi1BeE1Mb0Fxd0V3NGtIbXd4dFZsM2ttcERTUDc2azVaZ2ZkNXpsYlZNS1VseDNvU0VHYUd4ajhOWmhQbi1PSzhGSlk4VUJDbE1PS1A5LVBfMHRwVHlBYlZSaE1KakZGWEx0a25Mb1A4ZjBMTFZucUxmcW9nQzZQclNyd19PaEZsRDZvUFZJeDdWWDlvTHEyM0VkMWdN?oc=5",
+          "snippet": "주간 전망: 연준 금리 결정 이어 11월 CPI, 브로드컴 실적, 마이크론 자사주 매입, 스페이스X 락업 주목 TradingKey"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "04:00",
+      "name": "미국 12월 FOMC 기준금리 결정 및 점도표 발표",
+      "importance": 3,
+      "summary": "올해 마지막 기준금리 결정과 내년 금리 경로를 제시하는 점도표가 공개된다.",
+      "why": "연준의 기준금리 결정뿐 아니라 내년 금리 인하 횟수를 가늠할 점도표가 달러화의 중장기 향방을 좌우하기 때문이다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "점도표에서 내년 금리 인하 폭이 축소되거나 매파적 신호가 나올 경우",
+          "effect": "달러화 선호 심리가 강화되며 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "금리 인하 기조가 재확인되거나 비둘기파적 전망이 유지될 경우",
+          "effect": "달러화가 약세를 나타내며 원/달러 환율이 하락 압력을 받을 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
+          "snippet": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대 https://www.theconnectmoney.com/"
+        },
+        {
+          "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZdIBYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZQ?oc=5",
+          "snippet": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI 연합뉴스"
+        },
+        {
+          "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5",
+          "snippet": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령 뉴시스"
+        },
+        {
+          "title": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdlhJMzVWZE1LRHBTajRzeUpvclZldGQ4NEplekpoZlhuMFlQOTB4d1RwNEJsYnRQNnRKVU4wVEh3VndsMFhHVHRXZ3ZLUzRObFJQR1JQYVVuSlVVNW9tczRBVHVwZXZJMEhFcA?oc=5",
+          "snippet": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건 굿모닝경제"
+        },
+        {
+          "title": "[한주간 주요 경제·암호화폐 일정] 美 FOMC 금리결정 外",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ULU82Ul9OczhRZ2FidHZkbC1ILWZfbXV1bU1HV3lhbzNzLTVVZVJaenJLX2hkMEQ0VkZkNV9NSy10SkxEaEVsV2J5dDlIQUI4?oc=5",
+          "snippet": "[한주간 주요 경제·암호화폐 일정] 美 FOMC 금리결정 外 블루밍비트"
+        }
+      ]
+    }
+  ]
+}
