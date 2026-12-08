@@ -1,0 +1,61 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-08T09:57:24.034728+00:00",
+  "window_hours": 24,
+  "count": 7,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chp4SpiBqQcLt6vN123fd, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "[기획] 연말 '반도체 달러' 매도에 엔화 반등까지…환율 추가 하락하나",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UelF6UnVKa2g5bmVaQW5sY0FtNmFWMUthOEFvQjd1b1pMamk4Nzl5YTRRQ2tTSGhhWU5MemtUNTVaVTA5VzRnSnNjZ1Y1VVhBd0doWEVHYTJSbWw0cU41UHpDd0o?oc=5",
+      "summary": "[기획] 연말 '반도체 달러' 매도에 엔화 반등까지…환율 추가 하락하나 매일일보",
+      "source": "매일일보",
+      "date": "2026-12-08T05:41:38+00:00"
+    },
+    {
+      "title": "“미국 주식 올랐는데 환율이 깎아먹네요”…서학개미 수익률 셈법 ‘복잡’",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92aWNjeU9QeS0xR2NKRVFKQml5Mk5hcjhaVkR6X19SMnVuOGwxbVktR1FuVzJCblBORFpTV3lRcVY3dUUtWkIwYzJsRDlGcXJoVVE?oc=5",
+      "summary": "“미국 주식 올랐는데 환율이 깎아먹네요”…서학개미 수익률 셈법 ‘복잡’ 매일경제 마켓",
+      "source": "매일경제 마켓",
+      "date": "2026-12-08T02:28:43+00:00"
+    },
+    {
+      "title": "반도체 네고에 저점 테스트 지속⋯\"1310원 지지선 확인\" [환율전망]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrUURicFBiUVNWWXlobkpKaXItQTdmMzFzMFlheFM3ZGQyZmNHVFBGUzM0RlZmMUZ5WnBpcEZFQ0JFM0RPd3RqYUs5clJjYVkybVlITA?oc=5",
+      "summary": "반도체 네고에 저점 테스트 지속⋯\"1310원 지지선 확인\" [환율전망] 이투데이",
+      "source": "이투데이",
+      "date": "2026-12-07T23:27:00+00:00"
+    },
+    {
+      "title": "[BS모닝] FOMC 앞둔 서울 외환시장, 원·달러환율 전망은",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xTmZ2dEtQZWljbU45WDNUeWNwc050WW5CVHNHcGo1bGJac1ZyQUxjanBBaGUySUI5UkxQeExvVEFpR0lLT3RCbmdYUkdpaGVCQ2pQX01IMmIwQQ?oc=5",
+      "summary": "[BS모닝] FOMC 앞둔 서울 외환시장, 원·달러환율 전망은 세계비즈",
+      "source": "세계비즈",
+      "date": "2026-12-07T22:00:00+00:00"
+    },
+    {
+      "title": "연말 '반도체 달러' 매도에 엔화 반등까지…환율 1200원대 진입 빨라진다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HSkVZS085UUYySzFyTkFXTDRrdXNwUU95bkRZUVk0a05ucG40VnYzTU9vQ0tpM1ZuTzY5OXJCU2xjZ2NoNi1uRk43aVFJNWxUNS1ZaA?oc=5",
+      "summary": "연말 '반도체 달러' 매도에 엔화 반등까지…환율 1200원대 진입 빨라진다 뉴스1",
+      "source": "뉴스1",
+      "date": "2026-12-07T21:00:00+00:00"
+    },
+    {
+      "title": "[친절한 경제] 환율 1310원대, 반도체 수출이 원화를 밀어올렸다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iX3gwQnhwUmx0WFRwZE9mdkdDLTQzUzJyNTlBd1VYSDNUT2dDNzJRQlZmVnRPTGhNT0hoTXk5cE1GZlJLUlNnNk90RFpKTWRiZnF5NEp4bDZtSW1sSnpzV0tGZHdTVUl3S09z?oc=5",
+      "summary": "[친절한 경제] 환율 1310원대, 반도체 수출이 원화를 밀어올렸다 https://www.standingout.kr/",
+      "source": "https://www.standingout.kr/",
+      "date": "2026-12-07T11:36:58+00:00"
+    },
+    {
+      "title": "미국 셧다운 발생하면 주식·환율 어떻게 될까? 코스피·나스닥·달러 영향 확인하세요 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VdVA1eVd6WlVabWltRTBSY291OGEwZjU4YWlSNy1ROGNGRXFGekF1aTRnWUt0dzc3bWI3ZkpDdHZ1VFE4N1pKN2dvSzJULTJiRGNKZmtVNXUwZG5DeWtvcHNELW5zbVZjV1JqdEJfU0dYNVI3RmJBb3kxc3o?oc=5",
+      "summary": "미국 셧다운 발생하면 주식·환율 어떻게 될까? 코스피·나스닥·달러 영향 확인하세요 > 뉴스 진해신문",
+      "source": "진해신문",
+      "date": "2026-12-08T03:33:00+00:00"
+    }
+  ]
+}
