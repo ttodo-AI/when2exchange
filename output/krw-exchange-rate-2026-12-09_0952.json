@@ -1,0 +1,26 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-09T09:52:43.026836+00:00",
+  "window_hours": 24,
+  "count": 2,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chqwtvkjx25urUrg89sof, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "관성이 작용하는 외환시장 ... 원·달러 1200원대, 원·엔 700원대 진입할까",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83S3R1cHdteGdoQzE1eFQ2TUlEOHVBZ01VWUlZNTFsSklqcEVsZ3d0dk1JZ0Z1czJCSHktbnc0R3A2a2ttOU5BbHk1MFFFZ19tdml2SQ?oc=5",
+      "summary": "관성이 작용하는 외환시장 ... 원·달러 1200원대, 원·엔 700원대 진입할까 매일경제",
+      "source": "매일경제",
+      "date": "2026-12-09T03:30:00+00:00"
+    },
+    {
+      "title": "부산銀 \"내년 평균환율 1,305원…반도체가 방향, 외국인이 속도 결정\" |",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83UGl6eFdzNnM5a0Y2bE1PT2dvY3Y4NVNiQ3ZYWGFKRUhWNlR0dHhheWFFRnozMzh6ek9JRUVubXBiTFlZcWdLTFhhMGV1XzRKVVVHSWZYTVg2YWtUbUFULWs2OXVMLVlPV0UzQW9mbW1MNGh3?oc=5",
+      "summary": "부산銀 \"내년 평균환율 1,305원…반도체가 방향, 외국인이 속도 결정\" | 연합인포맥스",
+      "source": "연합인포맥스",
+      "date": "2026-12-09T03:06:49+00:00"
+    }
+  ]
+}

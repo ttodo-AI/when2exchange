@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-12-09T09:53:48.658388+00:00",
+  "today_kst": "2026-12-09",
+  "guide": "이번 주 목요일(10일) 미국의 12월 FOMC 기준금리 결정(점도표 포함)과 11월 소비자물가지수(CPI)가 동시에 발표되는 슈퍼 위크입니다. 두 대형 이벤트 결과에 따라 달러화와 환율의 단기 변동성이 크게 확대될 수 있으므로, 무리한 추격 환전보다는 분할 매수·매도로 보수적으로 접근하는 것이 유리합니다.",
+  "events": [
+    {
+      "date": "2026-12-10",
+      "time": "04:00",
+      "name": "미국 12월 FOMC 기준금리 결정 및 점도표 발표",
+      "importance": 3,
+      "summary": "내년 금리 경로를 담은 점도표 결과에 따라 달러화 향방이 결정된다.",
+      "why": "올해 마지막 연방공개시장위원회(FOMC)에서 기준금리 결정과 함께 수정 점도표가 공개되어 연준의 향후 통화정책 방향성을 좌우한다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "점도표에서 내년 금리 전망치가 상향되거나 매파적 기조가 나타나면",
+          "effect": "달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "점도표가 완화적으로 제시되며 금리 인하 기대가 유지되면",
+          "effect": "달러화가 약세를 보이며 원/달러 환율이 하락할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
+          "snippet": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대 https://www.theconnectmoney.com/"
+        },
+        {
+          "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wYkxoM2xiRlBsb0VIazNVSmc4SUp5blVhOFVGVC1adUdvTTRXUElBTndhYjE3d2JfX2lVbHViVVZ5TTZabGJONDRlSVQ2Y1M3ZzdlUkk4c3VqTXfSAWBBVV95cUxQTzdzUjJEUkV6X0ZXdVBPczZXMFVpU0I0N2YxVDF6U3ZudjRFbkZSOFRrTEVSelNKWkk3WXlYWGx6ZWJia3dVeFZIVkpTdUk0cllxTExtZVVyZno2WU1zZGU?oc=5",
+          "snippet": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI 연합뉴스"
+        },
+        {
+          "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5",
+          "snippet": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령 뉴시스"
+        },
+        {
+          "title": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdlhJMzVWZE1LRHBTajRzeUpvclZldGQ4NEplekpoZlhuMFlQOTB4d1RwNEJsYnRQNnRKVU4wVEh3VndsMFhHVHRXZ3ZLUzRObFJQR1JQYVVuSlVVNW9tczRBVHVwZXZJMEhFcA?oc=5",
+          "snippet": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건 굿모닝경제"
+        },
+        {
+          "title": "12월 FOMC에 주목해야 할 한 주",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ta2dKQ19XYzFWRlZPbHpWaF9pS2ZQbzgyQkh3ZHdKMlYzNVVUUGNDVV9YdmdFaTl3NXdQNUE2X0EtcWNkNkQ2Nm83R01JTnFvZ2prQ2l1WU9iN0V2dGk1MUp6b0JBQQ?oc=5",
+          "snippet": "12월 FOMC에 주목해야 할 한 주 KB Think"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "22:30",
+      "name": "미국 11월 소비자물가지수(CPI)",
+      "importance": 3,
+      "summary": "미국 물가 둔화세를 확인하며 연준의 금리 인하 속도를 가늠한다.",
+      "why": "인플레이션 둔화 여부를 판단하는 핵심 지표로 연준의 통화정책 행보와 달러화 가치에 직결된다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "소비자물가가 예상치를 웃돌며 물가 불안이 부각되면",
+          "effect": "금리 인하 지연 우려로 달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "소비자물가가 예상치에 부합하거나 둔화세를 확인하면",
+          "effect": "인플레이션 안정 기대감에 달러화가 약세를 보이며 원/달러 환율이 하락할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
+          "snippet": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대 https://www.theconnectmoney.com/"
+        },
+        {
+          "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wYkxoM2xiRlBsb0VIazNVSmc4SUp5blVhOFVGVC1adUdvTTRXUElBTndhYjE3d2JfX2lVbHViVVZ5TTZabGJONDRlSVQ2Y1M3ZzdlUkk4c3VqTXfSAWBBVV95cUxQTzdzUjJEUkV6X0ZXdVBPczZXMFVpU0I0N2YxVDF6U3ZudjRFbkZSOFRrTEVSelNKWkk3WXlYWGx6ZWJia3dVeFZIVkpTdUk0cllxTExtZVVyZno2WU1zZGU?oc=5",
+          "snippet": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI 연합뉴스"
+        },
+        {
+          "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5",
+          "snippet": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령 뉴시스"
+        },
+        {
+          "title": "[주간증시일정] FOMC·CPI·브로드컴 실적, 엔비디아 규제와 국내 동시만기",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUFU0R2V3QmNNcFhWUlF3TDFjUGFFaXprMEtYVDVUVzlPbDRPMUJtSWtTM0VqckNGRkgwQkhWSXlERUE2dzJFSVhxdEJ2RmxhWHVla0VlZVdMMWV0UGpaWGl4cHQ4LXBKQXFoeDZlTGxka1R2RTNZc003UlpNVXAwZktJNzBhSjhD?oc=5",
+          "snippet": "[주간증시일정] FOMC·CPI·브로드컴 실적, 엔비디아 규제와 국내 동시만기 네이버 프리미엄콘텐츠"
+        },
+        {
+          "title": "주간 전망: 연준 금리 결정 이어 11월 CPI, 브로드컴 실적, 마이크론 자사주 매입, 스페이스X 락업 주목",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd3Z3V04xMEhDWi0yX0JHMHl4SDdNdGFBV2poVnlfR2ZZU1Z5Z3d2bnVCQzlsUHFPcTQ1eE1oVU15eC1TekVtMGQ2a1daR1Rrc3lIM1pPVi1BeE1Mb0Fxd0V3NGtIbXd4dFZsM2ttcERTUDc2azVaZ2ZkNXpsYlZNS1VseDNvU0VHYUd4ajhOWmhQbi1PSzhGSlk4VUJDbE1PS1A5LVBfMHRwVHlBYlZSaE1KakZGWEx0a25Mb1A4ZjBMTFZucUxmcW9nQzZQclNyd19PaEZsRDZvUFZJeDdWWDlvTHEyM0VkMWdN?oc=5",
+          "snippet": "주간 전망: 연준 금리 결정 이어 11월 CPI, 브로드컴 실적, 마이크론 자사주 매입, 스페이스X 락업 주목 TradingKey"
+        }
+      ]
+    }
+  ]
+}

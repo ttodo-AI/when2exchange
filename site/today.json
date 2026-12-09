@@ -1,88 +1,113 @@
 {
-  "generated_at": "2026-12-08T21:10:59.548602+00:00",
-  "asof": "2026-12-09 06:10 KST",
+  "generated_at": "2026-12-09T09:53:50.027539+00:00",
+  "asof": "2026-12-09 18:52 KST",
   "stale_days": 0,
-  "card_title": "미 FOMC 경계에 환율 상승 반전",
-  "overall_why": "모레 예정된 **미국 FOMC 기준금리 결정과 11월 소비자물가지수(CPI)**를 앞두고 연준의 통화 긴축 경계감이 다시 불거진 영향이다. 안전자산인 달러를 확보하려는 수요가 몰린 가운데 **외국인의 코스피 1조 원대 순매도**까지 겹치면서 환율이 어제보다 상승했다.",
+  "card_title": "FOMC 하루 앞두고 팽팽한 관망",
+  "overall_why": "내일 예정된 미국 연방공개시장위원회(FOMC) 회의를 하루 앞두고 **미국 연준의 금리 결정에 대한 짙은 경계감** 속에 외국인의 국내 주식 매도가 나타나며 환율을 떠받쳤다. 반면 반도체 호황에 따른 **경상수지 흑자와 연말 달러 매도 물량 기대감**이 상단을 강하게 누르면서, 환율은 어제보다 오른 1,321원에서 팽팽한 균형을 이루며 마감했다.",
   "tldr": [
-    "원/달러 환율은 어제보다 오른 현재 1,322원 반등했어요.",
-    "모레 열릴 미국 연준 회의를 앞두고 긴축 우려가 번지며 안전자산인 달러를 사려는 심리가 강해졌어요.",
-    "모레 함께 발표되는 미국 11월 소비자물가지수와 기준금리 결정에 따라 환율이 다시 크게 움직일 수 있어요."
+    "미국 연준 금리 결정을 하루 앞둔 오늘 원/달러 환율은 어제와 거의 비슷한 1,321원에 머물렀어요.",
+    "금리 결정을 앞둔 경계감에 외국인이 국내 주식을 팔았지만, 반도체 수출 호황에 따른 달러 공급 기대가 맞서며 상승폭이 1원에 그쳤어요.",
+    "내일 밤 발표되는 미국의 11월 소비자물가지수와 연준의 금리 결정 결과에 따라 환율 방향이 본격적으로 정해질 수 있어요."
   ],
-  "heat": "normal",
-  "title_badge": "",
+  "heat": "high",
+  "title_badge": "⚡ 오늘 주목",
   "factors": [
     {
       "name": "미국 통화정책",
       "emoji": "🇺🇸",
       "impact": 5,
-      "impact_reason": "FOMC 회의를 앞둔 경계감과 연준의 매파적 통화정책 우려가 환율 반등의 가장 직접적인 원인으로 작용함",
-      "headline": "미국 FOMC 앞둔 매파적 긴축 경계감에 환율 상승",
+      "impact_reason": "내일 열리는 미국 연준의 금리 결정을 하루 앞두고 시장 전반에 관망세가 짙게 형성됨",
+      "headline": "미 연준 금리 결정을 하루 앞두고 짙어진 경계감",
       "bullets": [
-        "미국 연방공개시장위원회(FOMC) 회의를 앞두고 매파적 결과에 대한 경계감이 커지며 달러 매수세가 유입됐다.",
-        "시장 일각에서 미국의 기준금리 인상 전망까지 거론되면서 달러 강세 압력으로 작용해 원/달러 환율이 상승했다."
+        "미국 연방공개시장위원회(FOMC) 회의를 하루 앞두고 연준의 향후 금리 경로와 점도표 발표에 대한 경계감이 커졌다.",
+        "시장 참가자들이 대형 이벤트를 앞두고 적극적인 거래를 자제하면서 환율은 뚜렷한 방향성 없이 1,320원대 안팎에서 눈치보기를 이어갔다."
       ],
       "sources": [
         {
-          "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdFQzRmhjUHZXUVZyRzNWUTMxOHE5UTFBT2F5QnVXdkh1ZExNX2RKTHBBMXRiQU5NdmxrYzR1LVN1NEY3SmJGVThrUzE3Vm1IOWc?oc=5"
+          "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41M3hTSEVUUUwyU0pOQXVPYzFSMGNDODlaZ2Y2RlVtcnpvWGJYdV95aGNnUUNpVG1uM0dsMWZYU2kwYVFzZXJtMTRuSV9qOUFiLXc?oc=5"
         },
         {
-          "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZUW5DWkdHYXhxM2VSNzQ5aWxpRWstSGxnTC1USU1xVExCT1dRRVRfaER6eXpoempCXzQyQWwwdmVsSGxwWFN6bGZkc2t4ZHpJN0RVdVpkaUhXckF2OVFrUTh6cGV2dUxvVlE?oc=5"
+          "title": "美 FOMC 하루 전…원·달러, 0.3원 내린 1319.9원 마감",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRbnBab1ZSeWZDcVltYnZUODl1VjhKRlp2djduNWlMZ1RaVDMwTGxaRm5DZl9mQWVOdWZ5QWxORVZ3THM3ZDNxdjA1S00wNTRfNm1PMUgwdjdPNnJVOXkxc9IBeEFVX3lxTE5weUwzS2pUWHpHVGFFUXpQc3dGcWlkYnlOaFZDNVAxeGxNSGEzdm5RY3h3dmJEbVVOQlBESUZMS1RuUnIwOXYyVG4zVE8xX2VvYUx6Yy14ZkNiamhhUy1HcEFkWjJ3d3Frb0NVWHB4eWNvMzlQRHRjcA?oc=5"
         },
         {
-          "title": "'美 FOMC 경계감' 원·달러 환율, 5.8원 오른 1320.2원...외인 코스피 1조 순매도",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1blFuRnZuQXN4Z201SThFWGF4aUJvdUlzQTZnTFlTS2V3dGhYdHZNTFJBTHBQSGh0T2Z6bHduT0swZ3B1LWx0aGZyODgzYjBsa3FNZlVZMG9RNVBld1BZWUxXSDc?oc=5"
+          "title": "美 금리 결정 앞두고 짙어진 경계감…환율 1320원대 공방[외환브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZzdYVmViQmRuVVozMl9mVHZKV0tSRERhRGEyOWNoOUk2Nm9qZTV0QTNjNVNqWHRGZmYtNG9XSDlkMkVELWFuWjlwTXQ4NV9PLV9od0tvSHJ5TG1KRTJ2ZHZOMlhSMkRsM0RfbndPMVpEYjBzY2FNTllnRmtHRlEyTA?oc=5"
         },
         {
-          "title": "매파 FOMC 경계 속, 달러/원 단기 반등 예상",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tUnVQcURuMmpEbUZyZFVvYm9rbGJpRkdnRHFSb01Kc3ExUzVibU1JQlVOMlVNT1c1Qlpyck5KeUNXRmxhRktSZEE1ZDVsVEtqWGFCWkJUYnYxaERORXhBOE9n?oc=5"
+          "title": "환율, FOMC 경계 속 1320원대 초반 상승…반도체주 약세에 외국인 이탈 우려",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ieVpReE1TN0o1WG9fV1VMLVhuVHNONUJfaHFxSzZ6d1VRRjFLWDlfUjJXc0lkdnF5WlREWmE1RlV4UlVCbVpZV0c4ZjJkSDdIYjM5dDVjMndFZ9IBWEFVX3lxTE9laWQwQ3lLN2tOT0pwTlAwOUFCdHU1aVA5X2ZEX3pQdFpTMXRhWWFPa0hZOTJNMm5OaXNZdEc5MTFEOEhmQkE1ektLc1RzbHpMNHotazBHVHM?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 경제·수출",
+      "emoji": "🏭",
+      "impact": 4,
+      "impact_reason": "반도체 수출 호조에 따른 달러 공급 기대감이 환율의 추가 상승을 억제하는 핵심 방어벽으로 작용",
+      "headline": "반도체 수출 호황과 달러 공급 기대감이 상단 제어",
+      "bullets": [
+        "10월 경상수지가 반도체 수출 급증에 힘입어 503억 달러 흑자를 기록하며 원화 가치를 지지하는 기초체력을 확인시켰다.",
+        "연말을 맞아 수출 기업들의 달러 매도 물량이 시장에 나올 수 있다는 인식이 퍼지며 환율 추가 상승을 막아섰다."
+      ],
+      "sources": [
+        {
+          "title": "반도체로 강해진 원화 ‘1200원대’ 가나",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pNEhMNG90TFZONE5kN0gyQVUwUlVScFl4X1dMRTVPcUliSG9DRzFGWnNmbzZyTHlVYmFxNENzMkxxV1R2WjRiNUNaOXNKbWx1ZVNrbmVMZnlBQ1RMNUFr?oc=5"
         },
         {
-          "title": "美 FOMC 경계감에 환율 5.8원 상승…1320원대 복귀",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54bkJvQnJycV9WRDBvXzZjTU9ULW5uSGowTm9aRXRhbDZUSnMtMlpDakFwdXBEcjNMZVVZaXI0d0FiMzVpRUN6WTFaTEpFeGtpVXdRY2p6MkTSAVhBVV95cUxOeG5Cb0JycnFfVkQwb182Y01PVC1ubkhqME5vWkV0YWw2VEpzLTJaQ2pBcHVwRHIzTGVVWWlyNHdBYjM1aUVDelkxWkxKRXhraVV3UWNqejJE?oc=5"
+          "title": "iM證 “반도체가 원화 강세 이끈다…원·달러 환율 1200원대 조기 진입”",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE5iVDByRXRBWUtfUGVVamJVd3ZnbkVsT0hvaElLUGRBSTFZVjFKYW52ZnhLRmJab1c4M25MY1k3OXA1ejVyWTlzMnpjU1VIUkhKUWtVY041MUdSY25tQjFFQTRpYmdPaGR6dzMxbDQwWE5aLXQwb0czSnRIel9yak9VN3FCTXlZ0gGcAUFVX3lxTFBWSGlpT2VfVDlyQmRWV0ZnOFZPVWMyQTlxZUJYaHU3N2oxYzQtQVRLdmsta2hFcm5lbXlIVkF6cURzazRyeHJObGJsY3BrUUFlRVZmOXlnMDktN3lCWldGNGlma2o2cHRoYjQ4VFdHZnFqR0FXOExDSGxUOEEzdnBhQkRpOTlBUUhPbmJ1Rk5RTzlVdVV5dUU0QnZHNw?oc=5"
+        },
+        {
+          "title": "연말 반도체 달러 풀리고 엔화 반등도…내년 초 환율 1200원대 진입?",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xUVVDWjNJWTgtNjFualBQa2Q1c0FJdkpUcmRZTy1yMy15eS1yazNPRnJjU3dEM0tjOS1RRjloamlySVU5Vjk3ZTg2MmcwWHU4TnFCNUp5NTY4X0J4anRmWGtOYTBwRlVzTUNv0gFvQVVfeXFMUHlRYjFmOEp4aXRfWXZLV1I4LTQ2UkhITzRBNVVMdUZ2LUZMaXVZdUh6U183YmZzLV9wOE1CSmpoN2NlOE5IdmpfMXZ1dHNWbDVKNUJpeERSSWJ2OUxudGhOd2FTWVR2YTJzeVlZU2lR?oc=5"
+        },
+        {
+          "title": "10월 경상수지 503억달러 흑자, 역대 2위…올해 5000억달러 눈앞, 반도체 수출 257% 폭등",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lZWVJMU5WRm5MY2VSYXhrbE9PMXo2RUhwcUpuTkdoN1VsQ3d3ZV9yN181aVBnSnNXQTdWRlJRM2I1bG56Wm9WSU9xM01xQ2dSdWp3OHZBTXU4Z0pObFZqUVV1QkNOZXA2dnZuQWozMlRfSTQ?oc=5"
         }
       ]
     },
     {
       "name": "외국인 증시 수급",
       "emoji": "📈",
-      "impact": 4,
-      "impact_reason": "국내 증시에서 외국인이 대규모 주식 순매도를 기록하며 환율 상승 압력을 가중함",
-      "headline": "외국인 코스피 순매도에 따른 원화 약세 압력",
+      "impact": 3,
+      "impact_reason": "FOMC를 앞둔 주식시장 내 외국인 순매도가 원화에 약세 압력으로 작용",
+      "headline": "외국인 투자자의 국내 주식 순매도가 환율 하단을 지지",
       "bullets": [
-        "외국인 투자자가 코스피 시장에서 1조 원 넘게 주식을 순매도하며 환율 상승 압력을 더했다.",
-        "미국 빅테크 관련 악재와 주요 통화정책 이벤트를 앞둔 경계감 속에 위험자산 회피 심리가 나타났다."
+        "미국 금리 결정을 앞둔 경계감 속에 외국인이 국내 증시에서 주식을 팔아치우며 코스피 지수가 1%대 하락했다.",
+        "삼성전자와 SK하이닉스 등 대형 반도체주를 중심으로 외국인 매도세가 집중되면서 원화 가치를 끌어내리는 요인이 됐다."
       ],
       "sources": [
         {
-          "title": "'美 FOMC 경계감' 원·달러 환율, 5.8원 오른 1320.2원...외인 코스피 1조 순매도",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1blFuRnZuQXN4Z201SThFWGF4aUJvdUlzQTZnTFlTS2V3dGhYdHZNTFJBTHBQSGh0T2Z6bHduT0swZ3B1LWx0aGZyODgzYjBsa3FNZlVZMG9RNVBld1BZWUxXSDc?oc=5"
+          "title": "환율, FOMC 경계 속 1320원대 초반 상승…반도체주 약세에 외국인 이탈 우려",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ieVpReE1TN0o1WG9fV1VMLVhuVHNONUJfaHFxSzZ6d1VRRjFLWDlfUjJXc0lkdnF5WlREWmE1RlV4UlVCbVpZV0c4ZjJkSDdIYjM5dDVjMndFZ9IBWEFVX3lxTE9laWQwQ3lLN2tOT0pwTlAwOUFCdHU1aVA5X2ZEX3pQdFpTMXRhWWFPa0hZOTJNMm5OaXNZdEc5MTFEOEhmQkE1ektLc1RzbHpMNHotazBHVHM?oc=5"
         },
         {
-          "title": "[마감시황] 코스피, 17.61포인트(-0.34%) 내린 5223.94 마감",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xeXdWSmlLZE5YMWRXNThRRVhOSnVTT2VCUGRWcy1Va2NKRDdVcERsdDVJX0Rnd3I1TzUxRXVsNTF2U2ZJOFB4aFdjV0NCakV5LUJsM1o0RlhzN1c4Ui1Na0xjcUdMZ3F2V0JZ?oc=5"
+          "title": "코스피, 외인·기관 팔자에 1%대 하락 마감…삼전닉스 2~3%대 떨어져",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41NDNSbUxCNEM4aWF5YlA4dTZzWW1nTUh2LUllVm9UX2xScHp6cnA3cDVRODJoYUNCSTFqUXZzdzRaZWp4bTVJVDhHQ3VnR0lIN2U0TUplSF9Pc19HQWh0WnY4TU5XVy0w0gFuQVVfeXFMUG94OVVwNHN5eWJuZ2RMYzV2WDIwRHlkY0JkU0J2aEpxMTB4T1NOR0lDTUVnRnRmbE1PR0RYMlFibzJyU0Ewc3BvdHhGQTNnd2V4UHhNUllfeGYzZGRxck1SVU9NZnZNTURNU09Uc3c?oc=5"
         },
         {
-          "title": "코스피, FOMC 경계·AI 악재에 약보합 마감…5,223선 후퇴",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YODN0UmdkYVpmTndHRUI5bDYzcGJLRm5fbnJ0VU9oV1gzVnd1cFIzanFmQldGV2RIMmN5VkxKa1hpRENLcERvUFlSTFExYmw1WXZPNWkzNENkeUN4OVNEU1ZFMnpuODJGa08wWNIBcEFVX3lxTE1zeWNocS02VGNuWjI2cGtSS19ZSUdMbFkxcXFZU2NUMmlkY2x2VnM5Q21qUFFmZ2p5SkdlRnkxa19kcXUyaWhzcEM2d3hmSE9zS1AtRHpscXBhVG81ZDZUSFlldGlDYjVzcjlLaHVWQ1Q?oc=5"
+          "title": "[마감시황] 외국인·기관 ‘팔자’에 코스피 1%대 하락…FOMC 앞두고 경계감",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15UWNOUmZTaUhTU1BpaWRvaEV5dFFXN2Y1eEVmM3dxcUtIYm9fQmZ6bW15eHNEbTg3ZnNFUjl3WVFmSDBhdlk1VWdWUDl6ZDRMN2lrZjg3ZTVxSEp4c3p0bg?oc=5"
         },
         {
-          "title": "[오늘의 증시]美 엔비디아·오픈AI 악재에↓…코스피 반발매수세 유입 주목",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fd3J2WkY0cUhpbkVQcVQyMHQyMUhyQ3JJaWV1TndDMlVBQXVOWFJmMkFVVXQxYUJzOHk0dlRLRkU4YTNTbnJHMzFCVEI2LXRTQ1NmdFdmc1ZaUQ?oc=5"
+          "title": "美 FOMC 앞두고 코스피 5200선 후퇴…외인·기관 동반 '팔자'",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTHd1dUYtaDdFUm1OZ3RqNjNnLXJPcmZhTnRMMmlDTGdZT2dBNmpHeG5XSjdqSGozSWtEOGs5aURBTjg3RkZxa3NJNmE4bUpkNU1iaDVFSThNT1JkUzFqUWFOMXdUS2U1MFR2ODJTRdIBc0FVX3lxTFBlS1JZdHFGR0x1emo1UHlZRkFKNVg3TVI0Tlc1TDRQdVd3U2pycjU3LW9tbFlUVUM0TjBFMmRVSjZsWjFBeXhmZjNuSFoxYlAyZmRRMW1PVElWS2swNkVJQjYtR2lzRFhUZ2hESVhnNjlSYlk?oc=5"
         }
       ]
     },
     {
-      "name": "미국 경제지표",
-      "emoji": "📊",
-      "impact": 3,
-      "impact_reason": "모레 발표되는 미국 11월 CPI와 달러인덱스 반등 흐름이 외환시장의 긴장감을 높임",
-      "headline": "미국 CPI 발표 대기와 달러화지수 105선 회복",
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 2,
+      "impact_reason": "달러화 지수가 최고점 부근에서 숨 고르기를 보이며 환율의 일방적 쏠림을 완화",
+      "headline": "글로벌 달러화의 최고점 부근 숨 고르기 흐름",
       "bullets": [
-        "미국 소비자물가지수(CPI) 발표를 앞두고 달러화지수(DXY)가 105.00선을 회복하며 달러화가 반등 흐름을 보였다.",
-        "견조한 경제지표와 연준 금리 결정을 앞둔 경계감 속에 글로벌 외환시장에서 달러화 선호가 이어졌다."
+        "주요국 통화 대비 달러화 가치를 나타내는 달러인덱스가 21개월 만에 최고 수준을 기록한 뒤 추가 상승을 멈추고 관망세로 돌아섰다.",
+        "미국 국채 금리와 달러화의 급등세가 주춤해지며 달러 강세 압력이 누그러져 원/달러 환율도 보합권에 머물렀다."
       ],
       "sources": [
         {
@@ -90,114 +115,39 @@
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sM25UeXpqMnRZWkx1d29Rd2NnYVRBaXdQQ2VWYkhWMXNjamN6cU5FSDNoNXJqb3RubjNKUWwwQS1SQlA5SmdLNzltQ0Z5SUZyMEViNE1HM3dkMjJaSkRlX2hvWUxuMzQ5alBoSTJPMlFYZUQz?oc=5"
         },
         {
-          "title": "금값, 연준 결정·미국 CPI 앞두고 3,800달러선 내줘",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFVVTWhvUHdwOUpZa09sNVJjWmVBaFEtRlhnUWpDbUd4RkNscDNmVlZBNnhPR01sU2RLMFd0OE9lamwzV3Zqb1VTNXptVllnV2ZTX3NpODRMVFNscFhFU295TWZrM2NIbW5GWWJzTUdOanpMRXRwLUZpeU85eWFCRVhUMW5ZMDEtdi1OYndqbVRhN1hXYUhZanZiUTNXRGQzcHVlQ09Nb1h4cV8yLUVtejRBZU1PdVBWNUdaWVpn?oc=5"
+          "title": "[채권/외환] 미 국채 수익률·달러 동반 하락…FOMC·물가지표 앞두고 관망",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VU3JrNUJNSWJDR1VYVkF5YVVvTlF1dEZwU2ZlaFZrdTdfaHMwVHAyMEtjSUdrM3RUT19lMmFDOTc5YUItN0VDMkMybEFwRWtoYnZCd2taeDdBSnBP?oc=5"
         },
         {
-          "title": "유로존 인플레이션 둔화와 견조한 미국 지표에 달러, 연준 결정 앞두고 강세 예상",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVzU2MFRYTjhXRDVSZVdLdnJHMGZQZ2I2R2Z1c0RwdWNPSVFCODlSeWhNRnl4c1hQLXE5ZHJHVUo5ZzgyMnRaSU5kMTZSVkoyX05VWG1HMHhJMk9GaDFlOWNQZTdMRWh0Q05DM2s3MTdYYzB2TTZvLUp0WFNMSzNuUlJuQjBXbGxIN0xYUFQ1OTZZSDFBazF3OVNVMkNSZUZ2SUQxSXhiVTQ2VDltR2VSWXVvcGFuMndTSHdfRlJnbGsxa2VFTG95OWNCdU9MdjB2UmY0?oc=5"
+          "title": "달러-원과 DXY의 엇박자…'괴리' 아닌 '정상화'일까 |",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BWFZsNW00R2djMzR0em9RSTNLc3NucWxvRXhkRnJLR1ZUclZCRHFRS0NGRjg2OFN2emUwblBJZ2syMC1wQ2tTbEpyR2ZueEU3QzVjRE15UlUxbTFYRDJiaDdMQ3JPWmhzSk5pdV9tNGRyekIy?oc=5"
         },
         {
-          "title": "미 달러화지수(DXY), FOMC 회의·미국 CPI로 관심 쏠리며 105.00선 회복",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYm1WYXJKcjJGZm55bjRoZkluTkhfTmFxVjJWNEhqOF9CZjZzS29UaUIwckZsSkpaMWVKVnhtNEVOU2JKRF9SSm5nQTdCVm5jeFJ3TzZvaWpBZXdaaWZhaHpOR2RKTU9hZDM4Mno3RGVqVnR6S25qendUa0NTNVAtYjVReVJXci1GREZLZThxc0NtQUdzTGE4RDFSTnZRbnFCTzJhV3FxVGlSS21kdE8yOXVUSDlfTTZTcXZmdVN5S0hjY1d3bnJRVjVhcmVfbWRhUVBDcA?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "한국 경제·수출",
-      "emoji": "🏭",
-      "impact": 2,
-      "impact_reason": "최근 반도체 수출 호조에 따른 달러 공급 기대가 상단을 제한하는 요인으로 지속 거론됨",
-      "headline": "반도체 수출 호조에 따른 달러 공급 기대가 상방 제한",
-      "bullets": [
-        "반도체 수출 호조로 달러 공급이 늘어날 것이라는 기대가 형성되며 원화 가치 지지 요인으로 작용했다.",
-        "증권가에서는 반도체 부문의 달러 매도 물량이 향후 원/달러 환율의 1,200원대 조기 진입을 이끌 수 있다고 분석했다."
-      ],
-      "sources": [
-        {
-          "title": "iM證 “반도체가 원화 강세 이끈다…원·달러 환율 1200원대 조기 진입”",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE5iVDByRXRBWUtfUGVVamJVd3ZnbkVsT0hvaElLUGRBSTFZVjFKYW52ZnhLRmJab1c4M25MY1k3OXA1ejVyWTlzMnpjU1VIUkhKUWtVY041MUdSY25tQjFFQTRpYmdPaGR6dzMxbDQwWE5aLXQwb0czSnRIel9yak9VN3FCTXlZ0gGcAUFVX3lxTFBWSGlpT2VfVDlyQmRWV0ZnOFZPVWMyQTlxZUJYaHU3N2oxYzQtQVRLdmsta2hFcm5lbXlIVkF6cURzazRyeHJObGJsY3BrUUFlRVZmOXlnMDktN3lCWldGNGlma2o2cHRoYjQ4VFdHZnFqR0FXOExDSGxUOEEzdnBhQkRpOTlBUUhPbmJ1Rk5RTzlVdVV5dUU0QnZHNw?oc=5"
-        },
-        {
-          "title": "iM증권 “반도체 수출로 달러 공급 늘어…원·달러 환율 1200원대 조기 진입 가능”",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrWXRVT2pwdTRDRnVpUGFDaUVsWkdWZUVZem1HVnd5YldaYzA0ME84XzRQWkNHZzJSRUdvWUxpZ2Q1TUJDdjF2MkJrQ0xBVFROLUppOXhKdXdCd09YLTVJeGZqR1JuXzFWcDROZ0Uwemw3UdIBckFVX3lxTFBrWXRVT2pwdTRDRnVpUGFDaUVsWkdWZUVZem1HVnd5YldaYzA0ME84XzRQWkNHZzJSRUdvWUxpZ2Q1TUJDdjF2MkJrQ0xBVFROLUppOXhKdXdCd09YLTVJeGZqR1JuXzFWcDROZ0Uwemw3UQ?oc=5"
-        },
-        {
-          "title": "iM증권 \"원화 나홀로 강세… '달러-원 1200원대' 조기 진입 가능성\"",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtRHNON29TS2pMUlFuRnNZREQ1UjVqaVIxQUEtbGtWcFRyTEkycGF3WVVDdzZOT1JPVldJRDZGd3hYaW1WdEs4TE9xS0N5LU91ZHJNWmctWGpFeEo0V1E?oc=5"
-        },
-        {
-          "title": "환율 1200원대 진입 가시권…'칩 달러'가 원화 강세 견인-iM",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MekNpandhTHprNV9TZGhnS1k0VzRJVVhjRllSQ3ZCTVlJT2R1dHRNVGxxSk5POG1wSlNfeWw4dW9hTjQtdEV3THV5NDhGbEwyd2FUbUZ4ZzlTamxkODIzRk1UejlWRW1vaUJkUVE1YTVNYm5NQkE?oc=5"
+          "title": "美 FOMC 앞두고 달러 강세 주춤…환율 1310원선 시험대[외환브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcmZ3am1LWTliUTVWbVJ1N1JTY1Axc0d6dGQzdWhBbGFqeHZFdGN1WF9BVkZFT3BOUzVDM2RSVjRTcmdpMnN3SXVfWUtTaVZ3REdNY1pLNG1oRlFrOEFhdmRtOTdrLU5lUC1WNFFRMU9mNHA4VElsUkJHQ01CSjVLTw?oc=5"
         }
       ]
     }
   ],
   "calendar": {
-    "guide": "이번 주는 10일(목) 발표되는 미국 11월 소비자물가지수(CPI)와 12월 FOMC 기준금리 결정 및 점도표 공개가 겹치며 원/달러 환율 변동성이 매우 커질 전망이다. 연준의 내년 금리 경로 전망에 따라 달러화 추세가 급변할 수 있으므로, 단기 환전 수요자는 주요 지표 발표 전후 변동성을 경계하며 분할 매매로 접근하는 것이 바람직하다.",
+    "guide": "이번 주 목요일(10일) 미국의 12월 FOMC 기준금리 결정(점도표 포함)과 11월 소비자물가지수(CPI)가 동시에 발표되는 슈퍼 위크입니다. 두 대형 이벤트 결과에 따라 달러화와 환율의 단기 변동성이 크게 확대될 수 있으므로, 무리한 추격 환전보다는 분할 매수·매도로 보수적으로 접근하는 것이 유리합니다.",
     "events": [
-      {
-        "date": "2026-12-10",
-        "time": "22:30",
-        "name": "미국 11월 소비자물가지수(CPI)",
-        "importance": 3,
-        "summary": "인플레이션 둔화세를 확인하는 핵심 지표로 연준의 통화정책 전망과 달러화 가치에 직접적인 영향을 미친다.",
-        "why": "미국의 물가 상승세가 둔화하고 있는지에 따라 연준의 금리 정책 셈법과 긴축 종료 시점이 좌우되기 때문이다.",
-        "result": "",
-        "scenarios": [
-          {
-            "cond": "소비자물가 상승률이 예상치를 웃돌며 물가 불안이 지속될 경우",
-            "effect": "연준의 긴축 장기화 우려로 달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
-          },
-          {
-            "cond": "소비자물가 상승률이 예상치를 밑돌며 인플레이션 둔화가 확인될 경우",
-            "effect": "금리 완화 기대감이 커지며 달러화가 약세를 나타내 원/달러 환율이 하락할 수 있다."
-          }
-        ],
-        "sources": [
-          {
-            "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
-            "snippet": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대 https://www.theconnectmoney.com/"
-          },
-          {
-            "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wYkxoM2xiRlBsb0VIazNVSmc4SUp5blVhOFVGVC1adUdvTTRXUElBTndhYjE3d2JfX2lVbHViVVZ5TTZabGJONDRlSVQ2Y1M3ZzdlUkk4c3VqTXfSAWBBVV95cUxQTzdzUjJEUkV6X0ZXdVBPczZXMFVpU0I0N2YxVDF6U3ZudjRFbkZSOFRrTEVSelNKWkk3WXlYWGx6ZWJia3dVeFZIVkpTdUk0cllxTExtZVVyZno2WU1zZGU?oc=5",
-            "snippet": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI 연합뉴스"
-          },
-          {
-            "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5",
-            "snippet": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령 뉴시스"
-          },
-          {
-            "title": "[주간증시일정] FOMC·CPI·브로드컴 실적, 엔비디아 규제와 국내 동시만기",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUFU0R2V3QmNNcFhWUlF3TDFjUGFFaXprMEtYVDVUVzlPbDRPMUJtSWtTM0VqckNGRkgwQkhWSXlERUE2dzJFSVhxdEJ2RmxhWHVla0VlZVdMMWV0UGpaWGl4cHQ4LXBKQXFoeDZlTGxka1R2RTNZc003UlpNVXAwZktJNzBhSjhD?oc=5",
-            "snippet": "[주간증시일정] FOMC·CPI·브로드컴 실적, 엔비디아 규제와 국내 동시만기 네이버 프리미엄콘텐츠"
-          },
-          {
-            "title": "금값, 연준 결정·미국 CPI 앞두고 3,800달러선 내줘",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFVVTWhvUHdwOUpZa09sNVJjWmVBaFEtRlhnUWpDbUd4RkNscDNmVlZBNnhPR01sU2RLMFd0OE9lamwzV3Zqb1VTNXptVllnV2ZTX3NpODRMVFNscFhFU295TWZrM2NIbW5GWWJzTUdOanpMRXRwLUZpeU85eWFCRVhUMW5ZMDEtdi1OYndqbVRhN1hXYUhZanZiUTNXRGQzcHVlQ09Nb1h4cV8yLUVtejRBZU1PdVBWNUdaWVpn?oc=5",
-            "snippet": "금값, 연준 결정·미국 CPI 앞두고 3,800달러선 내줘 www.tmgm.com"
-          }
-        ]
-      },
       {
         "date": "2026-12-10",
         "time": "04:00",
         "name": "미국 12월 FOMC 기준금리 결정 및 점도표 발표",
         "importance": 3,
-        "summary": "올해 마지막 FOMC 회의에서 기준금리와 내년 점도표를 공개하며 글로벌 외환시장의 향방을 결정짓는다.",
-        "why": "연준의 기준금리 결정과 함께 공개되는 점도표를 통해 내년 금리 인하 횟수와 정책 방향을 명확히 확인할 수 있기 때문이다.",
+        "summary": "내년 금리 경로를 담은 점도표 결과에 따라 달러화 향방이 결정된다.",
+        "why": "올해 마지막 연방공개시장위원회(FOMC)에서 기준금리 결정과 함께 수정 점도표가 공개되어 연준의 향후 통화정책 방향성을 좌우한다.",
         "result": "",
         "scenarios": [
           {
-            "cond": "점도표에서 내년 금리 전망치가 매파적으로 상향되거나 추가 인상이 시사될 경우",
-            "effect": "달러화가 강한 상승 압력을 받으며 원/달러 환율이 급등할 수 있다."
+            "cond": "점도표에서 내년 금리 전망치가 상향되거나 매파적 기조가 나타나면",
+            "effect": "달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
           },
           {
-            "cond": "점도표가 온건한 수준을 유지하며 내년 금리 인하 기대가 충족될 경우",
-            "effect": "달러화 차익 실현 및 약세 압력이 커지며 원/달러 환율이 하락할 수 있다."
+            "cond": "점도표가 완화적으로 제시되며 금리 인하 기대가 유지되면",
+            "effect": "달러화가 약세를 보이며 원/달러 환율이 하락할 수 있다."
           }
         ],
         "sources": [
@@ -212,9 +162,50 @@
             "snippet": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI 연합뉴스"
           },
           {
-            "title": "[뉴욕채권-주간] 매파적 구석 있었던 고용보고서…FOMC의 선택은",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14aXNTSTU3cFdHS3lCeTNoMHZVUzhZSDJ4WUtUZDBHVERpSXRMZEpmWVFYVnlYbTVUckFVazBKOVVaN19nT3pqUzQwY0VwNmxJSnNDUXBadG0tQnBxbUo0STNSaXhiaF9tcDBjbUU3OHh6QQ?oc=5",
-            "snippet": "[뉴욕채권-주간] 매파적 구석 있었던 고용보고서…FOMC의 선택은 KB Think"
+            "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5",
+            "snippet": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령 뉴시스"
+          },
+          {
+            "title": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdlhJMzVWZE1LRHBTajRzeUpvclZldGQ4NEplekpoZlhuMFlQOTB4d1RwNEJsYnRQNnRKVU4wVEh3VndsMFhHVHRXZ3ZLUzRObFJQR1JQYVVuSlVVNW9tczRBVHVwZXZJMEhFcA?oc=5",
+            "snippet": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건 굿모닝경제"
+          },
+          {
+            "title": "12월 FOMC에 주목해야 할 한 주",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ta2dKQ19XYzFWRlZPbHpWaF9pS2ZQbzgyQkh3ZHdKMlYzNVVUUGNDVV9YdmdFaTl3NXdQNUE2X0EtcWNkNkQ2Nm83R01JTnFvZ2prQ2l1WU9iN0V2dGk1MUp6b0JBQQ?oc=5",
+            "snippet": "12월 FOMC에 주목해야 할 한 주 KB Think"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "time": "22:30",
+        "name": "미국 11월 소비자물가지수(CPI)",
+        "importance": 3,
+        "summary": "미국 물가 둔화세를 확인하며 연준의 금리 인하 속도를 가늠한다.",
+        "why": "인플레이션 둔화 여부를 판단하는 핵심 지표로 연준의 통화정책 행보와 달러화 가치에 직결된다.",
+        "result": "",
+        "scenarios": [
+          {
+            "cond": "소비자물가가 예상치를 웃돌며 물가 불안이 부각되면",
+            "effect": "금리 인하 지연 우려로 달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
+          },
+          {
+            "cond": "소비자물가가 예상치에 부합하거나 둔화세를 확인하면",
+            "effect": "인플레이션 안정 기대감에 달러화가 약세를 보이며 원/달러 환율이 하락할 수 있다."
+          }
+        ],
+        "sources": [
+          {
+            "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
+            "snippet": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대 https://www.theconnectmoney.com/"
+          },
+          {
+            "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wYkxoM2xiRlBsb0VIazNVSmc4SUp5blVhOFVGVC1adUdvTTRXUElBTndhYjE3d2JfX2lVbHViVVZ5TTZabGJONDRlSVQ2Y1M3ZzdlUkk4c3VqTXfSAWBBVV95cUxQTzdzUjJEUkV6X0ZXdVBPczZXMFVpU0I0N2YxVDF6U3ZudjRFbkZSOFRrTEVSelNKWkk3WXlYWGx6ZWJia3dVeFZIVkpTdUk0cllxTExtZVVyZno2WU1zZGU?oc=5",
+            "snippet": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI 연합뉴스"
           },
           {
             "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
@@ -225,10 +216,15 @@
             "title": "[주간증시일정] FOMC·CPI·브로드컴 실적, 엔비디아 규제와 국내 동시만기",
             "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUFU0R2V3QmNNcFhWUlF3TDFjUGFFaXprMEtYVDVUVzlPbDRPMUJtSWtTM0VqckNGRkgwQkhWSXlERUE2dzJFSVhxdEJ2RmxhWHVla0VlZVdMMWV0UGpaWGl4cHQ4LXBKQXFoeDZlTGxka1R2RTNZc003UlpNVXAwZktJNzBhSjhD?oc=5",
             "snippet": "[주간증시일정] FOMC·CPI·브로드컴 실적, 엔비디아 규제와 국내 동시만기 네이버 프리미엄콘텐츠"
+          },
+          {
+            "title": "주간 전망: 연준 금리 결정 이어 11월 CPI, 브로드컴 실적, 마이크론 자사주 매입, 스페이스X 락업 주목",
+            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd3Z3V04xMEhDWi0yX0JHMHl4SDdNdGFBV2poVnlfR2ZZU1Z5Z3d2bnVCQzlsUHFPcTQ1eE1oVU15eC1TekVtMGQ2a1daR1Rrc3lIM1pPVi1BeE1Mb0Fxd0V3NGtIbXd4dFZsM2ttcERTUDc2azVaZ2ZkNXpsYlZNS1VseDNvU0VHYUd4ajhOWmhQbi1PSzhGSlk4VUJDbE1PS1A5LVBfMHRwVHlBYlZSaE1KakZGWEx0a25Mb1A4ZjBMTFZucUxmcW9nQzZQclNyd19PaEZsRDZvUFZJeDdWWDlvTHEyM0VkMWdN?oc=5",
+            "snippet": "주간 전망: 연준 금리 결정 이어 11월 CPI, 브로드컴 실적, 마이크론 자사주 매입, 스페이스X 락업 주목 TradingKey"
           }
         ]
       }
     ],
-    "today_kst": "2026-12-08"
+    "today_kst": "2026-12-09"
   }
 }
