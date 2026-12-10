@@ -1,0 +1,19 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-10T13:11:35.493114+00:00",
+  "window_hours": 24,
+  "count": 1,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Cht6sRjm2r3unZf13mArM, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "미국 기준금리 0.25%p 인상하면? 원달러 환율·코스피·금값 영향 확인하세요 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54c0hsakpHUVRIdnJMVHZBdkE3VFNsVUhaU2pxWUNCeUpxN29oc1ZZVlF5WFNlVU9veUR3WmJGYUNBQS1BdXpnSVpiaF9HNXFLQUlRWWU1SFlpMC1VaktFVlJhVlQ5em5xLTJEYkRyME9HbEZiazl4RWNlaGw?oc=5",
+      "summary": "미국 기준금리 0.25%p 인상하면? 원달러 환율·코스피·금값 영향 확인하세요 > 뉴스 진해신문",
+      "source": "진해신문",
+      "date": "2026-12-09T17:18:00+00:00"
+    }
+  ]
+}

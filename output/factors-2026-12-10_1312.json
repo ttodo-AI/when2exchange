@@ -1,0 +1,130 @@
+{
+  "generated_at": "2026-12-10T13:12:18.802061+00:00",
+  "card_title": "미 금리 인상 소화 속 소폭 상승",
+  "tldr": [
+    "원/달러 환율은 어제보다 오른 1,322원에 거래를 마쳤어요.",
+    "미국 연준이 기준금리를 올리고 긴축 신호를 유지하자 달러화에 매수세가 이어졌어요.",
+    "오늘 밤 발표되는 미국 11월 소비자물가지수 결과에 따라 환율이 다시 움직일 수 있어요."
+  ],
+  "overall_why": "미국 연방준비제도가 **기준금리를 추가로 인상**하고 매파적 점도표를 발표하면서 한미 금리 차가 벌어져 원화에 약세 압력을 가했다. 다만 추가 긴축 가능성이 시장에 상당 부분 선반영된 데다 오늘 밤 발표될 **미국 소비자물가지수(CPI)**를 확인하려는 관망 심리가 맞물리며 환율은 오른 1,322원으로 소폭 상승 마감했다.",
+  "factors": [
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 5,
+      "impact_reason": "미국 연준의 기준금리 인상과 점도표 발표가 오늘 환율 방향을 결정한 가장 핵심 요인임",
+      "headline": "미국 연준의 기준금리 인상과 긴축 신호에 소폭 상승 마감",
+      "bullets": [
+        "미국 연방준비제도가 기준금리를 인상하고 추가 인상 가능성을 담은 매파적 점도표를 제시했다.",
+        "긴축 장기화에 대한 경계감이 커지며 장중 환율이 1,325원대까지 오르기도 했다."
+      ],
+      "sources": [
+        {
+          "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96eDB3d3h4aUdDckdESWRyQ2dHZG5ELWJuRUsyODZ5YnN3V3JuMlBraENnd25mb25CRlJtWGFzWldXZUJ1VTRnQVNlajlISy16cGxMUFZqeXFYdnNaMGxHU9IBYEFVX3lxTE96eDB3d3h4aUdDckdESWRyQ2dHZG5ELWJuRUsyODZ5YnN3V3JuMlBraENnd25mb25CRlJtWGFzWldXZUJ1VTRnQVNlajlISy16cGxMUFZqeXFYdnNaMGxHUw?oc=5"
+        },
+        {
+          "title": "[외환] 연준 매파 점도표에 1,325원대로 상승…워시 발언에 달러는 반락",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VYVBqNHYyTzhUSEh1XzJtWjU1SERqSWNkYW9QX202TEY2RENDVzdJbm5seTBsLVlXZ25XRzJ1WDVPV0FFaDhKV01WS2VGX01xUVJZa0Nzbk4tUnVESlVMdFZFaHRxTmVtZjJabjRFMjBQSW1K0gF0QVVfeXFMTVVhUGo0djJPOFRISHVfMm1aNTVIRGpJY2Rhb1BfbTZMRjZEQ0NXN0lubmx5MGwtWVdnbldHMnVYNU9XQUVoOEpXTVZLZUZfTXFRUllrQ3NuTi1SdURKVUx0VkVodHFOZW1mMlpuNEUyMFBJbUo?oc=5"
+        },
+        {
+          "title": "FOMC 여파에…원·달러, 1.3원 오른 1321.2원 마감",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lM09haVdjRU5JV3BMQW55YzZDM0k4RXFQRUN5RzhlN3MxcWNZYmZRZDY1SWNVck1fOFhEOTlXMzRDeURzVWdXek4xcG9GTUtOUnVIMmg0b1FyRU03UDk5Q9IBeEFVX3lxTE1wS0pEalFkZEJCdmt1YW5WNDZUVVhsd0ZiNzdnUXdES0hoajRIaEpuUjdSMVVHbk5aYlctZEJZM3A5cWhjbGZTUzl1bXBRRHJETm5Kc3lvV2FuelVhMEJPdGdadGxzZVlUVDVhclQ5VWtmMGNEOGlEeA?oc=5"
+        },
+        {
+          "title": "달러·원 환율, FOMC 소화하며 상승 전환…1.3원 오른 1321.2원(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VWXpZazV4WFBfNWFCeWZhTGl4OWVfQ182QzFKUjdOZS1WbFdhbUVIaU03WEtLNXduUE1HNlpOVktxSWhDbk94SEtyUzJiU0tTTWlwR1NoeW5fOTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 통화정책",
+      "emoji": "🇰🇷",
+      "impact": 4,
+      "impact_reason": "미국의 금리 인상으로 한미 금리 차가 다시 벌어지며 원화 약세 요인으로 작용함",
+      "headline": "한미 금리 격차 1%포인트로 확대되며 한은 부담 가중",
+      "bullets": [
+        "미국의 금리 인상으로 한국과 미국의 기준금리 격차가 1%포인트로 다시 벌어졌다.",
+        "금리 격차 확대로 외국인 자금 유출과 원화 가치 하락에 대한 한국은행의 통화정책 셈법이 복잡해졌다."
+      ],
+      "sources": [
+        {
+          "title": "美 금리 내년 두 번 더 올린다…‘영끌족·빚투증시’ 한은 긴축 압박 비상",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YQ2JyUlRMTWVKdV82YTB3VEJKOTFscDJVazNLNnVZZ05EaEJReGZIYWFKOE51TG8zNDJQLVpPb1NPSXM4dmJnS1l5cTVONVpDSUZiRXZn?oc=5"
+        },
+        {
+          "title": "다시 벌어진 한미 금리차… 한은 내년에도 ‘긴축’ 전망",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YZFFOenJ1dHQzVEJXZUZfS1NHbmE5MXpLV1Q3akdqOWJTYXNBSWZVX1h2bi1RT0pzZVcyT1pyd04yai1BWEtEZW1nNGQzS1Rvb3RrcTE5S1hlcGw3R1VLckZnNUs5elRjQlpoWmQwdGVxTmNl?oc=5"
+        },
+        {
+          "title": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lbWFvSC1RNThFQW1fUWNrdWhUOEpBaFJQdHVFRTBTVUVSeVZHV3MyVTdkNFNleXdHUGJZSmtNMVBVb0pONHlYVzIwMEg4YkxfVlVCUQ?oc=5"
+        },
+        {
+          "title": "美연준, 금리 4%대로 인상…한은 통화정책 셈법 더 복잡해졌다",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpUXoyLUFxai1GX01sSklzV2pXRGgxejMyeTdaTmVQZjMxWDlnOTZQZE5CUHA5MEJrOHI3YW9yVTMwU1lkbjA2UjF1WFV1QjZKSkVqLVlhbk8zRHBQdWhqbTk3cGx2cHJM?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "미국 경제지표",
+      "emoji": "📊",
+      "impact": 3,
+      "impact_reason": "FOMC 직후 발표될 11월 소비자물가지수를 앞두고 시장의 관망세가 짙어짐",
+      "headline": "미국 소비자물가지수(CPI) 발표 앞두고 관망세 지속",
+      "bullets": [
+        "미국 연준의 금리 결정에 이어 소비자물가지수 발표가 임박해 시장의 경계심이 이어졌다.",
+        "물가 지표 결과에 따라 미국의 향후 긴축 경로와 달러화 흐름이 시험대에 상승 흐름이다."
+      ],
+      "sources": [
+        {
+          "title": "USD/JPY 전망: 미국 CPI 발표 앞두고 달러 강세론자들에 새로운 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT2tTTWZQd2JUYmFXYVNENXlhQy1xTmR5Yllva3AweDVtT3hWX2VNeXJVTFVIYURudFJxVUlWNWRxeWlxNlFwOXRZcy1MaDZTUjhLb2daVTBqV1FzcFMtLVZRR08yVFM5MFprOXZ6T2lWZVRJbkhuRXpzU2M3dWM3eVZaWHdHWXkyWXJfc184aWxNLTllUl9ybkFZem9wazRSVDdTQTA5eXUwTW8?oc=5"
+        },
+        {
+          "title": "금값, 연준 금리 인상에도 3,800달러선 상회하며 반등…미국 CPI 물가 지표 주목",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb1ZIS3ZzMHVMUXg4eEJnbFd2ZmNNMU1OaWdfNEtjeE96Y2s4SGZLZ01BTkZmOUhib0lzQjlSQjFCTzlOeW1kRmI1bXhkVlRPYU9CRUJJc3k1aVNaTUtsMkRNbnNtY0RjZ2RFWXdjaENldm9PNmhoNnlTZjd5UGIyNWtjVW42T3dlS2lVZXJzeG42Wlg4dElGMjkxdUhSN2dsYUNYclVlb3llQzN4aGJXck5EVnpUNHVKZmMxM0o4aVpZejNwVjQ1a1FnMHJENmpKQ0plTVh2VDJyZkFJ?oc=5"
+        },
+        {
+          "title": "영국 파운드화, 연준 금리 인상에 1.3050 아래로 약세…미국 CPI 물가 지표 발표 임박",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVHlLYjVDZlpjeTFOSHg3dTg1aDlNLWYtWVB6cjZsbTJDZG94bFZYLXhZTnBfc013d0JfQjJMTGNOYTJLWng4VlpYZW5oZVlYUERwQ01Pa3BTOU5WNW5seTl0TWpMdzlBVHQybFBremQ0eHpqNUJsQmxkLTBwdUxEeEd5bi1sUllhRGgtTFlaUEhiRXZjV2FIX3d6UTdSUEJXRUVWVzhXQjhjU3AxRlZiQldnTWVZdEVpRTZDbEFna1g5Z1lyVkswLUpnQm5odHlVanFYNURubndaRTQzZHA5YQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 2,
+      "impact_reason": "달러인덱스가 104~105선에서 등락하며 추가 급등을 제한하는 완충 역할을 함",
+      "headline": "FOMC 재료 소화 속 실수급 공방으로 1,320원대 마감",
+      "bullets": [
+        "달러화 지수가 105선 아래에서 보합세를 보이며 일방적인 달러 강세를 제한했다.",
+        "수출기업 네고 물량과 결제 수요 등 양방향 수급이 맞서며 환율은 1,322원으로 소폭 상승 마감했다."
+      ],
+      "sources": [
+        {
+          "title": "미 달러화 지수 전망: 104.50 위에서 상승세 유지, 강세 분위기 지속",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORXdNdGE2ZlBTWmNRdHpaWGtySTd6MkZpYk5JVjdpMmlmN3dXdWVfcUotNmt2Q2VTWG5FdUdzQTlZdl9oSHdHTUdURFFkT2gyYktYMXJZUmhSV01lTUZONFNmeTNzMjFXeVdabkZlandlOEVUWW5RbTF4aXlwWVUtUGpPRUZ4a3FkbWkzekVlbDI4OV9zRWpRZG5nNGJuZ1dzMlBvSlZYSTlURURVTm15TmtnQ1YxRXVaNVRfemo0QVFFZE1GWmFfdG9VcWJsc0pzb0RNZ2plWXQ1Umg4WFc2bENR?oc=5"
+        },
+        {
+          "title": "[외환-마감] FOMC 불확실성 해소 후 양방향 수급…1,320원대 초반 |",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aam9IN3o5RjNRUGJSbDVZWXJqTUlVamEyR25LYnk3TWtmcjNOWjNORUtKYURoamY5OHgtNm9vRFd5UmducV9jS3MyNlF2SEJPX2dNT3RBNkVNRVRZWEV2aS1ZOXdWRGN3clJzRjRqWTN3Q3Nj?oc=5"
+        },
+        {
+          "title": "연준 추가 인상 예고에도 달러값 ↓…환율은 1320원 안팎서 공방[외환브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMkczVVcyZnJyeExMT2x4d3BxZHdqRGtsalRTdjFaX0RWdy1oWFl0b3Bta2NITVozdmlrR01idmQ2LVNNV1B4dlZ2UDdqbE9CZ3o1TkNYNFo1RzRqQUw0ZnRhVjVTcjVFQXd2YTkyR3VXb1RmR3J5VVFiZ2NkTXdMRg?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "high",
+  "heat_reason": "미국 12월 FOMC 기준 D-0; 미국 11월 소비자물가지수 D-0",
+  "title_badge": "⚡ 오늘 주목",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": []
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}
