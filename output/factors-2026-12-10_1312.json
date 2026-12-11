@@ -70,8 +70,8 @@
       "name": "미국 경제지표",
       "emoji": "📊",
       "impact": 3,
-      "impact_reason": "FOMC 직후 발표될 11월 소비자물가지수를 앞두고 시장의 관망세가 짙어짐",
-      "headline": "미국 소비자물가지수(CPI) 발표 앞두고 관망세 지속",
+      "impact_reason": "FOMC 직후 발표될 11월 소비자물가지수 뒤 시장의 관망세가 짙어짐",
+      "headline": "미국 소비자물가지수(CPI) 발표 뒤 관망세 지속",
       "bullets": [
         "미국 연준의 금리 결정에 이어 소비자물가지수 발표가 임박해 시장의 경계심이 이어졌다.",
         "물가 지표 결과에 따라 미국의 향후 긴축 경로와 달러화 흐름이 시험대에 상승 흐름이다."
@@ -123,7 +123,9 @@
   "checks": {
     "passed": true,
     "blocks": [],
-    "warnings": []
+    "warnings": [
+      "실제 전일대비 +0.8원(보합)인데 방향/변동 주장"
+    ]
   },
   "engine": "gemini",
   "engine_model": "gemini-flash-latest"
