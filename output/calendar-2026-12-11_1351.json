@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-11T13:51:27.930287+00:00",
+  "today_kst": "2026-12-11",
+  "guide": "이번 주 발표된 미국 12월 FOMC 금리 결정과 11월 소비자물가지수(CPI) 결과가 환율의 중장기 추세를 가를 핵심 분수령입니다. 연준의 내년 금리 인하 경로와 물가 둔화 속도에 따라 달러화 변동성이 크게 확대될 수 있으므로 분할 환전으로 위험을 분산하는 전략이 유리합니다.",
+  "events": [
+    {
+      "date": "2026-12-10",
+      "time": "22:30",
+      "name": "미국 11월 소비자물가지수(CPI)",
+      "importance": 3,
+      "summary": "미국 인플레이션 둔화세를 확인해 연준의 추가 금리 인하 속도를 가늠할 핵심 지표입니다.",
+      "why": "물가 상승률이 예상보다 높으면 고금리 장기화 우려로 달러가 강세를 보이고, 둔화세가 뚜렷하면 달러 약세로 원/달러 환율이 하락 압력을 받습니다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "소비자물가 상승률이 예상치보다 높게 나올 경우",
+          "effect": "금리 인하 지연 우려가 부각되며 달러화가 강세를 보이고 환율이 상승할 수 있습니다."
+        },
+        {
+          "cond": "소비자물가 상승률이 예상치보다 낮게 나올 경우",
+          "effect": "인플레이션 안정에 따른 완화 기대감으로 달러화가 약세를 보이며 환율이 하락할 수 있습니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wYkxoM2xiRlBsb0VIazNVSmc4SUp5blVhOFVGVC1adUdvTTRXUElBTndhYjE3d2JfX2lVbHViVVZ5TTZabGJONDRlSVQ2Y1M3ZzdlUkk4c3VqTXfSAWBBVV95cUxQTzdzUjJEUkV6X0ZXdVBPczZXMFVpU0I0N2YxVDF6U3ZudjRFbkZSOFRrTEVSelNKWkk3WXlYWGx6ZWJia3dVeFZIVkpTdUk0cllxTExtZVVyZno2WU1zZGU?oc=5",
+          "snippet": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI 연합뉴스"
+        },
+        {
+          "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5",
+          "snippet": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령 뉴시스"
+        },
+        {
+          "title": "금값, 연준 결정·미국 CPI 앞두고 3,800달러선 내줘",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFVVTWhvUHdwOUpZa09sNVJjWmVBaFEtRlhnUWpDbUd4RkNscDNmVlZBNnhPR01sU2RLMFd0OE9lamwzV3Zqb1VTNXptVllnV2ZTX3NpODRMVFNscFhFU295TWZrM2NIbW5GWWJzTUdOanpMRXRwLUZpeU85eWFCRVhUMW5ZMDEtdi1OYndqbVRhN1hXYUhZanZiUTNXRGQzcHVlQ09Nb1h4cV8yLUVtejRBZU1PdVBWNUdaWVpn?oc=5",
+          "snippet": "금값, 연준 결정·미국 CPI 앞두고 3,800달러선 내줘 www.tmgm.com"
+        },
+        {
+          "title": "주간 전망: 연준 금리 결정 이어 11월 CPI, 브로드컴 실적, 마이크론 자사주 매입, 스페이스X 락업 주목",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd3Z3V04xMEhDWi0yX0JHMHl4SDdNdGFBV2poVnlfR2ZZU1Z5Z3d2bnVCQzlsUHFPcTQ1eE1oVU15eC1TekVtMGQ2a1daR1Rrc3lIM1pPVi1BeE1Mb0Fxd0V3NGtIbXd4dFZsM2ttcERTUDc2azVaZ2ZkNXpsYlZNS1VseDNvU0VHYUd4ajhOWmhQbi1PSzhGSlk4VUJDbE1PS1A5LVBfMHRwVHlBYlZSaE1KakZGWEx0a25Mb1A4ZjBMTFZucUxmcW9nQzZQclNyd19PaEZsRDZvUFZJeDdWWDlvTHEyM0VkMWdN?oc=5",
+          "snippet": "주간 전망: 연준 금리 결정 이어 11월 CPI, 브로드컴 실적, 마이크론 자사주 매입, 스페이스X 락업 주목 TradingKey"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "04:00",
+      "name": "미국 12월 FOMC 금리결정(+점도표)",
+      "importance": 3,
+      "summary": "올해 마지막 FOMC 회의로 기준금리 결정과 함께 내년 금리 전망을 담은 점도표가 공개됩니다.",
+      "why": "기준금리 자체뿐만 아니라 점도표를 통해 연준 위원들의 향후 금리 인하 경로가 확인되므로 원/달러 환율에 결정적인 영향을 미칩니다.",
+      "result": "미국 연준이 만장일치로 금리를 0.25%p 인상하고 매파적 점도표를 나타내자, 원/달러 환율은 1,325원대로 상승했다.",
+      "scenarios": [
+        {
+          "cond": "점도표에서 내년 금리 인하 폭이 축소되는 매파적 신호가 나올 경우",
+          "effect": "한미 금리차 부담과 긴축 장기화 전망으로 달러가 강세를 나타내며 환율이 상승 압력을 받습니다."
+        },
+        {
+          "cond": "내년 금리 인하 경로가 유지되거나 비둘기파적 메시지가 나올 경우",
+          "effect": "통화 완화 기대감이 살아나며 달러가 약세를 보이고 환율이 하락세를 탈 수 있습니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wYkxoM2xiRlBsb0VIazNVSmc4SUp5blVhOFVGVC1adUdvTTRXUElBTndhYjE3d2JfX2lVbHViVVZ5TTZabGJONDRlSVQ2Y1M3ZzdlUkk4c3VqTXfSAWBBVV95cUxQTzdzUjJEUkV6X0ZXdVBPczZXMFVpU0I0N2YxVDF6U3ZudjRFbkZSOFRrTEVSelNKWkk3WXlYWGx6ZWJia3dVeFZIVkpTdUk0cllxTExtZVVyZno2WU1zZGU?oc=5",
+          "snippet": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI 연합뉴스"
+        },
+        {
+          "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5",
+          "snippet": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령 뉴시스"
+        },
+        {
+          "title": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdlhJMzVWZE1LRHBTajRzeUpvclZldGQ4NEplekpoZlhuMFlQOTB4d1RwNEJsYnRQNnRKVU4wVEh3VndsMFhHVHRXZ3ZLUzRObFJQR1JQYVVuSlVVNW9tczRBVHVwZXZJMEhFcA?oc=5",
+          "snippet": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건 굿모닝경제"
+        },
+        {
+          "title": "[거시경제] 12월 10일 美 연준 금리 결정...점도표에 쏠린 눈",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mOTItajY5SXVnbksyZkd2WjduNGVnTEVkalFLdFlkbFN2VlhHYkswaTFCZGdna2pJZXBQZmVXWjkycHFYSjhvMzNsTGktb0k4NC16bzZOY2dLdWZaYW1EUjdxQXJmWE5haTdtcXBwVTllQQ?oc=5",
+          "snippet": "[거시경제] 12월 10일 美 연준 금리 결정...점도표에 쏠린 눈 디지털애셋"
+        }
+      ]
+    }
+  ]
+}

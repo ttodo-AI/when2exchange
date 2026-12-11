@@ -1,0 +1,19 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-11T13:50:16.841705+00:00",
+  "window_hours": 24,
+  "count": 1,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chv3dTu1R1xWWG27HwLLd, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "달러 환전 방법, 은행별 환율 우대 50%·90%·100% 수수료 비교하세요 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NRFJUSUZISGVtaUF1T2NET1NabzFNZDZOSnJTUGl4aExJMllmc0ttZk9laXNabDNXcVFXRlhJSklUWnlYZUhiNzBQeEVsRWlpT21Qckp1LU1oTnE5THEya3k1c2tHMFJWZUZuZEVnTTVYUERnSWlDVDRxN2c?oc=5",
+      "summary": "달러 환전 방법, 은행별 환율 우대 50%·90%·100% 수수료 비교하세요 > 뉴스 진해신문",
+      "source": "진해신문",
+      "date": "2026-12-11T03:35:00+00:00"
+    }
+  ]
+}

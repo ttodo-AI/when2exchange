@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-11T13:50:55.928890+00:00",
+  "card_title": "달러 강세 숨고르기에 환율 하락",
+  "tldr": [
+    "원/달러 환율은 어제보다 내린 1,326원에 마감했어요.",
+    "가파르게 올랐던 달러화 가치가 숨고르기에 들어간 데다 수출업체의 달러 매도 물량이 나오며 환율을 끌어내렸어요.",
+    "연준의 금리 인상 충격이 다소 진정된 가운데 미국 물가 지표의 후속 영향을 계속 지켜봐야 해요."
+  ],
+  "overall_why": "미국 연방준비제도(Fed)의 금리 인상 발표 이후 급등했던 달러화 가치가 숨고르기에 들어가자 외환시장에서 **달러 손절 매도와 수출업체의 달러 환전 물량**이 집중적으로 쏟아졌다. 미국 11월 소비자물가지수(CPI) 발표를 소화하는 과정에서 연준 인사의 비교적 온건한 발언이 전해진 점도 **달러 매수 심리를 완화하며 환율을 끌어내리는 힘**으로 작용했다.",
+  "factors": [
+    {
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 5,
+      "impact_reason": "달러인덱스 고점 부담 속 달러 매도와 차익 실현이 환율 하락을 직접 이끎",
+      "headline": "달러화 강세 숨고르기와 장중 매도 물량 유입에 하락",
+      "bullets": [
+        "달러인덱스가 21개월 만에 최고치 수준을 시험한 뒤 상승 탄력이 둔화되자 시장에 달러 매도 물량이 풀렸다.",
+        "장중 1,335원 부근까지 치솟았던 환율은 달러 강세가 주춤해지자 롱스탑(손절 매도)이 겹치며 1,320원대 중반으로 내려앉았다."
+      ],
+      "sources": [
+        {
+          "title": "[외환-마감] 롱스탑·네고 나오자 상승폭 축소…1,320원대로 복귀 |",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Gc1lYeGRCTUpSaWlPbThEVlhaMHVzZ3BFZFlNMnJ5YjZPOWI1TVRWOHpPU1F1ZDlLYUlLR2VPbGJRdWdleVJ4UnVvUmp0SVhrcVB5RzRxeWVha09QUmJYUHJSd05icm9fYW1TeFdqV0VpUFRr?oc=5"
+        },
+        {
+          "title": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIeTdjcndvTzJEci1DbllOTFBGY0ZaMUcxX05HZ2tab0x2OUJMZDAyaUVFNlg2Uk5hUjBsNlF2dWdWTnpRY2ZSSkNVT0pYS0l4UXMwSzR5ZVBOTHfSAWBBVV95cUxQS1o0VktlWE9NTWRuUHM3Mk51bDNBV05wbVFneVc1RWRhdlREeGlQV1pPTmdzNGVxRFhkWU43NzhYVXJ0dUpGb1pLdG1oaHFhOG1iNUFvYTdaaENiSlF1MWk?oc=5"
+        },
+        {
+          "title": "[외환] 달러인덱스 21개월만 최고…1,330원대 급등 마감 |",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9URkxjbFNaeTFkdHNKaGdYcURGc1JGcVVPaXZSUzRzOHhVUWcxRzgxU2MxMTRmOElUN3pJUmdSWU1mQkJwa0hlY0NYSEUtb0FRa1dSLUF6VFNjekFmdktwWGRXekRwYlZKWkZpYUFDV3Z3MkQx?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 4,
+      "impact_reason": "연준의 매파적 금리 결정 이후 시장이 안도성 발언을 소화하며 달러 반락을 유발",
+      "headline": "연준 관계자 발언 소화 속 긴축 충격 완화",
+      "bullets": [
+        "연방준비제도의 기준금리 인상과 매파적(통화 긴축 선호) 점도표 발표 직후 치솟았던 시장 불안이 점차 진정되었다.",
+        "미국 연준 핵심 인사의 비교적 온건한 발언이 전해지면서 달러화에 쏠렸던 매수세가 일부 되돌려졌다."
+      ],
+      "sources": [
+        {
+          "title": "[환율 전망] 연준의 추가 인상 시사, 오히려 달러는 약세",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pcV9sVmdPbzBjTkMyRW5mWE5mR0V2c2tSa1JXczR2cGRSWS1rYUM5RlkxQlpUejR3d0xrcW0yMWtuYllsNzJqeUFxRjFQYXlGVExuU2FDWWdjcU5WcFp2Xw?oc=5"
+        },
+        {
+          "title": "[외환] 연준 매파 점도표에 1,325원대로 상승…워시 발언에 달러는 반락",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VYVBqNHYyTzhUSEh1XzJtWjU1SERqSWNkYW9QX202TEY2RENDVzdJbm5seTBsLVlXZ25XRzJ1WDVPV0FFaDhKV01WS2VGX01xUVJZa0Nzbk4tUnVESlVMdFZFaHRxTmVtZjJabjRFMjBQSW1K0gF0QVVfeXFMTVVhUGo0djJPOFRISHVfMm1aNTVIRGpJY2Rhb1BfbTZMRjZEQ0NXN0lubmx5MGwtWVdnbldHMnVYNU9XQUVoOEpXTVZLZUZfTXFRUllrQ3NuTi1SdURKVUx0VkVodHFOZW1mMlpuNEUyMFBJbUo?oc=5"
+        },
+        {
+          "title": "[외환] FOMC서 워시 발언에 안도…코스피 강세 속 1,310원대 후반 |",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zNFYzNThNeWdEQkFMbm82ZEVzMkF2cVB0LW5PSWdxQmVDcmFHQXEzcm5TRXd6YTYxRlFwTU1CUGNxdEZFTTdFTUVGVHpHTi13QW9kcllwQ2NEclppMmNfZXMwajdxZ1dSRktkdkg3M3I4enJ3?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "외국인 증시 수급",
+      "emoji": "📈",
+      "impact": 3,
+      "impact_reason": "외국인 주식 매도 속에서도 반도체 기업 등의 달러 매도 물량이 상단을 방어",
+      "headline": "외국인 증시 이탈 속 수출업체 네고 물량 유입",
+      "bullets": [
+        "국내 증시에서 외국인 투자자의 자금 이탈 우려가 이어졌으나 반도체 등 수출 대기업의 환전(네고) 물량이 출회되었다.",
+        "수출업체들이 달러를 팔고 원화를 사들이는 물량이 1,330원 선 위에서 집중되며 환율 추가 상승을 제한했다."
+      ],
+      "sources": [
+        {
+          "title": "[외환-마감] 롱스탑·네고 나오자 상승폭 축소…1,320원대로 복귀 |",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Gc1lYeGRCTUpSaWlPbThEVlhaMHVzZ3BFZFlNMnJ5YjZPOWI1TVRWOHpPU1F1ZDlLYUlLR2VPbGJRdWdleVJ4UnVvUmp0SVhrcVB5RzRxeWVha09QUmJYUHJSd05icm9fYW1TeFdqV0VpUFRr?oc=5"
+        },
+        {
+          "title": "달러·원 환율, AI 투심 위축에 상승…반도체 네고에 1330원 하회(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ranplSmcyWnRKblJya2NnRlIyMlVCNHFUcGRtNkoxTjl0VkVLYkRNZVRqT0R6UGZCekdjcWVDQUdKSWg3OVZRWGV5Q2lHdkNGQ1I5X1ctOExjR1U?oc=5"
+        },
+        {
+          "title": "코스피, 미국발 반도체 강세에 1.7% 오른 5,351... 코스닥도 상승",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FWHNLdHRiSDRMZjQtY3BHVzFhbkRCdjNnWTUwMzlQUXBXelpnTHNWRUZNaldKcHNXZHhTaG9QQWpVMzYzN055VVNJYTctcVg3U3hWdXRxTUVVQ0pvV2tSTmtpREd0SnBLWW02MNIBcEFVX3lxTE1rU0ZXZy1uSkgwZnk3dDNvUU1HVzlFWXVYcHhqcTI2TnVMSU5wdEhEdVM5a0E3cHExSlJad3JaWmdvQWZKQmVKUnEyQWZUMDdMVDlFNWozb3o3V081RTVybk9LRUwyTTJFa2l1OGxDMXk?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "미국 경제지표",
+      "emoji": "📊",
+      "impact": 2,
+      "impact_reason": "미국 11월 소비자물가지수 확인 후 서비스 물가 경계감이 환율 하단을 지지",
+      "headline": "미국 11월 물가 지표 소화 속 서비스 물가 경계감 지속",
+      "bullets": [
+        "미국 11월 소비자물가지수(CPI) 발표 이후 국제유가 안정에도 불구하고 서비스 물가의 지속성에 대한 경계가 이어졌다.",
+        "물가 둔화 속도가 완만할 것이라는 분석이 유지되면서 환율의 급격한 추가 하락은 제한되었다."
+      ],
+      "sources": [
+        {
+          "title": "USD/JPY 전망: 미국 CPI 발표 앞두고 달러 강세론자들에 새로운 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT2tTTWZQd2JUYmFXYVNENXlhQy1xTmR5Yllva3AweDVtT3hWX2VNeXJVTFVIYURudFJxVUlWNWRxeWlxNlFwOXRZcy1MaDZTUjhLb2daVTBqV1FzcFMtLVZRR08yVFM5MFprOXZ6T2lWZVRJbkhuRXpzU2M3dWM3eVZaWHdHWXkyWXJfc184aWxNLTllUl9ybkFZem9wazRSVDdTQTA5eXUwTW8?oc=5"
+        },
+        {
+          "title": "미국 11월 CPI가 보낸 경고: 유가 완화 뒤에 남은 서비스 물가의 끈질김",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZeUFMOVpTcVlwcUFPRUdlS1loR0FaSE91UWRRUDNUOG1XQWcxdHN0VnNNVGlrNmVuYlNMTEZQNVBETnlt?oc=5"
+        },
+        {
+          "title": "미 달러지수, CPI에 연준 정책 전망 강화되며 21개월래 최고치 시험",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV0VQTGVNd3owWl9NLXFXU1JRQzNFckh3cUc5VVp5MDBiRUZFMm0yMmhiU0dsdVFtQWl5NzNOcHh6enJHNUFPTW5pdU1LT1Q5SHFTN3BrQVBQWDZqaWNaS0NFeTRDTXdMY0dJazlQcmFFc1ZIYkRHSzVNQ1RvQkF2aEp1bjVZUG5HWVZVZGtIYndhQll4VVppZ2E4OGdDQjZYcUZGN3BlRlF4eDRMVHp1bzlhbUlzVEFRNWczVWhaS3JTbHpqVTBJbg?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "normal",
+  "heat_reason": "",
+  "title_badge": "",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": []
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}
