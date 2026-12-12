@@ -1,0 +1,54 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-12T13:48:24.920806+00:00",
+  "window_hours": 24,
+  "count": 6,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwwJE8owSm2z38qThUq5, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "원화는 뛰고 엔화는 추락…환율 공식 뒤집혔다[환율 대반전①]",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBUnIydTJONzlRaHdONThIR3VNMkdUaVpVS2Y1Y1VlMFE4T3huVlZYbm9RUTNDTFJYQzVmXzFuMGJ3N0tyOV8wWXpCY1lWT3lKQTBreXJ5bUNpekVHMlVnNFd0bzBreUozdTYwUDNna2FpaDR3SlZQRNIBeEFVX3lxTFBBUnIydTJONzlRaHdONThIR3VNMkdUaVpVS2Y1Y1VlMFE4T3huVlZYbm9RUTNDTFJYQzVmXzFuMGJ3N0tyOV8wWXpCY1lWT3lKQTBreXJ5bUNpekVHMlVnNFd0bzBreUozdTYwUDNna2FpaDR3SlZQRA?oc=5",
+      "summary": "원화는 뛰고 엔화는 추락…환율 공식 뒤집혔다[환율 대반전①] 뉴시스",
+      "source": "뉴시스",
+      "date": "2026-12-11T23:00:00+00:00"
+    },
+    {
+      "title": "[집중분석] ‘페트로 달러’에서 ‘반도체 달러’로…환율 끌어내리는 반도체의 힘",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QanJlcjdvZ0ZYMWN4VkVjNVFTaElmYmNGY3BhVkZZdWJ2SGhyWmhZcmxreHA3SWNwcjQ1bG5xVHNaTHRuQ1dOREJENHpxQW1aRTdjSG42anYwNXZZZHljdjBldFNkajcyVFlpelp6RdIBb0FVX3lxTE5QanJlcjdvZ0ZYMWN4VkVjNVFTaElmYmNGY3BhVkZZdWJ2SGhyWmhZcmxreHA3SWNwcjQ1bG5xVHNaTHRuQ1dOREJENHpxQW1aRTdjSG42anYwNXZZZHljdjBldFNkajcyVFlpelp6RQ?oc=5",
+      "summary": "[집중분석] ‘페트로 달러’에서 ‘반도체 달러’로…환율 끌어내리는 반도체의 힘 더퍼블릭",
+      "source": "더퍼블릭",
+      "date": "2026-12-12T02:02:13+00:00"
+    },
+    {
+      "title": "2027년 원달러 환율 전망, 1230원·1250원까지 하락할 가능성과 환전 시기 확인하세요 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SZWZxdEhrbnR0dDVtTXVPRTNFSHhSMUVQN2w3T0xBQVNWTk9SdU0xUklyMTJqT3NDem5QY1J1aVI1elM5WVZPWkpnNExrdWN2S0ZoUENsaHZybFk0U2RDTUdGRVYya184eUN4MmxEVWR2TFVVN1h2Mm5KTkk?oc=5",
+      "summary": "2027년 원달러 환율 전망, 1230원·1250원까지 하락할 가능성과 환전 시기 확인하세요 > 뉴스 진해신문",
+      "source": "진해신문",
+      "date": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "title": "원달러 환율 1327.7원, 하루 6.5원 상승한 이유와 추가 상승 가능성 확인하세요 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DT3hEMG5OYlJtWTJ5dFltaVYyeFduYlJhSGMxQ1pLRm9yM0kzWl93WDZOUjBVRGtiOUZRUnlrajJGekIxdWlJZDlkelRPYXpnQm02T29CcW1QZWlsTXNGb21VaHZUanpkTVZhZjhYQTRFNm1SNHQ2TU9kZVA?oc=5",
+      "summary": "원달러 환율 1327.7원, 하루 6.5원 상승한 이유와 추가 상승 가능성 확인하세요 > 뉴스 진해신문",
+      "source": "진해신문",
+      "date": "2026-12-11T16:35:00+00:00"
+    },
+    {
+      "title": "미국 셧다운 위기 모면, 코스피·나스닥·원달러 환율 전망 확인하세요 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RMmFISzR3TF9WYlh3Yk9fTmV2bFBJZ2ZxNkFwWlZFeGxnNkFiQXZscVVhRTU1YUdnZGxCc3hVZ0pLeURzMENFUnNRNms0OTBUcmtZWmdnb19PdVFlZmxIOFFOSVZSbWdWb3VPY3ltQTBCOG1adnNQVG93NXE?oc=5",
+      "summary": "미국 셧다운 위기 모면, 코스피·나스닥·원달러 환율 전망 확인하세요 > 뉴스 진해신문",
+      "source": "진해신문",
+      "date": "2026-12-12T05:37:00+00:00"
+    },
+    {
+      "title": "코스피 5% 급락 검은 금요일, 삼성전자·SK하이닉스 주가 하락 원인 확인하세요 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qcDA0bVpYb0hjUFZoWFRTNlRPMjBiUFotSXhOZU5Jb1QzQS13N2RpTXM5QTdRTXFiZTdQX1JTU3dZbVZyQkxyVmtLWUl0bGxIY2dwYTZUM3hXQ1RYemxqdllNZG93X2p3cWNISnFKNGExdDVlRmI2bzF5dlM?oc=5",
+      "summary": "코스피 5% 급락 검은 금요일, 삼성전자·SK하이닉스 주가 하락 원인 확인하세요 > 뉴스 진해신문",
+      "source": "진해신문",
+      "date": "2026-12-11T16:41:00+00:00"
+    }
+  ]
+}
