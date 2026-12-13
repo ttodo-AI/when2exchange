@@ -1,0 +1,54 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-13T11:51:32.249920+00:00",
+  "window_hours": 24,
+  "count": 6,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChygCE8uDucinx5VKYAY8, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "\"1500원 넘던 게 엊그제인데\"…환율 전망 '대반전' [노정동의 어쩌다 투자자]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWQ09hZUR3RjJYYk5Xb0xBNEJUdHZFdHFnUUtaY29abU5QX0Qydk83TVJlUUNyRXNFTGNweWNJRVVOUXlJc3d1MzNPRDV1Vkx3elozdjdBYmxrZw?oc=5",
+      "summary": "\"1500원 넘던 게 엊그제인데\"…환율 전망 '대반전' [노정동의 어쩌다 투자자] 한국경제",
+      "source": "한국경제",
+      "date": "2026-12-13T04:00:02+00:00"
+    },
+    {
+      "title": "\"1500원대 다시 보기 어려울 수도\"…전문가 분석한 환율 전망",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uMENHV3BCTERibHR3a3UyQVN1T1NQMjVpbG90UHFXc2VQRzhhR2EzNlJocVZLLW53bTFXMTFUME1sSjdHdm5KdWUzcU9YUGRfaGMwTDZ4Q0F6VnEtRVNNQtIBeEFVX3lxTFBGcmx5Tnl2aElLd3dhWERkQU9FRFVXZlpBYWpRbXRmTE1iOFBINjhIejhqN1hLWGIxOEk3YjBlWEtLbGJiSS1QLXNYYWFqZW1YS09YQ0dxT3hVVWxyRHdwZEpGcGxzYnYtekJfUi1vbDhTNFBoSE11aw?oc=5",
+      "summary": "\"1500원대 다시 보기 어려울 수도\"…전문가 분석한 환율 전망 뉴시스",
+      "source": "뉴시스",
+      "date": "2026-12-13T02:26:00+00:00"
+    },
+    {
+      "title": "1230원 vs 1460원…내년 원·달러 환율 '뜻밖의 변수' [빈난새의 빈틈없이 마켓]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zZERFcC1ISktoOEVydjZsVnFnZUlCckR2cHVNRmxJdWdZUHlTVW5DRXFkRUNjX3h2djdsZ1prdVNVZUtfOE5WMVBFRDV2aXR0MEhPbVMzSUFSUQ?oc=5",
+      "summary": "1230원 vs 1460원…내년 원·달러 환율 '뜻밖의 변수' [빈난새의 빈틈없이 마켓] 한국경제",
+      "source": "한국경제",
+      "date": "2026-12-13T00:49:20+00:00"
+    },
+    {
+      "title": "반도체에 원화 ‘나홀로 강세’… 1200원대 환율 전망도 나와",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yakpSNTdwWnNpVFBZeFF4b3Z3Yi1mNG5KLXQ0SWxpXzhqTDFKU25Pb2EwZjdvd1VkaVd0NGhOT2lIQ0szRlRvNFpsekNGZ2lxTVFuTUdXa05JOHBTT3JTSklOem1PQ2Q1Unc?oc=5",
+      "summary": "반도체에 원화 ‘나홀로 강세’… 1200원대 환율 전망도 나와 천지일보",
+      "source": "천지일보",
+      "date": "2026-12-13T02:03:02+00:00"
+    },
+    {
+      "title": "글로벌 달러 강세에도 원화 상승…반도체 수출이 환율 끌어내려",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzRTFxeGxLM2dOZ0U4QXk1c0tfZlIyVG1md21TMWNVeFI5cGFCcTdHZHJlU3NsazFCSlZwTXJZbjZIb2ZQQlZSM3pRZDI0OEl0aE1STkhCSU52UGxWY19DMjRzZGh0d1VLSldOSWNPZVFMOEVi0gF0QVVfeXFMUHNFMXF4bEszZ05nRThBeTVzS19mUjJUbWZ3bVMxY1V4UjlwYUJxN0dkcmVTc2xrMUJKVnBNclluNkhvZlBCVlIzelFkMjQ4SXRoTVJOSEJJTnZQbFZjX0MyNHNkaHR3VUtKV05JY09lUUw4RWI?oc=5",
+      "summary": "글로벌 달러 강세에도 원화 상승…반도체 수출이 환율 끌어내려 산경투데이",
+      "source": "산경투데이",
+      "date": "2026-12-13T04:20:50+00:00"
+    },
+    {
+      "title": "강달러에도 원화 나홀로 강세···외국인 떠나도 넘치는 '칩 달러'",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83YXdfMlNiRkNOaHpObk43QURoNG5IN05mNTFpMmRpdEw4WjltUWtzbGxyaUMzNWtJWmxkTkNlMkQ5Zmc4M0R3aHhibGJsM0lPWUlaenV1RlhXU05sR2FFbDdSUG9VcTAxRmc?oc=5",
+      "summary": "강달러에도 원화 나홀로 강세···외국인 떠나도 넘치는 '칩 달러' 서울파이낸스",
+      "source": "서울파이낸스",
+      "date": "2026-12-13T01:26:02+00:00"
+    }
+  ]
+}

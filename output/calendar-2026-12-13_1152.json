@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-13T11:52:45.217988+00:00",
+  "today_kst": "2026-12-13",
+  "guide": "이번 주 12월 FOMC와 미국 소비자물가지수(CPI) 발표가 지나가며 미국 긴축 경로에 대한 윤곽이 드러났습니다. 다음 주에는 영국·유럽·일본 등 주요국 중앙은행의 기준금리 결정과 미국 PPI 발표가 대기하고 있어 환율 변동성이 지속될 수 있습니다. 단기 변동성에 흔들리지 말고 목표 환율을 설정해 분할 매수에 나서는 전략이 안전합니다.",
+  "events": [
+    {
+      "date": "2026-12-10",
+      "time": "22:30",
+      "name": "미국 11월 소비자물가지수(CPI)",
+      "importance": 3,
+      "summary": "미국 인플레이션 둔화세를 확인하는 핵심 물가 지표",
+      "why": "미국의 물가 상승률은 연준의 금리 결정에 직접적인 영향을 미치며 달러화 방향성을 좌우합니다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "소비자물가 상승률이 예상보다 높게 나타날 경우",
+          "effect": "긴축 장기화 우려로 달러화 강세 및 환율 상승"
+        },
+        {
+          "cond": "소비자물가 상승률이 예상보다 낮게 나타날 경우",
+          "effect": "인플레이션 안정에 따른 긴축 완화 기대감으로 환율 하락"
+        }
+      ],
+      "sources": [
+        {
+          "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5",
+          "snippet": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령 뉴시스"
+        },
+        {
+          "title": "금값, 연준 결정·미국 CPI 앞두고 3,800달러선 내줘",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFVVTWhvUHdwOUpZa09sNVJjWmVBaFEtRlhnUWpDbUd4RkNscDNmVlZBNnhPR01sU2RLMFd0OE9lamwzV3Zqb1VTNXptVllnV2ZTX3NpODRMVFNscFhFU295TWZrM2NIbW5GWWJzTUdOanpMRXRwLUZpeU85eWFCRVhUMW5ZMDEtdi1OYndqbVRhN1hXYUhZanZiUTNXRGQzcHVlQ09Nb1h4cV8yLUVtejRBZU1PdVBWNUdaWVpn?oc=5",
+          "snippet": "금값, 연준 결정·미국 CPI 앞두고 3,800달러선 내줘 www.tmgm.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "04:00",
+      "name": "미국 12월 FOMC 기준금리 결정",
+      "importance": 3,
+      "summary": "미국 기준금리 결정과 향후 금리 전망을 담은 점도표 발표",
+      "why": "연준의 기준금리 방향성과 점도표상 금리 전망은 한미 금리차와 달러화 가치에 직결되어 원/달러 환율의 중장기 추세를 결정합니다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "점도표에서 긴축 기조가 유지되거나 매파적 입장이 확인될 경우",
+          "effect": "달러 강세로 원/달러 환율 상승 압력 확대"
+        },
+        {
+          "cond": "내년 금리 인하 폭이 확대되는 등 비둘기파적 신호가 나올 경우",
+          "effect": "달러 약세로 원/달러 환율 하락 압력 우세"
+        }
+      ],
+      "sources": [
+        {
+          "title": "12월 FOMC에 주목해야 할 한 주",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ta2dKQ19XYzFWRlZPbHpWaF9pS2ZQbzgyQkh3ZHdKMlYzNVVUUGNDVV9YdmdFaTl3NXdQNUE2X0EtcWNkNkQ2Nm83R01JTnFvZ2prQ2l1WU9iN0V2dGk1MUp6b0JBQQ?oc=5",
+          "snippet": "12월 FOMC에 주목해야 할 한 주 KB Think"
+        },
+        {
+          "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5",
+          "snippet": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령 뉴시스"
+        },
+        {
+          "title": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdlhJMzVWZE1LRHBTajRzeUpvclZldGQ4NEplekpoZlhuMFlQOTB4d1RwNEJsYnRQNnRKVU4wVEh3VndsMFhHVHRXZ3ZLUzRObFJQR1JQYVVuSlVVNW9tczRBVHVwZXZJMEhFcA?oc=5",
+          "snippet": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건 굿모닝경제"
+        },
+        {
+          "title": "[거시경제] 12월 10일 美 연준 금리 결정...점도표에 쏠린 눈",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mOTItajY5SXVnbksyZkd2WjduNGVnTEVkalFLdFlkbFN2VlhHYkswaTFCZGdna2pJZXBQZmVXWjkycHFYSjhvMzNsTGktb0k4NC16bzZOY2dLdWZaYW1EUjdxQXJmWE5haTdtcXBwVTllQQ?oc=5",
+          "snippet": "[거시경제] 12월 10일 美 연준 금리 결정...점도표에 쏠린 눈 디지털애셋"
+        }
+      ]
+    }
+  ]
+}
