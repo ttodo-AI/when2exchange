@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-14T12:39:12.641471+00:00",
+  "today_kst": "2026-12-14",
+  "guide": "지난주 미국 FOMC 금리 결정과 CPI 발표가 마무리되며 원/달러 환율이 안정세를 보이고 있습니다. 다가오는 가장 큰 변수는 다음 주 12월 23일(수)에 발표될 미국 11월 개인소비지출(PCE) 물가지표입니다. 연말 주요 지표 공백기 동안 환율 변동성이 제한될 수 있으므로, 달러 실수요자는 급등 시 추격 매수를 자제하고 분할 환전에 나서는 전략이 유리합니다.",
+  "events": [
+    {
+      "date": "2026-12-10",
+      "time": "04:00",
+      "name": "미국 12월 FOMC 기준금리 결정",
+      "importance": 3,
+      "summary": "연준의 금리 결정과 점도표 발표로 한미 금리차가 재조정되며 환율 방향성을 결정했습니다.",
+      "why": "연방준비제도의 기준금리 결정과 향후 금리 전망을 담은 점도표는 달러화 가치와 글로벌 자금 흐름을 좌우하는 최대 핵심 이벤트입니다.",
+      "result": "미 연준이 만장일치로 기준금리를 0.25%p 인상하고 추가 인상을 시사하자 원·달러 환율은 소폭 상승해 1321.2원을 기록했다.",
+      "scenarios": [],
+      "sources": [
+        {
+          "title": "[거시경제] 12월 10일 美 연준 금리 결정...점도표에 쏠린 눈",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mOTItajY5SXVnbksyZkd2WjduNGVnTEVkalFLdFlkbFN2VlhHYkswaTFCZGdna2pJZXBQZmVXWjkycHFYSjhvMzNsTGktb0k4NC16bzZOY2dLdWZaYW1EUjdxQXJmWE5haTdtcXBwVTllQQ?oc=5",
+          "snippet": "[거시경제] 12월 10일 美 연준 금리 결정...점도표에 쏠린 눈 디지털애셋"
+        },
+        {
+          "title": "새벽엔 금리, 밤엔 물가…연말 증시 향방 가를 '목요일'",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40V1BxSkJ4M0lLb0pQb1pVTFpBZkNON1A3R1U1Z2lCUldBVUhDdWU1SWxrNGloblpXeXpxVUFXd3ZVRi04aEJuUmZWLXM3WHpERHp6cE1GZVJqRFY4SjEw?oc=5",
+          "snippet": "새벽엔 금리, 밤엔 물가…연말 증시 향방 가를 '목요일' MTN 머니투데이방송"
+        },
+        {
+          "title": "한미 금리차 다시 1%p…KB금융·신한지주 웃고 성장주는 부담",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MMElHT21YaDVudExadzlmc29tVXV1TlRBZFdITHFQcmM5Tlp4TWxHZUdzTGFLMkRzbFRrc1h2Y282OWJ4T01Bb1hObDJVemhjMkRkSEp6MDN4RlhaSVU1MTRHZGVkWk1XMWNmMDFWR0ZtbXfSAXdBVV95cUxPLU55NHRINGQ0Y0xQVmNVcmpZQkJGS2p5QUF6R2hHWW00R2RSWW0tN21sVjZtazM5OWJfNjE1cExaNGpYMkxuSWNvUjkwYkFrOC01eFJPNUxiampPM3VldmNkUVV5WHRwRnF0bU1STVhpOVFSQWhqTQ?oc=5",
+          "snippet": "한미 금리차 다시 1%p…KB금융·신한지주 웃고 성장주는 부담 핀포인트뉴스"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "22:30",
+      "name": "미국 11월 소비자물가지수(CPI)",
+      "importance": 3,
+      "summary": "미국 인플레이션 추세를 보여주는 핵심 물가지표로 연준의 통화정책 경로에 직접적 영향을 미쳤습니다.",
+      "why": "소비자물가 상승률은 미국 연준의 향후 추가 금리 인하 속도를 결정짓는 가장 핵심적인 잣대입니다.",
+      "result": "",
+      "scenarios": [],
+      "sources": [
+        {
+          "title": "금값, 연준 결정·미국 CPI 앞두고 3,800달러선 내줘",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFVVTWhvUHdwOUpZa09sNVJjWmVBaFEtRlhnUWpDbUd4RkNscDNmVlZBNnhPR01sU2RLMFd0OE9lamwzV3Zqb1VTNXptVllnV2ZTX3NpODRMVFNscFhFU295TWZrM2NIbW5GWWJzTUdOanpMRXRwLUZpeU85eWFCRVhUMW5ZMDEtdi1OYndqbVRhN1hXYUhZanZiUTNXRGQzcHVlQ09Nb1h4cV8yLUVtejRBZU1PdVBWNUdaWVpn?oc=5",
+          "snippet": "금값, 연준 결정·미국 CPI 앞두고 3,800달러선 내줘 www.tmgm.com"
+        },
+        {
+          "title": "새벽엔 금리, 밤엔 물가…연말 증시 향방 가를 '목요일'",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40V1BxSkJ4M0lLb0pQb1pVTFpBZkNON1A3R1U1Z2lCUldBVUhDdWU1SWxrNGloblpXeXpxVUFXd3ZVRi04aEJuUmZWLXM3WHpERHp6cE1GZVJqRFY4SjEw?oc=5",
+          "snippet": "새벽엔 금리, 밤엔 물가…연말 증시 향방 가를 '목요일' MTN 머니투데이방송"
+        },
+        {
+          "title": "2026년 미국 최종 CPI: 연준 금리 인상 이후 인플레이션 전망을 반영한 트레이딩 전략",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcFRwTU9iM2hta2oxU3hDcEEzVDF4TERZWWRMZFNwd1l4RnRWX1NKUU5ObzEyTUZrTlZyakliRElMZWFBOVAxZmpxV0dfRVhRdUhXS0NkNTl6Z2w3emVuZjhhbkdPd01OdmtyMlFXUHlVZFlRTEwxdmVuWWw0Ym1WaHBVSVdNUU53REhOdzlYQVVxMWplWlAxLUo5UnBPZmtxQ0hTUHZHbXg3SFFiTnJWQThLUVJTUGxmU0J1eDdmYw?oc=5",
+          "snippet": "2026년 미국 최종 CPI: 연준 금리 인상 이후 인플레이션 전망을 반영한 트레이딩 전략 VT Markets"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-14T12:38:10.065852+00:00",
+  "window_hours": 24,
+  "count": 2,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1dZGzY54bqADQESvxoo, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "“19년 만의 엔저라는데 엔화 환전값은 왜 올랐을까",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92T1loUmwzeDhKLVI3Ry1LMG5ma0RxV2tsM0F0TGphVEJwcVVuTzBKeWIxN1I1XzhZOW1oVEs4WEpzcnpNdmg3WXI1d003NXFiNlNfV3lmR29PSEFwSnllTDJwY0gwcExpUXgwUDB2WXZDdw?oc=5",
+      "summary": "“19년 만의 엔저라는데 엔화 환전값은 왜 올랐을까 비즈한국",
+      "source": "비즈한국",
+      "date": "2026-12-14T02:14:10+00:00"
+    },
+    {
+      "title": "12월 14일 오늘의 주식시장 전망, 코스피 5000선 지킬까? 삼성전자·SK하이닉스 주가 확인하세요",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJZWxGdGtfcTR5aUVNUW9QQUptSkZzajh6MlgzX2ZrbXZWMmtVb1N2Q2xuS1dpSUZXb1NhZzdiVlVYMDg3aXdLemRLM00zRW51bUh0Q1NQcDdsdW9oNlk4Qk8zODVESDlfOHJvM0x0RHl4SWI1ZDZJYlpQRG8?oc=5",
+      "summary": "12월 14일 오늘의 주식시장 전망, 코스피 5000선 지킬까? 삼성전자·SK하이닉스 주가 확인하세요 진해신문",
+      "source": "진해신문",
+      "date": "2026-12-13T14:55:00+00:00"
+    }
+  ]
+}
