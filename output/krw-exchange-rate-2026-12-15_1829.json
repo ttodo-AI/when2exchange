@@ -1,0 +1,26 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-15T18:29:49.432121+00:00",
+  "window_hours": 24,
+  "count": 2,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3zBVxzJ7NgmWvfKSuXp, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "급등하는 환율, ′칩 달러′가 누를까…＂내년초 1300원 밑돌 수도＂",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wYkNaaWRfY2VRSXctaHBVX3AweGtINzczV1JIMVpjMVlfWkpHeXBkWDNIOVZmTGVTa05aVW1tWV94S2w4NnZzelNCSTNKMllrV2JkcUFJd9IBU0FVX3lxTE1vRWJIMmowLVlFcjY0bEE1V0pTMjFDbjJLekcxUXNpRDgxRXpUTDhZQzZaQXR6RldkNDdOenV3bDZVN3BYUHd4VHBISF9NaEtFR19B?oc=5",
+      "summary": "급등하는 환율, ′칩 달러′가 누를까…＂내년초 1300원 밑돌 수도＂ KPI뉴스",
+      "source": "KPI뉴스",
+      "date": "2026-12-15T08:13:48+00:00"
+    },
+    {
+      "title": "내년 원·달러 환율 1200원대 재진입 전망…수출기업 긴장",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10SzdiVWt4U1FLampicW5oQndMWHhJM0xiQ1NMODU4OWFvU09HN0JCbWQtNDU0QWlBbGFjcmZ5b2t0eGVUeU9xR1dRSQ?oc=5",
+      "summary": "내년 원·달러 환율 1200원대 재진입 전망…수출기업 긴장 재경일보",
+      "source": "재경일보",
+      "date": "2026-12-14T20:32:00+00:00"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-15T18:32:14.136076+00:00",
+  "today_kst": "2026-12-16",
+  "guide": "지난주 미 연준의 금리 결정으로 한미 금리차가 다시 1%p로 벌어진 가운데, 다음 주 수요일(23일)에는 연준의 핵심 인플레이션 잣대인 11월 개인소비지출(PCE) 물가지표 발표가 예정되어 있습니다. 단기적으로 한미 금리차에 따른 원화 약세 압력이 이어질 수 있으므로, 달러 매수가 필요한 환전러는 급등 시 추격 매수를 자제하고 다음 주 주요 지표 발표 전 조정 구간을 활용해 분할 환전하는 전략이 유리합니다.",
+  "events": [
+    {
+      "date": "2026-12-10",
+      "time": "04:00",
+      "name": "미국 12월 FOMC 기준금리 결정",
+      "importance": 3,
+      "summary": "연준의 금리 결정 발표 이후 한미 금리차가 다시 1%p로 벌어지며 환율 변동성 확대",
+      "why": "미국의 기준금리 결정은 글로벌 달러화 방향성과 한미 금리 역전 폭을 직접 결정해 원/달러 환율 흐름을 좌우하는 가장 중요한 지표다.",
+      "result": "미 연준이 만장일치로 기준금리를 0.25%p 인상하고 추가 금리 인상을 시사한 가운데, 원·달러 환율은 소폭 상승한 1321.2원을 기록했다.",
+      "scenarios": [],
+      "sources": [
+        {
+          "title": "2027 FOMC 발표 일정과 한국 시간, 연준 금리 발표 총정리",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tX1dQcTNKREVGaHhjMzBBZE8tN1FOM2l4WkZUVUw1LWtqOEM4cTlaSlNLb2hLU1ZTdjhjdW1xakdfS1JLUXpOTEJLaw?oc=5",
+          "snippet": "2027 FOMC 발표 일정과 한국 시간, 연준 금리 발표 총정리 KB Think"
+        },
+        {
+          "title": "한미 금리차 다시 1%p…KB금융·신한지주 웃고 성장주는 부담",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MMElHT21YaDVudExadzlmc29tVXV1TlRBZFdITHFQcmM5Tlp4TWxHZUdzTGFLMkRzbFRrc1h2Y282OWJ4T01Bb1hObDJVemhjMkRkSEp6MDN4RlhaSVU1MTRHZGVkWk1XMWNmMDFWR0ZtbXfSAXdBVV95cUxPLU55NHRINGQ0Y0xQVmNVcmpZQkJGS2p5QUF6R2hHWW00R2RSWW0tN21sVjZtazM5OWJfNjE1cExaNGpYMkxuSWNvUjkwYkFrOC01eFJPNUxiampPM3VldmNkUVV5WHRwRnF0bU1STVhpOVFSQWhqTQ?oc=5",
+          "snippet": "한미 금리차 다시 1%p…KB금융·신한지주 웃고 성장주는 부담 핀포인트뉴스"
+        }
+      ]
+    }
+  ]
+}
