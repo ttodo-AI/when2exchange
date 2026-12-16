@@ -1,0 +1,26 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-16T11:06:14.741201+00:00",
+  "window_hours": 24,
+  "count": 2,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5JAZ1cNdbSjeeZ6mdHZ, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "외국인 연말 위험자산 축소 움직임⋯\"1340원 안착 시도\" [환율전망]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uaWpvX3ZFSzB5YTZvdFVmNnlHRXk4ZHpEa0VQZWFURFhKdlhiZ29FRUliN192WHFpaGhhTzBZNnRSc185cEtSRGR4ajc0MTRsQlh2Tg?oc=5",
+      "summary": "외국인 연말 위험자산 축소 움직임⋯\"1340원 안착 시도\" [환율전망] 이투데이",
+      "source": "이투데이",
+      "date": "2026-12-15T23:51:00+00:00"
+    },
+    {
+      "title": "[모닝 리포트] 외국인 연말 원화자산 축소…환율 1340원대 안착 시도",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JTkdPY3BfNmkyeVZfanh6N2VsWi1sVEU5NmdGQlFrNE93dTZoR1I0US02TjRyWnIxZXZydzBmcmd3WlpibU13UkZFVlI2VWF3amRoWEJHZ1FrYUEx?oc=5",
+      "summary": "[모닝 리포트] 외국인 연말 원화자산 축소…환율 1340원대 안착 시도 뉴스핌",
+      "source": "뉴스핌",
+      "date": "2026-12-15T23:39:00+00:00"
+    }
+  ]
+}

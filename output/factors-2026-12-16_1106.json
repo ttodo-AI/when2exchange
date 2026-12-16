@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-12-16T11:06:46.603530+00:00",
+  "card_title": "외인 매도 폭탄에 환율 급등",
+  "tldr": [
+    "원/달러 환율이 어제보다 오른 1,356원으로 장을 마치며 크게 뛰었어요.",
+    "미국 연준의 추가 긴축 우려로 글로벌 증시가 흔들리자 외국인이 국내 주식을 대거 팔아치운 영향이 컸어요.",
+    "주요국 금리 결정과 외국인의 국내 증시 자금 이탈 추이에 따라 환율 변동성이 이어질 수 있어요."
+  ],
+  "overall_why": "미국 연준의 긴축 장기화 우려로 글로벌 달러 가치가 21개월 만의 최고치 수준으로 치솟으며 원화를 강하게 압박했다. 여기에 충격을 받은 국내 증시에서 **외국인이 대규모 주식 매도세**를 쏟아내며 환전용 달러 수요가 폭발했고, 한국은행의 **금리 인상 속도 조절 신중론**까지 겹치며 환율이 단숨에 1,350원대 중반으로 뛰었다.",
+  "factors": [
+    {
+      "name": "외국인 증시 수급",
+      "emoji": "📈",
+      "impact": 5,
+      "impact_reason": "외국인의 대규모 주식 순매도와 달러 환전 수요가 오늘 급등을 이끈 가장 직접적인 원인으로 작용",
+      "headline": "외국인의 대규모 국내 주식 매도로 달러 수요 급증",
+      "bullets": [
+        "미국 긴축 공포로 코스피가 장중 급락하는 과정에서 외국인 투자자가 대규모 매도 물량을 쏟아냈다.",
+        "외국인의 주식 매도 자금이 달러 송금 수요로 이어지고 외국계 은행의 달러 매수가 겹치며 환율 상승 폭이 커졌다."
+      ],
+      "sources": [
+        {
+          "title": "[연말 환율 점프] 환시 덮친 코스피 불안…강달러 타고 레인지 이탈",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PLVNweDBKbm96b19Oa2ZyclBaSWpCWTc0TFRlcEx2Zm51NWI1RGM1VDZHaEN5bGF1VG9rZ0wwY0RGVG1rWURySFQxaWpTdzVZYVJSbFZDTjJrV2RwWmhBcWR1Qm1pS01xUGhRcXpMMmdudw?oc=5"
+        },
+        {
+          "title": "[외환] '코리아 엑소더스' 경계 속 외은 비드에 1,350원 상향 돌파",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJQVAyMTdHbUtYREllVlMyRmhlSFNFRHBXbVBKbnZWcG9UZnhReEhTUjlDRy1PWVRpZVc5YjYybEJoQ0JrSTdTblB3dEw4dzlrLXJ6TjdGeFBmdkNENi1IdFRGQlpiaWUwdXAxVkZrN1c5Zw?oc=5"
+        },
+        {
+          "title": "반도체지수 3퍼센트 급락에 코스피 5000선 붕괴, 외국인 1조 매도 폭탄",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxcTVEOHFiS0l1c0pPbDBnckQ5S2pwT2xjR0VaaXl4OFJLUTlOeFhKaWpZMkZNWFZjd1dNUExxVm5CQTZZWWt4dHR4SDJrQmlmODVz?oc=5"
+        },
+        {
+          "title": "[오늘증시] 코스피, 장중 5000선 붕괴 후 막판 낙폭 축소…외국인 2.8조 원 순매도",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aaGotaHFsalZpSm1fcEhIWDJNaE9lNGNzRlBxRjJ1RlFyWWt0czNtck9HWDBJZ2taMlpFbi00V2dPZUlyQkVBNm83ZGpFbkZXNlI0WG51TWozUG5BaThkMnpKNTRkZnkw?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 4,
+      "impact_reason": "글로벌 금융시장 전반의 위험회피 심리를 자극하고 달러 수요를 촉발한 근본적 배경",
+      "headline": "미국 연준의 추가 긴축 전망에 글로벌 투자 심리 위축",
+      "bullets": [
+        "미국 연준의 긴축 강화 전망이 다시 고개를 들면서 기술주 중심의 자산 가격 불안이 확산했다.",
+        "주요국 중앙은행들의 금리 결정을 앞두고 긴축 장기화에 대한 경계감이 커지며 안전자산 선호가 짙어졌다."
+      ],
+      "sources": [
+        {
+          "title": "美 이어 유럽·영국·일본 '금리 인상 슈퍼위크'… 한은만 다른 길?",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lUnRUT25Dd2Yzc2VBQlJXRWkzTkVxdE9OUlNZU0hEVzc5MHBuSzFTbzN0V05IVUFTU01KQUdCYk5WUS03MVVzWTI2RXV4akp6TlI3RzRNb1JfVjdHOTRUOC1Ubm1yTzZnY3BuelpJSkRCNUnSAXNBVV95cUxOZVJ0VE9uQ3dmM3NlQUJSV0VpM05FcXRPTlJTWVNIRFc3OTBwbksxU28zdFdOSFVBU1NNSkFHQmJOVlEtNzFVc1kyNkV1eGpKek5SN0c0TW9SX1Y3Rzk0VDgtVG5tck82Z2NwbnpaSUpEQjVJ?oc=5"
+        },
+        {
+          "title": "[연말 환율 점프] 환시 덮친 코스피 불안…강달러 타고 레인지 이탈",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BeTdpdEluRjlfNjc2c0JVb01kREh6UW41a0VOVWVhanFuUjkxaEV1UDZnaWx5UEtvTmlDRmFra0RVd0Y4SjYtT1BGbVAwcW16RE1jUlhMaTNnUERFNmxZSGFuYnpFNkJiM2twWFhJV1c?oc=5"
+        },
+        {
+          "title": "[마켓펄스] AI 투자 불안 속 연준 긴축 강화 전망...코스피 4800선 ‘뚝’",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93SmlZV2RMM2ZNY2VCLUVrc3ZCcGRUNF9IeEFWbmhTZUdJeEJ2WTUxQWRaTENGc3o5dW9FVWJDUF9TeHNTZ0RaZmgtSmVfTXNjRmVCdjJ6UEpIanBOWUItTnd3MExST0hITUNj0gFvQVVfeXFMTlhoaUNTbk1VWWh1MGwwYTdMSFFsRUVmZ0pwN1hibFBvSEozLTJCcXVTZlRuX2l6UlhLR3BEX2RvYjNGaV9nUklJbGFITEtIQUhyMmFoNUhvUmVKeGRfcVJRVkpkR3Zpc2Z6VHlscHJv?oc=5"
+        },
+        {
+          "title": "美 긴축 공포에 엔비디아 반토막…코스피 5000 붕괴",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IS3gxU0JmUjFFRFhNUkhBZHM3RUZ3U3dKVmdHOVJhQ3ByMENhZlRjQk5YaFp0OExLOXhxZ1ByZ3pqNlQwT2pCTjNpMXlqVmhLV3FHR1hGcGJrVVQ2ZHY0ZENVWjdCWFN0MEI4atIBcEFVX3lxTE5IelA1d3lqaXVNNGtpbW1uTV82U1lPZUl4cnVReXdZRDhXbE5GT1hpaFdpcUJjeFp3MW4zT2hIa3FCZFBmajZjNGpKZU5IVnVEVWw1LTE2WUUtSkpjbjhqR0tjd0JaaGRDeGlJbWJUcGQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 3,
+      "impact_reason": "달러인덱스가 21개월 만에 최고 수준을 기록하며 원화를 비롯한 비달러 통화 약세를 유발",
+      "headline": "미 달러화 지수 강세 지속으로 원화 가치 압박",
+      "bullets": [
+        "미국 달러지수가 연준의 매파적 통화정책 기조 속에 21개월 만의 최고치 부근까지 올라섰다.",
+        "주요 통화 대비 달러화 가치가 단기 과열 경계에도 강세를 유지하며 원/달러 환율을 끌어올렸다."
+      ],
+      "sources": [
+        {
+          "title": "[뉴욕환시] 달러, '106선 단기 과열' 경계 속 장중 반락",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ObGgzbDRWZEJXTWdsRzVUU3VjQ3BkOXFFRERWX01IU1JuVGVSY3lDYXdoQU1BMHFaRGNwWFRyRllkNlBiWW1jS1pHQkxmdmt1SE9yS2RuRGlJWDRMNWxiWTNqNUwxdERJN2Rwa09Fek82dw?oc=5"
+        },
+        {
+          "title": "미국 달러지수, 연준의 매파적 통화정책 속 21개월 만에 최고치 기록",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbmNRcHM4ZG81ZWdwSXhCR2hzcUN5SF9BMnBtWFVtdTVOUDBnV0djSjFueVZfVEo1NFJOcFJTUVlRODdiMExNRS1xeVZjNWZZckdMYXhfa3ZXZE16dlNuX0Vya1lZaHptdnFlRHdJendoMlZaRS1zYU5RUXNmR2ZKZGVldklNSmktRnlLUkhSYWlhTFFJbXpLODViQVNaS3ExYjhweDluNHZMRE9VOXBmVWVqWldxWGgxSHlhWFJ2MDJmY0thaEZFQ0ZUSE1GRC02VXc?oc=5"
+        },
+        {
+          "title": "원·달러 환율 1,350원 돌파…달러 강세에 한 달여 만에 최고",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzREpGQnpXSndPaDZzWkRMbUVmc0pWZGg0SFdLOGJSSFBPZXBOQ0tQdm5zSGJTMTRzbFBrcUFDLUt1QWtjLUlvNVFKUkJ5Y2NwVTBHQWp4bGwxY0VpMGlhbjFzRDloakVxRU1IV2lEZkvSAXRBVV95cUxOZTd6RGV2ZHFydGJDVExuT0kzY3ltZnJ1LUVvekVJODgtN0d4ZFM1VlA3bS1LTndkRmhHNG1fTUFReWpJSlQ4TnZUZkJTM2c3MVRyZG9Gd2hWbGtNSDYtUlJJbTRxUE5SSFZWWXBlREJ3MnhZbA?oc=5"
+        },
+        {
+          "title": "원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXU1FnLXRESmNveUFWRFE5ZktVbVZhNVk2b0MwRkNRbjlERDlLYTNlSU10bDRaUVRNRTNkRm02amxoLXZXZlF0U3NKbXBsQ2xibU1pUE1ldG5QVWZFcjBVR9IBYEFVX3lxTFBXU1FnLXRESmNveUFWRFE5ZktVbVZhNVk2b0MwRkNRbjlERDlLYTNlSU10bDRaUVRNRTNkRm02amxoLXZXZlF0U3NKbXBsQ2xibU1pUE1ldG5QVWZFcjBVRw?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 통화정책",
+      "emoji": "🇰🇷",
+      "impact": 2,
+      "impact_reason": "한국은행의 금리 인상 속도 조절론이 부각되며 미국과의 통화정책 격차 우려를 자극",
+      "headline": "한국은행 금통위의 속도 조절론 제기로 원화 매력 약화",
+      "bullets": [
+        "한국은행 금융통화위원회 내부에서 인공지능 투자 불확실성과 내수 부진을 이유로 추가 금리 인상 속도를 조절해야 한다는 목소리가 나왔다.",
+        "일부 위원이 금리 동결 필요성을 언급하면서 미국과의 통화정책 차별화에 따른 원화 약세 요인으로 작용했다."
+      ],
+      "sources": [
+        {
+          "title": "반도체 호황에 기준금리 올렸지만…금통위서 ‘속도 조절론’",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Xb0xoNXZGYk1OZm5qMnlCSmJJdnU5OWsta09GMlRvZEZoTnFybDljN3lWcjZCY2EzMDB5R1Nfd0tPdzI5bVJMUkhCaUNPNnd6UkRiMFlsWnRCbXNxRXllQkd6VDRCV3RPM3RhZnF2T1TSAXRBVV95cUxONkVOcjhLZHY0YmxLb2VEZU5Hd3M3WUI1N1NxYmtpUGFsVzNZb2RJclo4TFp0MnZWTTdJNGNsUV9LaGNDNkxoM3F6bWhTY2pEVGxJeWlINERIajAwbkd1SndZVFlSM3R3WENobzZFTkVCRG1PdQ?oc=5"
+        },
+        {
+          "title": "한은 금통위, 추가 금리 인상 신중론…AI 투자 불확실성·내수 회복이 변수",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HVmxWUjgzNGZVeWpMNnpWNW1TSFRiRnpvejc4blZqNkVjTWV1SDRKRUl1a1Jib1VhSDVrQ3ppeVJyN21KRkJRTjJCUFVOS29pN1g5Q0Z1U0gyQk9wcVFQWUFMVnQ4YndqWjcwcWJB?oc=5"
+        },
+        {
+          "title": "금통위원 2명 \"불확실성·내수 부진, 금리 동결해야\"…인상 위원도 \"속도 조절\"",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRZWVVemc5TF91SHNQQllCR0MxV3lQU0FGeUFOYkhmODhydDZLUGJxWjFmMjFkVWtDZFpPUXMyR0M4WFM3ME03TnVBcEw2bjZCSGZqemYwV1habXljcWV4NQ?oc=5"
+        },
+        {
+          "title": "한은 금통위원들 'AI 불확실성·내수 고려해 추가 인상 속도 조절'",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SQWZ3VEo5RllidWRqMlZjUHRrS3hQTF9QQS1fdXJBTlZpRzhZbHNYMGhZRTN2cHhCckRxbjVHWk5kYzlwMnVteEgydWZHZTkzR2RPeGlRY21LU0stNWRicHlmalY?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "high",
+  "heat_reason": "전일대비 +15원",
+  "title_badge": "⚡ 오늘 주목",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": []
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}
