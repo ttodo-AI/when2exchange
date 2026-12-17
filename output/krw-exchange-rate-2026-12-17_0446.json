@@ -1,0 +1,26 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-17T04:46:53.769904+00:00",
+  "window_hours": 24,
+  "count": 2,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6h3fCvEy9erwGmyve5F, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "“달러로 돈 벌려다 환율에 운다” 환테크 손익방정식",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WOEFOVEVZZDMxalZCVU5leTZ4MHJSUS1QMHdxMGlNMF9aRGhUbFZPZC1OMjl0amF5ckJzVWl0bTJVTkQwUndVS19wZEZvNFQtX1NHdQ?oc=5",
+      "summary": "“달러로 돈 벌려다 환율에 운다” 환테크 손익방정식 매일경제",
+      "source": "매일경제",
+      "date": "2026-12-16T08:23:18+00:00"
+    },
+    {
+      "title": "매파 연준 강달러 공세 속 수출 네고 방어⋯\"1350원 중심 등락\" [환율전망]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpZVRvSnlGai1VakRTTFhhay14NGxBWDBPVk0wLWtXa0FRZlJRNFFOeFBKcjJUMlYwU0JtOXIxckVWS1UzZXhTNDR2TkpvcTdWaDFRbQ?oc=5",
+      "summary": "매파 연준 강달러 공세 속 수출 네고 방어⋯\"1350원 중심 등락\" [환율전망] 이투데이",
+      "source": "이투데이",
+      "date": "2026-12-16T23:36:00+00:00"
+    }
+  ]
+}
