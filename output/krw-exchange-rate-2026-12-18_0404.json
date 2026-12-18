@@ -1,0 +1,33 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-18T04:04:47.344913+00:00",
+  "window_hours": 24,
+  "count": 3,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci8XeMMCPANAU4ToE4Xx9, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "반도체로 번 달러, 해외로 빠진다…내년 환율 1200원 vs 1500원",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iQThva2txVVJlaXhyZ3BmYU5USnJyYk80WWlidWJoY1pPWjVsZk1yY1hVWW9jaENMYVpiNDk0ZDdxTUpzSXRhVHY5dXE1RFpneUR5MXBYeElOTjJSb2hfc3NDWDN5aDl6Umc?oc=5",
+      "summary": "반도체로 번 달러, 해외로 빠진다…내년 환율 1200원 vs 1500원 OBC 뉴스",
+      "source": "OBC 뉴스",
+      "date": "2026-12-17T11:42:36+00:00"
+    },
+    {
+      "title": "반도체 팔고 달러 산다…흔들리는 원화 강세 공식 [마켓딥다이브]",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tMUdvRzZEaFc0VEEzeDRDMXFKOWp5dmxBQmIxeWVlSE94V3NJZ3BabnBGel9JZ0hxV1ZBUVFIZHJQYzlEdzExN3I2VXJxaU5LNGZBRFpCbWZDWVVUUW5oMTVKQzJzY0RSM0RVU09oWmlFaXRTVGRV?oc=5",
+      "summary": "반도체 팔고 달러 산다…흔들리는 원화 강세 공식 [마켓딥다이브] 한국경제TV",
+      "source": "한국경제TV",
+      "date": "2026-12-17T05:17:00+00:00"
+    },
+    {
+      "title": "기술주 위험선호에 엔화 강세까지⋯\"1330원 초까지 저점 낮출 것\" [환율전망]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82LWNMN0tCNUdCcFg2MmptVGJOdVZtNlFmdEdSSDBfRVVPcXdELU4yTWpJVXNEQms3b3dDTzNCM0U4TzdRSHVFWkR4MnFzbk9hbXNfbg?oc=5",
+      "summary": "기술주 위험선호에 엔화 강세까지⋯\"1330원 초까지 저점 낮출 것\" [환율전망] 이투데이",
+      "source": "이투데이",
+      "date": "2026-12-17T22:54:00+00:00"
+    }
+  ]
+}
