@@ -1,0 +1,26 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-19T03:59:20.992326+00:00",
+  "window_hours": 24,
+  "count": 2,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAR3DQngJt8b9jqF6qqT, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "[다음주 환율전망] 위험자산 선호 회복에 1330원대…美 추가 긴축·중동 불안 변수",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6dUMwc2Z1MVM2ZVhnRVBIWFg5VWdtUkVDN0dGd3dFdFpfdlh0WWxlZDVUeWlrelBJWXZBTy1sRzgxbEYzV2ZMMTdnLVpPLWRFVDNfTTRQcmRzdFNYckpiMDN6VmZtN3hWX1M4ZA?oc=5",
+      "summary": "[다음주 환율전망] 위험자산 선호 회복에 1330원대…美 추가 긴축·중동 불안 변수 굿모닝경제",
+      "source": "굿모닝경제",
+      "date": "2026-12-18T22:00:00+00:00"
+    },
+    {
+      "title": "일본 기준금리 1.5% 인상, 31년 만에 최고 금리와 엔화 환율 전망 확인하세요 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMc1puOGNVVjh2MHoyM0RpdXdYWGZkSTA2LUYyUGxJODRqZGNOc3ptcWVxeDRsTUl5OS1ZaDdFekRNMmFMeUxkbG0waTc0aThqYkNKWkY5dHNPUzE2Szgxb3BGWTBWLXh6WVJkeUtEdDh2ejZBTy00V0x0cE8?oc=5",
+      "summary": "일본 기준금리 1.5% 인상, 31년 만에 최고 금리와 엔화 환율 전망 확인하세요 > 뉴스 진해신문",
+      "source": "진해신문",
+      "date": "2026-12-18T05:17:00+00:00"
+    }
+  ]
+}
