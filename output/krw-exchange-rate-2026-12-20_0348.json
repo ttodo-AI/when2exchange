@@ -1,0 +1,26 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-20T03:48:15.045644+00:00",
+  "window_hours": 24,
+  "count": 2,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiCJ11oAz5kWnmw5UCRrU, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "[이번주 환율] 1350원 찍고 1330원대로…외국인 매도 진정 여부 주목",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3N1dNQmI3blF3R0RxemFNS0h6NFByZURLUzNBaDkwUGZCbFBRa2pLVEZGbk41SzFVNTR3RHVoSTAybU5ZQlRPb01jWVJnY0ZoSWs2Rkx6dm9URWdRdVl5UUNtc1VoRE5EZmpRN1V6NW5PQQ?oc=5",
+      "summary": "[이번주 환율] 1350원 찍고 1330원대로…외국인 매도 진정 여부 주목 오피니언뉴스",
+      "source": "오피니언뉴스",
+      "date": "2026-12-20T00:00:00+00:00"
+    },
+    {
+      "title": "1300원대 중반으로 오른 환율…美 물가·엔화 향방 주목[주간외환전망]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ09yOE5xVkxadGNBZlZXSnRlcWJhXzVld3RaZ3hRcWZjTF9sYTRyTVVLZ05GemlhWDB0bUh1V3hUckx1N0dQS1dVZU9VVnZsS0FRWXlYMDMwbE9LQUdZVjdQLVBlekdKSll2Y3JQOEZ5QlJBTnJKblBVWmZLSk5fUw?oc=5",
+      "summary": "1300원대 중반으로 오른 환율…美 물가·엔화 향방 주목[주간외환전망] 이데일리",
+      "source": "이데일리",
+      "date": "2026-12-19T20:00:03+00:00"
+    }
+  ]
+}

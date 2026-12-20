@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-20T03:48:51.919025+00:00",
+  "card_title": "연은 매파 발언에 원화 약세",
+  "tldr": [
+    "원/달러 환율이 어제보다 오른 1,345원을 기록하며 1,340원대 중반 흐름을 이어갔어요.",
+    "미국 연방준비은행 총재가 물가 상승을 이유로 추가 금리 인상 가능성을 언급하면서 달러 강세를 자극했어요.",
+    "사흘 뒤(D-3) 발표될 미국 11월 개인소비지출(PCE) 물가지수와 국내 증시의 외국인 매매 동향을 눈여겨봐야 해요."
+  ],
+  "overall_why": "미국 뉴욕연방준비은행 총재가 인공지능(AI) 열풍에 따른 물가 자극과 **추가 금리 인상 가능성**을 경고하면서 미국의 긴축 완화 기대가 크게 꺾였다. 여기에 달러 강세 기조와 국내 증시 외국인 매도세, 대미 투자로 인한 달러 순유입 둔화가 맞물리며 **환율을 밀어 올리는 힘**으로 작용했다.",
+  "factors": [
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 5,
+      "impact_reason": "미국 연은 총재의 추가 금리 인상 시사 발언이 긴축 장기화 우려를 키우며 오늘 환율 상승의 가장 결정적인 원동력으로 작용했다.",
+      "headline": "미 연은 총재의 추가 금리 인상 시사로 긴축 우려 재점화",
+      "bullets": [
+        "뉴욕연방준비은행 총재가 인공지능(AI) 붐이 물가를 자극할 수 있다며 추가 기준금리 인상 가능성을 내비쳤다.",
+        "한미 기준금리 격차가 1%포인트 역전된 상태에서 외환 스왑레이트가 떨어지며 달러 확보 수요를 자극했다."
+      ],
+      "sources": [
+        {
+          "title": "코스피 5000선 위협, ‘마이크론 쇼크’보다 먼저 왔다… 진짜 방아쇠는 통화정책",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb0hEMnJlel9BUkpuZUFVZTV5T3o2MXBYa1VhT3dLNkNiSzJ2cEZEbC1raktIWFVYUFBFUF9Xcm1IWjZTQXVtaS1NUmQyZUc4TzJnMDJqemRzTU5wcVp2Q09FVERXMmsxYi1rcS1yWVJMRmhJME5mcDJvdDRiRld5aFVn?oc=5"
+        },
+        {
+          "title": "한미 금리차 1%p 역전에 스왑레이트 급락…출구전략 없는 대미 투자 질주",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fdFJUWS0zeEN1c0xHanhOSGVqU1k5RkdINzlCSzBPT0VjMGphc2U2eDJKSXFPbUNBQ21hWU9nLUxuUU1DanVlMklQVkRTd1dJdUxxSTFrb0VETWFpZzdsQVJVc0JONjJZaTlDbw?oc=5"
+        },
+        {
+          "title": "뉴욕연은 총재 'AI 붐이 물가 자극'…추가 금리 인상 시사",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NUmFZOTNLaGd2bmhxRFduXzQ5czQ4R3dSQnlsNWN6eWU0N0g0eHFiREI1Y1hvT3lBekZfOV9TWTdIZ3kzSXdiME5yS1hMOVZaRUFodi1EYUxoVjU4SVcxSFpUa0U?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 4,
+      "impact_reason": "글로벌 달러화 강세 흐름이 이어지며 환율이 2주 연속 상승세를 타고 1,340원대 중반에 머물렀다.",
+      "headline": "글로벌 달러 강세 기조 지속되며 환율을 밀어 올리는 힘 유지",
+      "bullets": [
+        "미국의 조기 금리 인하 기대가 후퇴하면서 달러화 가치가 2주 연속 상승세를 나타냈다.",
+        "안전자산인 달러를 사려는 수요가 이어지면서 원/달러 환율은 장중 1,345원 안팎에서 등락을 거듭했다."
+      ],
+      "sources": [
+        {
+          "title": "[외환] 강달러에 2주 연속 상승…1,340원 중반대",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CdnBTY3dtZi1FQmxZN0VMVUJSTHFBdzExb242cWRSbFRYanNfM1FNTEt2aVlPcnRGQVRMaFZuSGU3OUotLWJ3LVdZc3hzendGajdzOEhnYXh0aWtyNTkzSEZpYXJZQjdKR00wMTRVNVdHdw?oc=5"
+        },
+        {
+          "title": "원·달러 환율 장중 1,345원 등락…6.7원 내린 1,338.1원",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FZkR6Q3pNZDk3NHVmZ1F6eXdPSzlHVmc2d1ZPOHpGdGtaVUluYjc3Qlo2V3dhbTQ0YUVwUjludEV1YzhrSEsyM2tVbw?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 경제·수출",
+      "emoji": "🏭",
+      "impact": 3,
+      "impact_reason": "수출 실적 호조에도 대미 해외 투자 등으로 달러의 국내 실제 유입이 둔화된 구조가 환율 하단을 지지했다.",
+      "headline": "경상흑자 호조에도 대미 투자 확대로 달러 순공급 제한",
+      "bullets": [
+        "사상 최대 규모의 경상수지 흑자에도 불구하고 외환시장에 실제로 풀린 달러 순공급 비중은 37%에 불과했다.",
+        "수출 기업이 벌어들인 달러 상당액이 대미 직접투자로 빠져나가면서 환율을 끌어내리는 힘이 약화됐다."
+      ],
+      "sources": [
+        {
+          "title": "수출로 번 달러, 투자로 나가는 달러…마러라고 이후 '환율 방정식'",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wOUc2RURsVGNZZldCeDdoVGF3bVFzSVpCb19iWUtyeGMteUFpUmJhdTA1NFBZdF9SUWtNNXNnVEZNWDNXRTRCMUQxNEFHQVgyQUFLUTdRdGZhVTJkUGhHLWRESWxfT25VeE1YUk9FenJjZw?oc=5"
+        },
+        {
+          "title": "사상 최대 경상흑자에도 달러 순공급은 37%뿐…이유는",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PNEFrV3JRcGh3WG5ra3J6ODZlR2RkXzY2RlZpVVNCTG5RZlVQV1RLVk95SmwtNnlJSVk2NGVSTHlTSWFSUDZvWXVnYnZmWlp5OHVYNGNyV1I1ZFFLVTFVYUlpTW9vVTJaQzc0cm5HVUtJQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "그 외 환율 이슈",
+      "emoji": "🔎",
+      "impact": 2,
+      "impact_reason": "국내 증시에서 외국인 투자자가 주식을 팔아치우며 환율의 추가 하락을 막는 보조적 요인이 됐다.",
+      "headline": "국내 증시 외국인 순매도와 반도체 대형주 숨고르기",
+      "bullets": [
+        "코스피 지수는 반도체 대형주의 숨고르기 흐름 속에 0.06% 내린 5,150.48로 약보합 마감했다.",
+        "국내 기관의 매수에도 불구하고 외국인과 개인이 주식을 함께 순매도하면서 원화 가치에 부담을 줬다."
+      ],
+      "sources": [
+        {
+          "title": "코스피, 0.06% 내린 5,150.48 마감…코스닥은 0.47% 상승 마감",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54U2lQZlJfM3RGWWhJTm92dlF3cFh5X2hsNEFxQ1l0eHdNTG14YmZwRHItNi1YWmJyRlpQYm0yZlFKY3dmLWk4YUZtSkpwbkxqcmlKSjlQWHFHMkc4YUlJY3hRZnh5M1E?oc=5"
+        },
+        {
+          "title": "코스피, 반도체 숨고르기에 약보합 마감…비반도체주 순환매",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0eUpwbTUxeWduNTM2MVl4Wjc0U3VPWXdPVE1IQ2lvVGdiNUFMVDVTczZQWmQ0dFd4NnhWZE5FcDVLVzVyOFNiT0pOLXFIR1ZMdTlfV3JHNjNnTUtWem9CbVZGYXIxb3ZVbGVuaHZjd9IBc0FVX3lxTE14UWNSdmhPUnhlOTY0Zjhnc3hlbVFXV0czdVdsUEJNN2JKS1dCalYwUE16bnZMTFAybGUyQm1PWF9kV29oQm9KWUdhS0tLaVBzWXkwTndORkg4MFlObC1yMGpHSGdIcHpaWmxEemlQYk81WE0?oc=5"
+        },
+        {
+          "title": "[마감시황]코스피, 기관 매수에도 5150.48 마감…외국인·개인 동반 매도",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZZ1NhUjluOENTUFpnRUhPN1oySGJuMDJ0R0V4d1pES0kyWHpZbmFXN3ROakQ3NWdVTGlYbjBxeElOamFVajZSR0VXUkpqa185ckRqTVRJYS12Ujg2a1VMN1NOTQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "normal",
+  "heat_reason": "",
+  "title_badge": "",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": [
+      "주말(외환시장 휴장) — 변동 주장 주의"
+    ]
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}

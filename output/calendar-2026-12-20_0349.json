@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-20T03:49:51.921870+00:00",
+  "today_kst": "2026-12-20",
+  "guide": "다음 주 수요일(23일) 발표되는 미국 11월 개인소비지출(PCE) 물가지수가 연말 환율의 핵심 변수다. 성탄 연휴를 앞두고 시장 거래량이 줄어든 상태에서 물가 지표에 따라 환율 변동성이 커질 수 있다. 달러 매수가 필요하다면 지표 발표 전 분할 환전하고, 달러 매도는 결과 발표 후 시장 반응을 확인하며 대응하는 것이 안전하다.",
+  "events": [
+    {
+      "date": "2026-12-23",
+      "time": "22:30",
+      "name": "미국 11월 개인소비지출(PCE) 물가지수",
+      "importance": 3,
+      "summary": "연준이 가장 중시하는 물가 지표로 둔화 흐름 확인 시 원/달러 환율 하락 압력으로 작용한다.",
+      "why": "미국 연방준비제도(Fed)가 통화정책을 결정할 때 가장 신뢰하는 물가 지표로 인플레이션 안정 여부에 따라 달러화 방향이 결정된다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "예상치보다 높게 발표될 경우",
+          "effect": "금리 인하 기대가 약화되며 달러화가 강세를 보이고 원/달러 환율이 상승 압력을 받는다."
+        },
+        {
+          "cond": "예상치에 부합하거나 낮게 발표될 경우",
+          "effect": "물가 안정세가 재확인되며 달러화가 약세를 보이고 원/달러 환율이 하락 압력을 받는다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "[12월4주 글로벌 증시 캘린더] 산타랠리의 변수는 물가…성탄 연휴 직전 美 경제지표 집중",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RdkttdlFqWDVLdXNhOEdMazh0dzhibHA0WE95YjRmRjB0bUlNTkpQN0twOWp5U3h5QXZVUk1GelI1VGZOREJoLVZ0ZXZZOHB0Wm9IT2dOQ2g4b0w3MjdPSA?oc=5",
+          "snippet": "[12월4주 글로벌 증시 캘린더] 산타랠리의 변수는 물가…성탄 연휴 직전 美 경제지표 집중 https://www.theconnectmoney.com/"
+        },
+        {
+          "title": "32년 만에 세 번째, 연준 금리 인상과 물가 하락이 같은 주에 발생하다. 시장은 대체 무엇을 우려할까?",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50cXdWX3ZUb29XSXdDZFdFYnhzQ3hNTXFUeklkVGE5RlNJUW0yZXNPRXpmLWVITkU1OFdFTVZGM0hQdkVJZDR0SWlabHNnSC1DYjZzWVVXejlKdmRGZWRmempTa3RDakNIN0NpcmdXTVhzRHBMT2lvejlfX0VfQQ?oc=5",
+          "snippet": "32년 만에 세 번째, 연준 금리 인상과 물가 하락이 같은 주에 발생하다. 시장은 대체 무엇을 우려할까? 深潮TechFlow"
+        }
+      ]
+    }
+  ]
+}
