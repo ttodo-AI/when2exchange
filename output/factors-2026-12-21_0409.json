@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-21T04:09:05.491808+00:00",
+  "card_title": "연말 달러 매도에 환율 하락",
+  "tldr": [
+    "원/달러 환율이 어제 종가 1,345원에서 현재 1,336원으로 내려앉으며 1,330원대 중반으로 내려왔어요.",
+    "연말을 앞두고 수출기업들이 쌓아둔 달러를 원화로 바꾸려는 매도 물량이 쏟아진 데다 국내 증시가 상승한 영향을 받았어요.",
+    "모레(D-2) 발표되는 미국 11월 개인소비지출(PCE) 물가지표와 연준의 추가 금리 인상 움직임을 계속 지켜봐야 해요."
+  ],
+  "overall_why": "미국 연방준비제도의 추가 금리 인상 우려가 여전하지만, 연말 결산을 앞두고 **수출기업의 달러 매도 물량**이 대거 유입되면서 환율을 끌어내렸다. 여기에 미국 증시 상승세에 힘입어 코스피가 5,200선을 회복하는 등 **국내 증시 호조**가 더해지며 원화 가치가 강세를 보이고 있다.",
+  "factors": [
+    {
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 5,
+      "impact_reason": "연말을 맞아 수출기업의 달러 매도 물량이 대거 쏟아져 오늘 환율을 끌어내린 가장 직접적인 원인으로 작용함",
+      "headline": "수출기업의 연말 달러 매도 물량이 몰리며 환율 하락",
+      "bullets": [
+        "연말 결산을 앞두고 수출업체들이 보유하던 달러를 원화로 환전하려는 네고 물량이 집중되면서 환율을 1,330원대로 끌어내렸다.",
+        "미국 연준의 긴축 기조로 전반적인 달러 강세 분위기가 이어졌으나 국내 수급상의 달러 매도세가 환율 상단을 강하게 눌렀다."
+      ],
+      "sources": [
+        {
+          "title": "환율, 1340원대 초반서 등락…유럽·日 금리 인상에도 강달러 지속",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGRTdvaHhnRWNpQVRtQ2xRMXQ3YnZNcHFaNlNmSEMwRHVSaGtDSzR0UVk5UVMtOFN0U1d0NzFCWGxRVmRiTm9EMlZMZ0xHZkoyMFhhcDUtVmtLeG5OdFE?oc=5"
+        },
+        {
+          "title": "[주간환율전망] 환율 1330원대로…연말 달러 매도 몰린다",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JQ211X0ZTQll0cXVhZUpGR3VDSEo2aDZDRk9SVW85SXdYNEFabzJFZmlCSG92WFlwbHJuVG0tTThkazhkdFFkazQ0NjAyMmVxYVlMc3VVa1hlQTBveDFPZlZGUUtVbm53?oc=5"
+        },
+        {
+          "title": "[주간환율전망] 네고 물량에 눌린 강달러···1330원선 하향 전망",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HUUY2Yk1CNXpNTW5fcU5UdTgwNFVfcFplUEItaUQyb2IxMVpodWlwWVpIRWpHLWtjVTlvWlJ6WlNFQ0hqRC1BM3JaS0ZMa19hYldmaV9tVUdYNllMZExNcDBXOEdDdmVIR1E?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 4,
+      "impact_reason": "미 연준 주요 인사의 추가 금리 인상 시사로 달러 하락 폭을 제한하는 핵심 배경으로 작용함",
+      "headline": "연준 인사의 추가 금리 인상 시사에 긴축 경계감 지속",
+      "bullets": [
+        "뉴욕 연방준비은행 총재가 인공지능(AI) 붐이 물가를 다시 자극할 수 있다며 추가 금리 인상 가능성을 언급해 시장 긴장감을 키웠다.",
+        "예측시장에서는 연준이 1월 회의에서 기준금리를 추가로 올릴 확률을 85% 수준으로 반영하며 달러화 가치를 지지했다."
+      ],
+      "sources": [
+        {
+          "title": "[증시 프리즘] 연준 추가 긴축·원/달러 변동성…2027년 코스피 밸류에이션 시험대",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrQzE2Y2FXVDRMUVFkb1dkcHZMTzVmWEN2Y1NtTnZFZThHdVFDOVBqbnRwcnM1cXU1MXBVSUc4UHEwcUxmQ21PVXBMdElHY1dHRjY0Q2lUbFdKWlI5X08ta3FIaHhiZE9sbFV6bHc2TUXSAXRBVV95cUxQTDY4MnlDNHVGeDZyYnNRR2U2VjZBSm5DX1M5b3MzbWhKX0lwTW1zekJpMjNsbXBkXzZ2WjlWTXdHRGd6bjQ2NVJiTXN2aWZaWGozV2hIcHZ3czJnTFZoZUxXX292QjFGWWtsSU9INWtoZk5CeQ?oc=5"
+        },
+        {
+          "title": "[금리·물가 예측] 연준 ‘만장일치 인상’ 뒤 1월 또 올릴까…예측시장 85%",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyQ3lyVFBLcU9jLXdvN0NQcXNna1ZBZ1VfZlNhay0yTGhvLUFJZmhCYlVCYUdtcjhGbWpkX1lSVHhUYjZhMDYzdTdR?oc=5"
+        },
+        {
+          "title": "뉴욕연은 총재 'AI 붐이 물가 자극'…추가 금리 인상 시사",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NUmFZOTNLaGd2bmhxRFduXzQ5czQ4R3dSQnlsNWN6eWU0N0g0eHFiREI1Y1hvT3lBekZfOV9TWTdIZ3kzSXdiME5yS1hMOVZaRUFodi1EYUxoVjU4SVcxSFpUa0U?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "그 외 환율 이슈",
+      "emoji": "🔎",
+      "impact": 3,
+      "impact_reason": "국내 증시가 상승세를 나타내며 원화 가치를 지지하는 우호적 환경을 만듦",
+      "headline": "미 증시 훈풍에 코스피 5,200선 회복하며 원화 안정",
+      "bullets": [
+        "코스피 지수가 미국 뉴욕 증시 강세에 힘입어 장 초반 0.97% 오른 5,200.40선으로 올라서며 위험자산을 사려는 분위기가 살아났다.",
+        "개인과 기관 투자자의 순매수 속에 주식시장이 호조를 보이면서 외환시장의 달러 매수 심리를 누그러뜨렸다."
+      ],
+      "sources": [
+        {
+          "title": "코스피, 미 증시 강세에 상승…5,200선 재탈환",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wTHV3TTk0ZUtHaWNZVUpoc3FzekExNGo0d3dobmFCSFJsUm1Rbm5RWmZtMG1KRlhCMWdmVHBXc2JWZ0IwLVB6ZTUzMkFQcE5xbXNRMFQxWDh2T2ZQMGxJRFk4ZEJYQkU?oc=5"
+        },
+        {
+          "title": "[서울데이터랩]코스피, 장 초반 5200.40으로 0.97% 상승…개인·기관 순매수",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FVG1oZzRBblo1R080RWFLNWtoeVVON2IxMG5JclJTUlQxaEZsc2Vtc2NOT1FaTlB4cUd2bXpwQThvcHZHRDdWaDJ6Vk83QVc4ak4tSjctT1FSa3F4VkpvZUkyUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 경제·수출",
+      "emoji": "🏭",
+      "impact": 2,
+      "impact_reason": "반도체 업황 민감도와 기업의 대미 투자 환전 수요가 중장기 환율 하방을 제약함",
+      "headline": "반도체 업황 변동성과 대미 투자 수요가 하단 지지",
+      "bullets": [
+        "반도체 등 주력 수출 회복에도 불구하고 기업들의 해외 시설 투자 자금 유출이 이어지면서 환율 하락 폭을 일부 제한했다.",
+        "인공지능(AI)과 반도체 경기 흐름에 따라 외환시장 변동성이 커지는 가운데 달러 수급 불균형이 이어지고 있다."
+      ],
+      "sources": [
+        {
+          "title": "'AI·반도체'에 붙잡힌 환율…높아진 업황 민감도에 변동성 예의주시",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kVGtIbFJiSk9tRmFwa0FrRkE1elF4XzJvUVZfUEFvdkJkQUk3LUVBM29Wekk4RGpwY3dIY1dyQTZ1bFJUQ05uc0pndFJjMU5fdmg0N2tJZlhaQ1AwYmFLblVmRzVMZFYySEFDMUJQOXA?oc=5"
+        },
+        {
+          "title": "수출로 번 달러, 투자로 나가는 달러…마러라고 이후 '환율 방정식'",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wOUc2RURsVGNZZldCeDdoVGF3bVFzSVpCb19iWUtyeGMteUFpUmJhdTA1NFBZdF9SUWtNNXNnVEZNWDNXRTRCMUQxNEFHQVgyQUFLUTdRdGZhVTJkUGhHLWRESWxfT25VeE1YUk9FenJjZw?oc=5"
+        },
+        {
+          "title": "반도체 낙수효과 160조인데…내수 살아나도 지갑은 안 열려 [Pick코노미]",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLTHVzTndaYWNKbER5eFI0TzdsXzhaeVdXa1hxUEtmcnozQWdKY09EelJ3NmY3bnZ5V3Z2UUgyYlNKR2ZORUs2NUx4OWtkdG9yUXfSAVNBVV95cUxQZkRaVG9pLUNIZm5YRTlVWmEtX1FvMl95OW9icmJrYVA0dlhwb1VBeHgxMzh2U0Uxd01td3FUMVQyUnlCdGx6dkRTMzVqM3VSbzdjaw?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "normal",
+  "heat_reason": "",
+  "title_badge": "",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": []
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}

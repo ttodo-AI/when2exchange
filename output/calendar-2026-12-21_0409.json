@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-21T04:09:31.310814+00:00",
+  "today_kst": "2026-12-21",
+  "guide": "이번 주 원/달러 환율의 최대 변수는 23일(수) 발표되는 미국 11월 개인소비지출(PCE) 물가지수다. 성탄절 연휴를 앞두고 물가 지표 결과에 따라 연준의 금리 정책 전망과 달러화 변동성이 커질 수 있다. 달러 실수요자라면 발표 전후의 변동성을 고려해 분할 환전으로 대응하는 것이 유리하다.",
+  "events": [
+    {
+      "date": "2026-12-23",
+      "time": "22:30",
+      "name": "미국 11월 개인소비지출(PCE) 물가지수",
+      "importance": 3,
+      "summary": "연준이 가장 선호하는 물가 지표로 결과에 따라 달러화 방향성이 갈릴 전망이다.",
+      "why": "미국 연준의 핵심 인플레이션 지표로 연준의 통화정책 완화 속도와 원/달러 환율 방향을 결정짓는다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "물가 상승률이 예상치보다 높게 나오면",
+          "effect": "금리 인하 지연 우려에 달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "물가 상승률이 예상치를 밑돌면",
+          "effect": "금리 완화 기대가 커지며 달러화가 약세를 보이고 원/달러 환율이 하락할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "[12월4주 글로벌 증시 캘린더] 산타랠리의 변수는 물가…성탄 연휴 직전 美 경제지표 집중",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RdkttdlFqWDVLdXNhOEdMazh0dzhibHA0WE95YjRmRjB0bUlNTkpQN0twOWp5U3h5QXZVUk1GelI1VGZOREJoLVZ0ZXZZOHB0Wm9IT2dOQ2g4b0w3MjdPSA?oc=5",
+          "snippet": "[12월4주 글로벌 증시 캘린더] 산타랠리의 변수는 물가…성탄 연휴 직전 美 경제지표 집중 https://www.theconnectmoney.com/"
+        }
+      ]
+    }
+  ]
+}
