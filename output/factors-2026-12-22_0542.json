@@ -1,0 +1,130 @@
+{
+  "generated_at": "2026-12-22T05:42:20.557141+00:00",
+  "card_title": "PCE 물가 하루 앞 강달러 지속",
+  "tldr": [
+    "원/달러 환율이 어제보다 오른 현재 1,340원선에서 오르내리고 있어요.",
+    "미국 국채 금리 상승과 연준의 긴축 장기화 우려로 달러화가 여전히 강세를 보인 탓이에요.",
+    "내일(D-1) 발표될 미국 11월 개인소비지출(PCE) 물가지수 결과와 외국인의 증시 수급을 주목해야 해요."
+  ],
+  "overall_why": "미국 국채 금리 상승과 연준의 긴축 장기화 우려로 **글로벌 달러화 강세**가 꺾이지 않으면서 환율을 밀어 올리고 있다. 여기에 **미국 11월 물가지표 발표를 하루 앞둔 경계감** 속에 국내 증시가 숨고르기를 보이고 외국인 수급과 연말 달러 매도 물량이 맞물리며 현재 1,340원선에서 팽팽한 공방이 이어지는 모습이다.",
+  "factors": [
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 5,
+      "impact_reason": "미국 국채 금리 급등과 긴축 연장 우려가 오늘 환율 상승을 이끈 핵심 배경으로 지목됨",
+      "headline": "미국 국채 금리 급등과 긴축 우려 지속",
+      "bullets": [
+        "미국 10년물 국채 금리가 5%를 넘어서고 예측시장에서 내년 1월 연준의 추가 금리 인상 확률이 85%로 거론되며 긴축 긴장감이 이어졌다.",
+        "연준의 긴축 기조와 인공지능(AI) 신용불안 우려가 겹치면서 달러지수는 21개월 만에 최고치를 기록했다."
+      ],
+      "sources": [
+        {
+          "title": "달러지수 21개월 만에 최고…연준 긴축·AI 신용불안이 배경",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FTmxBd1czcVZwcVJJcV9lRzN3NlVVSV9ka1VrdXB3SW9KZElETktoTGhKc0pSTXJYU0hUM3ZtQ0RzdElBaVBGdUc1c290LTZCdDhNN1ZCUzVMQXlvb3FNTFVUTEhJVXNMbXc?oc=5"
+        },
+        {
+          "title": "뉴욕 증시 반등에 미 10년물 금리 5% 돌파",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQczhMWEMwcTVkNUpKZHRCRGM3QlI0ZV9QYTV6SHRtZmFSRExsa09teVlPMVJ3eTBvX3kyYnNWSDRseGdfaGZMbDFQOU13MW9kcWZBWkJSNDQwSEZTM0hEUzBob1U3b3E1UzhDR2VFRHIyUmFpOHNPdUtjTFNqSlVSYzlIY2hEdHhDTjJkNmV1SkIzZ1JobGJYbw?oc=5"
+        },
+        {
+          "title": "폴리마켓, 내년 1월 연준 금리 인상 확률 85%",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxYk45SVA0UXdQYXV3a3htQ21LX0d6TlJxaU9jVk5rZDRtRVI1cVd4VFVnNWVzcG5xSzVZMUQ5SmlRUHBSeS04R0c0YmNOc050dEpHcGdBMNIBXEFVX3lxTE1SQnZpZVJaTkFHVkVwLXR3SFVjYmZjcjB3RkIweHV0ZDBXTFBkWlUxWHdpTm1qc19lVDBBakN5TFlpM3o2VEFkYk1GWld1Y0cwRllFZzRwVVd5NnVB?oc=5"
+        },
+        {
+          "title": "[금리·물가 예측] 연준 ‘만장일치 인상’ 뒤 1월 또 올릴까…예측시장 85%",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyQ3lyVFBLcU9jLXdvN0NQcXNna1ZBZ1VfZlNhay0yTGhvLUFJZmhCYlVCYUdtcjhGbWpkX1lSVHhUYjZhMDYzdTdR?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 4,
+      "impact_reason": "주요국 통화 약세 속 달러인덱스 고공행진이 환율 하단을 밀어 올림",
+      "headline": "주요국 금리 인상에도 꺾이지 않는 강달러",
+      "bullets": [
+        "유럽중앙은행(ECB)과 일본은행의 금리 인상에도 달러인덱스는 106선을 넘어서며 21개월 만에 가장 높은 수준을 보였다.",
+        "연준의 매파적 기조 속에 달러 강세가 6주째 이어진 가운데 원/달러 환율은 전일 대비 오른 1,340원을 기록했다."
+      ],
+      "sources": [
+        {
+          "title": "ECB·BOJ 인상에도 달러가 뛴다… DXY 106 돌파의 역설, 2027년 변곡점은",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcDlaVG5jRDBvUTMxMVRlUUcwQUlza0JUYWpmM2VIT254WXlXaDdqV2tMRWdNRGZLYmRnSkFDeVpUNnVEMkdmcUFVNTNxT2ZqczVMaUVyVGxadTU4V1Q5TzJlMUk1QQ?oc=5"
+        },
+        {
+          "title": "달러지수 21개월 만에 최고…연준 긴축·AI 신용불안이 배경",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FTmxBd1czcVZwcVJJcV9lRzN3NlVVSV9ka1VrdXB3SW9KZElETktoTGhKc0pSTXJYU0hUM3ZtQ0RzdElBaVBGdUc1c290LTZCdDhNN1ZCUzVMQXlvb3FNTFVUTEhJVXNMbXc?oc=5"
+        },
+        {
+          "title": "'매파' 연준에 달러 6주째 강세…환율 1350원대 타진하나[외환브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEk4aVNia1JEX094My1JSVZNeVU3bHJ4c2cwcEdqNFNXVTF0cWl2NFpKWWh4UWRCamYzdGVmeXVqTlBsOVVpR1lLNjV6UTQ1aWxyOC1BWjUyMXdzdi0yemlUMnZBMU5ESFRwSEtoVURFQmtlNzV6d0xOU095U1l0dw?oc=5"
+        },
+        {
+          "title": "환율, 1340원대 초반서 등락…유럽·日 금리 인상에도 강달러 지속",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGRTdvaHhnRWNpQVRtQ2xRMXQ3YnZNcHFaNlNmSEMwRHVSaGtDSzR0UVk5UVMtOFN0U1d0NzFCWGxRVmRiTm9EMlZMZ0xHZkoyMFhhcDUtVmtLeG5OdFE?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 경제·수출",
+      "emoji": "🏭",
+      "impact": 3,
+      "impact_reason": "반도체 수출 호조가 환율 급등을 막아섰으나 업황 민감도에 원화 강세는 제한됨",
+      "headline": "반도체 수출 개선에도 커진 환율 민감도",
+      "bullets": [
+        "반도체 중심의 수출 호조가 이어졌으나 인공지능(AI) 및 반도체 업황에 대한 외환시장의 민감도가 높아지며 환율 변동성을 키웠다.",
+        "반도체 낙수효과 기대에도 내수 부진 우려가 맞물리면서 수출 개선에 따른 원화 강세 압력은 제한적인 흐름을 보였다."
+      ],
+      "sources": [
+        {
+          "title": "'AI·반도체'에 붙잡힌 환율…높아진 업황 민감도에 변동성 예의주시",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kVGtIbFJiSk9tRmFwa0FrRkE1elF4XzJvUVZfUEFvdkJkQUk3LUVBM29Wekk4RGpwY3dIY1dyQTZ1bFJUQ05uc0pndFJjMU5fdmg0N2tJZlhaQ1AwYmFLblVmRzVMZFYySEFDMUJQOXA?oc=5"
+        },
+        {
+          "title": "반도체 낙수효과 160조인데…내수 살아나도 지갑은 안 열려 [Pick코노미]",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLTHVzTndaYWNKbER5eFI0TzdsXzhaeVdXa1hxUEtmcnozQWdKY09EelJ3NmY3bnZ5V3Z2UUgyYlNKR2ZORUs2NUx4OWtkdG9yUXfSAVNBVV95cUxQZkRaVG9pLUNIZm5YRTlVWmEtX1FvMl95OW9icmJrYVA0dlhwb1VBeHgxMzh2U0Uxd01td3FUMVQyUnlCdGx6dkRTMzVqM3VSbzdjaw?oc=5"
+        },
+        {
+          "title": "\"AI 혁명 앞으로 9년 더 간다, 내년 주도주도 단연 반도체\"",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWQ3SHktQ0REbE1fdnAxQTZqanVSOXRVYjdWanVPLVV3M0Y3S1FiNWo0MnBsVFBjTGh2SENBUE1XbUtySmVHMTZiSDBBbEhZM21YMTBBQ09CeURlZnZNbWRHb2xIY1NxQW9Dc2Jfc050RzNLb29LeFppVHBlTkRFMg?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "그 외 환율 이슈",
+      "emoji": "🔎",
+      "impact": 2,
+      "impact_reason": "국내 증시의 단기 숨고르기와 연말 외환 수급 공방이 장중 흐름을 좌우함",
+      "headline": "국내 증시 숨고르기와 장중 수급 공방",
+      "bullets": [
+        "코스피가 급등 하루 만에 외국인과 기관의 동반 순매도로 숨고르기에 들어가며 증시 상승 탄력이 둔화됐다.",
+        "수출업체의 네고 물량 유입과 함께 외국인의 국채선물 순매도가 맞물리며 외환시장 내 수급 공방이 이어졌다."
+      ],
+      "sources": [
+        {
+          "title": "[외환-마감] 코스피 상승·네고에 외인 선물 '팔자'…1,330원 초반대로",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ObW9saExoOFNpVXp2Skt2VzhMX2xKSDR0d2FzLWpiSUQyQ0ZKR0U2aktuZjdMTDRNQWVxSm1nakF1RU5fNVZzVFRzazNvQXhBbnlrbEc5bFNxMzIwSFNCWkRpLWdnbjBfUXFiZ1BseTfSAXRBVV95cUxQS2VCb3pocTQ2aTZMWG1wUFlGT1dZaW9PM2ppWHFGLW1aRjJQRlRjRGVBSXBTbWRURnp6aE01eUkxcVF3QS03aVEyMWZoRktfMm84ekZ3Q0d5eFBUY3MxRlV0cGw0NmJYWHVXQ0MtdTZMUHVzNw?oc=5"
+        },
+        {
+          "title": "[오늘의 증시]美 기술주 강세에도 반도체는 '주춤'…코스피, 급등 하루 만에 숨고르기?",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QdWwxSktONlBxdThxdVVfa2hteERlNFRnVEp1WlZRc0xtdy1zMnJyTjVVcGIzZ2UyclNzYndXd1NROEdiTTV0RnM5VVhnMEUzYVJUNkRSU1R3ODF1bmh3M9IBeEFVX3lxTE03RWlWYnJvbGtaNjY5OWN2YTRNWVFOczgyaEVNWVZjTG50TFV3ZXZPcnZtam82cHdndmUtWDlsSXFUSlJrR3BkVEV5b21EMl8tWWlVbFpjQjRqYV8xQVZIYkFSOEtlekNFSi1fbHFFSHJhTjl0em9JXw?oc=5"
+        },
+        {
+          "title": "코스피, 급등 하루 만에 숨고르기…外人·기관 동반 '팔자'",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iR2NTR09tX3dyMnhOTk9ab1RlRHRJazBQbENRa2RuQVN3RXdqb1gwVUpjV3JQU19WREQ0SXZyMEdib2xGZDNRYTkzQjlkNEw1MW8tcmtTQVc1ZTllUnNvSdIBeEFVX3lxTE1DTS1TUWJaT21yTUNEczhrcTVjbzhPdkFTU3pvZ19Yc3VNYTgtZFkwbGk1ekRFaFZVc3B1bEg5cnhXREpLenV5Z1BqdXVOUG9JSmdZOXRTLUFKc3lFNTN1SFhHWk50WEg2Y2duaVJLTkxxTTlqWWdGdg?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "high",
+  "heat_reason": "미국 11월 개인소비지출( D-1",
+  "title_badge": "⚡ 오늘 주목",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": []
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}

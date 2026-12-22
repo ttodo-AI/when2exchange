@@ -1,0 +1,47 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-22T05:41:30.859704+00:00",
+  "window_hours": 24,
+  "count": 5,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiGEFvPCpBnYdt9BndZzq, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "글로벌 위험선호 심리 회복에 달러 매도 증가⋯\"1330원 초반대로\" [환율전망]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sZXI4OEhvZEF3Qnh5QktEUjZHbndGSm9mcEcyZXNJV0FzbFlQSXlSTmVaajRwSXNaS0dVeUtEN0d1bUlHYlBNVEpmaEtDWWdWMk4wUA?oc=5",
+      "summary": "글로벌 위험선호 심리 회복에 달러 매도 증가⋯\"1330원 초반대로\" [환율전망] 이투데이",
+      "source": "이투데이",
+      "date": "2026-12-21T23:10:00+00:00"
+    },
+    {
+      "title": "달러지수 21개월 만에 최고…연준 긴축·AI 신용불안이 배경",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FTmxBd1czcVZwcVJJcV9lRzN3NlVVSV9ka1VrdXB3SW9KZElETktoTGhKc0pSTXJYU0hUM3ZtQ0RzdElBaVBGdUc1c290LTZCdDhNN1ZCUzVMQXlvb3FNTFVUTEhJVXNMbXc?oc=5",
+      "summary": "달러지수 21개월 만에 최고…연준 긴축·AI 신용불안이 배경 중기이코노미",
+      "source": "중기이코노미",
+      "date": "2026-12-21T07:39:40+00:00"
+    },
+    {
+      "title": "[모닝 리포트] \"연말 네고 물량에 환율 하락 우위...1328~1340원 전망\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPNUFfeTlvWXpvMTFDWVVXa3gxQXRGR0tYa1ZMTWg4MC13UWZtQ0k5dUtJVmpUdXhzQk9iZ3hHNTBNV1AxV2Z3TlVOWEswSVU3X01iWHEwLTdQeG1o?oc=5",
+      "summary": "[모닝 리포트] \"연말 네고 물량에 환율 하락 우위...1328~1340원 전망\" 뉴스핌",
+      "source": "뉴스핌",
+      "date": "2026-12-21T23:50:00+00:00"
+    },
+    {
+      "title": "환율, 연말 수출업체 네고에 하락 압력…1330원대 초반 등락[외환브리핑]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDgzczFUN1BKWWtoMVNUa0Y4YmFMVkdnV2ZRZVdFX2RGdGtiX1A5VlJPZVB6cVBnSTBfcXNLMUN0QUJVdUNpb2ZxVzBRSmVxSzVEVHFxOFN2a0lIcEdQbnE3VGFaaFNYX3pDSVR0SkZ2c2J1UVhMd1RRU0pGaG9HQw?oc=5",
+      "summary": "환율, 연말 수출업체 네고에 하락 압력…1330원대 초반 등락[외환브리핑] 이데일리",
+      "source": "이데일리",
+      "date": "2026-12-21T23:14:48+00:00"
+    },
+    {
+      "title": "[오늘의 환율] 원·달러 환율 1334.10원…주요국 통화 대비 원화 강세",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42WnBPM0NUcXF3ZVRwU21BWTJnU3NBOXNncHBPSTlfZ2N6RHdnWFVYMU5oT2dCUWNsVnl6M01VNVRJdmlRM2JjMmVUWmhiUmhDSlV5M1ltaTZYMW1GSERhV0NieFYxT1VISjBud3Vn0gFyQVVfeXFMT3Y2RFRLWkFkVFRRMGRCY0c2ZU1sNXZFeGZVRWJrY2x6dkliM1IzSHJCNzIza01mR3RiQTBHY1E1TllsN3QzdHRjSUl4TXRoLVdxWExNdnE5QVJ1NlJEWlZhYmRmZUJZaEVOYlRBU2s2STF3?oc=5",
+      "summary": "[오늘의 환율] 원·달러 환율 1334.10원…주요국 통화 대비 원화 강세 잡포스트",
+      "source": "잡포스트",
+      "date": "2026-12-22T01:37:34+00:00"
+    }
+  ]
+}
