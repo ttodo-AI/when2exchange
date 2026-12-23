@@ -1,0 +1,75 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-23T04:55:02.549310+00:00",
+  "window_hours": 24,
+  "count": 9,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiJ4XKt66Y7Vw5mLbAnXY, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "[전망] 2027년 원/달러 환율, 최저 1270원 vs 최고 1540원…기관별 눈높이 극과 극",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yU3ZBcm4wMjRIbzdYdjRqcmRRTHJ1RjR3ei1HaDc5Z2JXWVM0M1oyMW1pZVFEb3JPS095M29mcjBoc0k4UVI2OGRQTGJ6aVlEVEEySllVcXUzX09fcUpKcV92QXlVLUpybWFPc2RB?oc=5",
+      "summary": "[전망] 2027년 원/달러 환율, 최저 1270원 vs 최고 1540원…기관별 눈높이 극과 극 폴리뉴스 Polinews",
+      "source": "폴리뉴스 Polinews",
+      "date": "2026-12-23T03:24:54+00:00"
+    },
+    {
+      "title": "달러인덱스 21개월 만에 최고…'강달러' 귀환에 '1200원대 환율론' 시험대",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV29nb0M4aE9GSnFRdHM5aTdBTDMxWXpaS2NMWjIxSXc0SENWTHhjR3NYWUtrLUozWDdWRDRWWnZ0ZGprSGt1cmI3bGRtX3RJY2NTenZ2Vnd2ZGFxWEdOSVpwaFVFX1dmcnF0WDU1d1B3Y0cwa2g2aTRhUERZMC1rRjlITQ?oc=5",
+      "summary": "달러인덱스 21개월 만에 최고…'강달러' 귀환에 '1200원대 환율론' 시험대 인베스트조선",
+      "source": "인베스트조선",
+      "date": "2026-12-22T05:04:00+00:00"
+    },
+    {
+      "title": "해외 ETF 분배금에 흔들린 원화…연말 환율 변수 된 한국 주식",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TbU9sUXFCM2gxc2psMDF1WHlSUnU1TTVPd3A4dm9EOXRiMkdRMktnb29QZ3hUS0g2RFZ6ZGZGTmFwbXB2cXhvdXB4SjlQY3k2eUtzVFQwemhjdnFBUjhsQUw2VWF6OUhBYnc?oc=5",
+      "summary": "해외 ETF 분배금에 흔들린 원화…연말 환율 변수 된 한국 주식 비즈월드",
+      "source": "비즈월드",
+      "date": "2026-12-23T02:32:00+00:00"
+    },
+    {
+      "title": "원·달러 환율, 1.4원 내린 1337.9원",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSHNKTFBHeEwwY01sZlVPWmJLX3piR3hiVDYyczdYTFZha0NlbHB5X2IxWW1adTdKeEMyN1NRa2YxckZMWUhnSTVwV0hBc1liRXdYbXhFZzN0WEgteEE2U1FzSnZETVJDTlJ3ejdXT2gtSEMxWjZnVms3Qm9yN3lRQ1ZzbWZzUdIBmgFBVV95cUxQMDF2VFNmbFY4OTRmREdzaEZxOGRfSk1ZdjJwTVlyMnVZMG1NQm9rWUNYUS13UWRwWHhBcUFWLWhPS3hRX1dLaGUwQ1Raa1hYejh0SzdSa1VnM3EyUFNWZEtEcWtwWmpwY1gwZ0phWC1LQlZPcWRTQUd5dTF0THNHVS0tR3pnZU8zNWFTSTZLZ3BTcU0yWVNGTUtn?oc=5",
+      "summary": "원·달러 환율, 1.4원 내린 1337.9원 Chosunbiz",
+      "source": "Chosunbiz",
+      "date": "2026-12-23T00:25:00+00:00"
+    },
+    {
+      "title": "'지금이 바닥' 기대에 샀는데 끝없는 엔저… \"물타기도 지쳐\" 엔테크족 울상",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4QzhxUTVIZ0QtbFBjTndVR0NQeDNFMzJsUGRJMW5BWEwwNFpBcTRmWktQd3pPUXNLSWI3NzNmdkszenRzT3VBWjVBOUl6eE1zczRxOHJVYTRUUEVfUk5YMG1RbVdTSVpaTnY1N2VB0gFzQVVfeXFMT2ZUSlhoczJSdkpjVEl1MndkZTJsUmZXSUUzclM3SU5CWjU0M0J6bG40SXZnWU9IY0s3MGtCZmlNSGc3MXplbVk2Z0ktNUtlZ0wwcWZWdFRjaGMzU1FEeTVZNDdqNVNJMC1pdEFBSVpTX2VfYw?oc=5",
+      "summary": "'지금이 바닥' 기대에 샀는데 끝없는 엔저… \"물타기도 지쳐\" 엔테크족 울상 한국일보",
+      "source": "한국일보",
+      "date": "2026-12-22T19:30:00+00:00"
+    },
+    {
+      "title": "원·달러 환율, 6.9원 오른 1339.3원 마감",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHMTdiWkJpMEZrMW1nT1NQemZuZVhRMkZCd2U5TjZCZzlBNHZ5OHRPV2VnVUJ2MldLMlVSZHc1NURkMG96WGRIUmgySXRnaV9pS0k5WmRRbE1iN0tGVGJZetIBeEFVX3lxTE54V20yVW9zdUE1SVBGQ3BkX0gzUDYwSk55Q0NnUUh6eThXV3VQcnd6Rl9XMDh1Y2NvTmJVRzVGTEFGZVhDV05oMzZKdnJtcFk1aHNtSjNCbzhyTmF5N2VmMVd1OWxQZkY0UU5RRnZVYWpFak5qb296VQ?oc=5",
+      "summary": "원·달러 환율, 6.9원 오른 1339.3원 마감 뉴시스",
+      "source": "뉴시스",
+      "date": "2026-12-22T06:51:37+00:00"
+    },
+    {
+      "title": "원·달러 환율, 6.9원 오른 1339.3원",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMlZHYzJWNG1pMzZ2RnlQX19zZE0xUDZla04tNUNtWWs0d3lPUlA1Q002NVgzNGR2V2taeVRNQlFtbHNkTGN4WWRoRkZGanFEaS1oNDhDREJ1RDNELTJOOHNWMVdaWnk2aWRpRHlVaUtyQVZvOGNrbEhVbVR3R1FLRlJtT3E4UdIBmgFBVV95cUxNM2Z0Y3hScWE2OHNySmpXVVZEdDBNb2hGQ2RQTHdRMUNqa3FJY3NEbjAxdWlaVDloV0lvTUdJd0hncVRhTzRDMTFMS3Y0MkZ6bzc2LVR0OVkyeWFQbThBemZUeTlIbkRaSEZHZ1hnSnRNdVdYR1RxY3IyZVc5N211VW04M0V3bVYwODVBQ2tWZTdrN3NtQl9oQmd3?oc=5",
+      "summary": "원·달러 환율, 6.9원 오른 1339.3원 Chosunbiz",
+      "source": "Chosunbiz",
+      "date": "2026-12-22T06:36:00+00:00"
+    },
+    {
+      "title": "유로화, 11년 만에 최대 낙폭…1000유로 환전비 26만원 줄어",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QWnN0alRSa2doV3NFblpOYi1DcDVDcldKMkhGSWhiWmUtLUtvSEpVQnM5RHVERmJERjBPUmt0Z29yTFVHMDdhemNHWGM2ZDNXOU5MUVhWeTJ4OWVPOU5BQ1ZxTnkwZGlUa2w4amhn?oc=5",
+      "summary": "유로화, 11년 만에 최대 낙폭…1000유로 환전비 26만원 줄어 알파경제",
+      "source": "알파경제",
+      "date": "2026-12-22T22:48:19+00:00"
+    },
+    {
+      "title": "2026년, 2027~2028년 및 향후 EURUSD 예측 및 전망",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORi11ZUotZm1OV0JYQ0FDYjJyUGJuUGdNdEtub0FDZm44YVJ4b01CN2UyTTctUl92aUp5b2t0eDlheGFQVWR0SzRKZVFxWWtwQUNWa1VIcUZpVThxLWEyNS1LMGhwaTlqOUI3cWtlRzVIQVoydVc0TGpmaGdSZzBuNkRQd1JQeFhxSHg5cXZUNTQ4Zw?oc=5",
+      "summary": "2026년, 2027~2028년 및 향후 EURUSD 예측 및 전망 LiteFinance",
+      "source": "LiteFinance",
+      "date": "2026-12-22T17:54:45+00:00"
+    }
+  ]
+}
