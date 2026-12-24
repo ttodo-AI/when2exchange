@@ -1,0 +1,47 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-24T04:59:51.169240+00:00",
+  "window_hours": 24,
+  "count": 5,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKxhQLK9DViYSCBVt7mf, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "위험선호 회복에도 강달러 부담 여전⋯\"1330원 중반서 등락\" [환율전망]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1aHRYS3pZdjRGYUlHbkdobjVwX3Y1VVFsUkNQekJyclJzTnNndUlaYk9DX3hIQ2xmWExTYlotM1Q0U3RyZDlZR1pHdlZidjYxZE9NSA?oc=5",
+      "summary": "위험선호 회복에도 강달러 부담 여전⋯\"1330원 중반서 등락\" [환율전망] 이투데이",
+      "source": "이투데이",
+      "date": "2026-12-23T23:04:00+00:00"
+    },
+    {
+      "title": "원·달러 환율, 1330원대 중반 등락",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50VjdtaC05YXFLaHJ0cEhnNWJJM2RRTWZZNHZzd0pWSVcxM2NyOHpaX3RzOG93SlJkNDJEdTRvNTZQQW5uSjl6NGRsbTBuay1JWjRjWHI3bmVCUUIzVGZjQUI2VHd1bGZWcXJqRXRQY3o5VGdTbEJJQdIBeEFVX3lxTE50VjdtaC05YXFLaHJ0cEhnNWJJM2RRTWZZNHZzd0pWSVcxM2NyOHpaX3RzOG93SlJkNDJEdTRvNTZQQW5uSjl6NGRsbTBuay1JWjRjWHI3bmVCUUIzVGZjQUI2VHd1bGZWcXJqRXRQY3o5VGdTbEJJQQ?oc=5",
+      "summary": "원·달러 환율, 1330원대 중반 등락 뉴시스",
+      "source": "뉴시스",
+      "date": "2026-12-24T01:07:16+00:00"
+    },
+    {
+      "title": "2027년 원/달러 1,340원 전망... 화장품 수출기업, 수출채산성 점검 필요",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yMnQxVWpZTzJzVzVpN2pfSGJESGNZLW00S3BHeG56WG5QT0l6UGlUZDhJNkd2aFhNY0psSVdSV1U3cWVGUXFIQk85RDVXcmNpdjZHLWFadWpaTktPUllVRlNOYw?oc=5",
+      "summary": "2027년 원/달러 1,340원 전망... 화장품 수출기업, 수출채산성 점검 필요 코스인코리아닷컴",
+      "source": "코스인코리아닷컴",
+      "date": "2026-12-23T06:05:14+00:00"
+    },
+    {
+      "title": "2027 원화 환율 전망.",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMkhjcWFYUGlOZVJ1c3pqb0Nfa3UyYzlHcDdDakY1SHpMNkdiTFhESERhU0F3OFlsaEk3N19lSTcxbW4zYkNEQXRmbG5rMEM5YWpxYXRoalZtcHBzcGhmaFYtRUYta0hrc3RfVEJyT3BYdkJsckkxRFpLcm93Y2dTa0dtYkN0UQ?oc=5",
+      "summary": "2027 원화 환율 전망. 네이버 프리미엄콘텐츠",
+      "source": "네이버 프리미엄콘텐츠",
+      "date": "2026-12-23T09:00:00+00:00"
+    },
+    {
+      "title": "[외환] 강달러에 묶인 환율…1338.9원으로 소폭 하락",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuOFRmVjdhcldhOVhaNlp0RmV3TVRFay0yaGU1UUN1YkVUMkFRWWdiZXlxUUZ5VXNlYjlmeEFsWk5zeklTNXdlTl80Sm5DQ2wzTU1Ia2djMVJMU3k1RjhEWEd4SzdjVXhq?oc=5",
+      "summary": "[외환] 강달러에 묶인 환율…1338.9원으로 소폭 하락 자본시장뉴스",
+      "source": "자본시장뉴스",
+      "date": "2026-12-23T09:32:06+00:00"
+    }
+  ]
+}

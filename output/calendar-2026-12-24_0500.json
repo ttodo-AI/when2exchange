@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-24T05:00:46.749340+00:00",
+  "today_kst": "2026-12-24",
+  "guide": "성탄절 연휴를 앞두고 미국 국채 금리와 연말 물가 지표에 대한 경계감이 이어지고 있습니다. 연말 거래량이 줄어들면서 작은 지표나 수급 요인에도 원/달러 환율의 변동성이 일시적으로 확대될 수 있으니 주의해야 합니다. 달러 환전이 필요한 경우 단기 급등락에 추격 매매하기보다는 분할 환전으로 대응하는 것이 안전합니다.",
+  "events": [
+    {
+      "date": "2026-12-23",
+      "time": "22:30",
+      "name": "미국 11월 개인소비지출(PCE) 물가지수",
+      "importance": 3,
+      "summary": "미 연준이 선호하는 물가 지표로 향후 금리 인하 속도와 달러화 방향성을 좌우한다.",
+      "why": "미국 국채 10년물 금리가 5%대로 재진입한 상황에서 PCE 물가가 미 연준 및 한국은행 금통위의 통화정책 판단에 결정적 영향을 미치기 때문이다.",
+      "result": "미국 11월 PCE 물가가 3.8% 상승했으며, 달러-원 환율은 뉴욕장에서 1,330원 후반대에 거래됐다.",
+      "scenarios": [
+        {
+          "cond": "물가 상승률이 예상보다 높게 나와 인플레이션 우려가 커질 경우",
+          "effect": "미국 국채 금리 상승과 연준의 긴축 장기화 우려로 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "물가 상승률이 예상치를 밑돌며 둔화세를 보일 경우",
+          "effect": "금리 인하 기대감이 살아나며 달러화 약세로 원/달러 환율이 하락할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "[12월4주 글로벌 증시 캘린더] 산타랠리의 변수는 물가…성탄 연휴 직전 美 경제지표 집중",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RdkttdlFqWDVLdXNhOEdMazh0dzhibHA0WE95YjRmRjB0bUlNTkpQN0twOWp5U3h5QXZVUk1GelI1VGZOREJoLVZ0ZXZZOHB0Wm9IT2dOQ2g4b0w3MjdPSA?oc=5",
+          "snippet": "[12월4주 글로벌 증시 캘린더] 산타랠리의 변수는 물가…성탄 연휴 직전 美 경제지표 집중 https://www.theconnectmoney.com/"
+        },
+        {
+          "title": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56QktJT0owM1RaNzZFcG1vR1lSQzRPNzBiTzBLRUlsU0VuNHpTSkJjZTZpSV9TNjJPUWZUVG8tc25ITm1SWnlHUGkyVUFabUxROE5QNlZubUZiZXJHYm5tRjFKY0d4OXc?oc=5",
+          "snippet": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다 투데이e코노믹"
+        }
+      ]
+    }
+  ]
+}
