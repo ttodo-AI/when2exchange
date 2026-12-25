@@ -1,10 +1,10 @@
 {
   "source": "naver",
-  "rate": 1334.8,
+  "rate": 1339.5,
   "prev": 1338.5,
-  "fluctuations": -3.7,
-  "send": 1347.8,
-  "cashBuy": 1358.15,
+  "fluctuations": 1.0,
+  "send": 1352.6,
+  "cashBuy": 1362.94,
   "series": [
     {
       "date": "2026-09-30",
@@ -244,7 +244,7 @@
     },
     {
       "date": "2026-12-24",
-      "close": 1334.8
+      "close": 1339.5
     }
   ],
   "stocks": {
@@ -255,5 +255,5 @@
     "GOOGL": 293,
     "PLTR": 208
   },
-  "asof": "2026-12-25 13:47 KST"
+  "asof": "2026-12-26 01:17 KST"
 }
