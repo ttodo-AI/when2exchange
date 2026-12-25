@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-25T04:48:36.975426+00:00",
+  "today_kst": "2026-12-25",
+  "guide": "성탄절 연휴와 연말을 맞아 주요 지표 발표가 마무리되고 금융시장이 한산해지는 시점입니다. 연말에는 거래량이 줄어 작은 거래에도 원/달러 환율이 출렁일 수 있으므로 무리한 환전은 피하는 것이 좋습니다. 달러 실수요자라면 연초 새로운 경제 지표와 정책 기조를 확인하며 분할 매수로 접근하는 전략이 유리합니다.",
+  "events": [
+    {
+      "date": "2026-12-23",
+      "time": "22:30",
+      "name": "미국 11월 개인소비지출(PCE) 물가지수",
+      "importance": 3,
+      "summary": "미 연준이 가장 주목하는 물가 지표로 금리 향방과 달러화 가치에 직접적인 영향을 미칩니다.",
+      "why": "연준의 통화정책 결정에 핵심 기준이 되는 물가 지표로, 결과에 따라 미국 국채금리와 달러화 가치가 크게 움직여 원/달러 환율에 직접적인 영향을 줍니다.",
+      "result": "",
+      "scenarios": [],
+      "sources": [
+        {
+          "title": "[12월4주 글로벌 증시 캘린더] 산타랠리의 변수는 물가…성탄 연휴 직전 美 경제지표 집중",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RdkttdlFqWDVLdXNhOEdMazh0dzhibHA0WE95YjRmRjB0bUlNTkpQN0twOWp5U3h5QXZVUk1GelI1VGZOREJoLVZ0ZXZZOHB0Wm9IT2dOQ2g4b0w3MjdPSA?oc=5",
+          "snippet": "[12월4주 글로벌 증시 캘린더] 산타랠리의 변수는 물가…성탄 연휴 직전 美 경제지표 집중 https://www.theconnectmoney.com/"
+        },
+        {
+          "title": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56QktJT0owM1RaNzZFcG1vR1lSQzRPNzBiTzBLRUlsU0VuNHpTSkJjZTZpSV9TNjJPUWZUVG8tc25ITm1SWnlHUGkyVUFabUxROE5QNlZubUZiZXJHYm5tRjFKY0d4OXc?oc=5",
+          "snippet": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다 투데이e코노믹"
+        }
+      ]
+    }
+  ]
+}
