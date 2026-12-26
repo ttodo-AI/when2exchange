@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-26T04:45:30.366685+00:00",
+  "today_kst": "2026-12-26",
+  "guide": "이번 주 발표된 미국 11월 PCE 물가지수 여파와 미 국채 10년물 금리 변동성으로 인해 환율 등락이 이어지고 있다. 다음 주 연말 연휴를 앞두고 시장 유동성이 줄어들어 작은 이슈에도 환율 변동폭이 커질 수 있다. 달러 실수요자는 무리한 추격 환전을 피하고 분할 매수로 환율 변동 위험을 분산하는 것이 바람직하다.",
+  "events": [
+    {
+      "date": "2026-12-23",
+      "time": "22:30",
+      "name": "미국 11월 개인소비지출(PCE) 물가지수",
+      "importance": 3,
+      "summary": "연준이 가장 주목하는 물가 지표로 국채 금리와 달러화 가치에 직접적인 영향을 준다.",
+      "why": "미국 인플레이션 둔화 속도를 확인해 연준의 차기 금리 정책 경로를 가늠하는 핵심 지표다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "예상보다 높게 나올 경우",
+          "effect": "긴축 우려 확대로 국채 금리와 달러화가 상승하며 원/달러 환율이 상승 압력을 받는다."
+        },
+        {
+          "cond": "예상보다 낮게 나올 경우",
+          "effect": "물가 안정 확인으로 금리 인하 기대가 커지며 달러화가 약세를 보이고 환율이 하락할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "이번주 비트코인 반등…미국 경제 이벤트 3가지",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jLW5tMjhJWk9sXzVibW5CbGJIaG5kaXQycTZsSUdYLU95dlR2RmtfV2JzNXZUcGNrX0tGT3JoTUZxVVVNSmJ3aGMzMGVJZXRSaDkzdGVkNENwYms1OXNIaDQ2Z3htR2E3aEJUX1NyV0RBbkZuVmVKdWh0RFk?oc=5",
+          "snippet": "이번주 비트코인 반등…미국 경제 이벤트 3가지 BeInCrypto"
+        },
+        {
+          "title": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56QktJT0owM1RaNzZFcG1vR1lSQzRPNzBiTzBLRUlsU0VuNHpTSkJjZTZpSV9TNjJPUWZUVG8tc25ITm1SWnlHUGkyVUFabUxROE5QNlZubUZiZXJHYm5tRjFKY0d4OXc?oc=5",
+          "snippet": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다 투데이e코노믹"
+        }
+      ]
+    }
+  ]
+}

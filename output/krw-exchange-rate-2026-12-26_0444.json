@@ -1,0 +1,19 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-26T04:44:21.478680+00:00",
+  "window_hours": 24,
+  "count": 1,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiPj8fNmcT6CVaA3nyzpV, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "내년 환율 '1280원 vs 1460원'···국내 대형은행들 조차 전망 엇갈렸다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14ZXFub0hyOE1GQXhodDdlUVh0YWJpcUNERlV5VG1RSGJEWWJWTjlWLUdubzhMb1MyV1NhajdpVG9xR0V4RlFqVTIxNy00NFhEb1FzNnFfVERiYUFOTE1wTjM5WGl0bEVxV3c?oc=5",
+      "summary": "내년 환율 '1280원 vs 1460원'···국내 대형은행들 조차 전망 엇갈렸다 뉴스웨이",
+      "source": "뉴스웨이",
+      "date": "2026-12-26T00:23:13+00:00"
+    }
+  ]
+}
