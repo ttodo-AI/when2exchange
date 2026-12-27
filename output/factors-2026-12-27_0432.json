@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-27T04:32:07.323567+00:00",
+  "card_title": "미 긴축 경계 속 소폭 반등",
+  "tldr": [
+    "어제보다 오른 1,340원에서 큰 움직임 없이 마감했어요.",
+    "미국 연준의 추가 금리 인상 우려와 외국인 주식 매도가 환율을 밀어올렸지만 연말 네고 물량이 상단을 막았어요.",
+    "앞으로 나올 미국 FOMC 의사록 내용과 연말 배당금 환전 수요에 따라 환율이 출렁일 수 있어요."
+  ],
+  "overall_why": "미국의 1월 기준금리 인상 가능성이 85%까지 치솟고 국내 증시에서 외국인 매도세가 이어지며 환율을 위로 밀어 올렸다. 다만 한국은행의 긴축 기조 유지와 연말 수출기업의 네고 물량이 유입되면서 **추가 상승이 제한돼 1,340원 선에서 제자리걸음**을 했다.",
+  "factors": [
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 4,
+      "impact_reason": "미국의 1월 추가 금리 인상 확률이 85%까지 치솟으며 달러 강세를 떠받치는 핵심 요인으로 작용했다.",
+      "headline": "미 연준의 1월 기준금리 인상 가능성이 제기되며 달러 매수세를 자극했다.",
+      "bullets": [
+        "시장에서는 미국 연준의 1월 기준금리 인상 확률을 80%대 중반으로 점치며 10년물 국채 금리도 5%대로 올라섰다.",
+        "투자자들은 곧 공개될 FOMC 의사록 결과를 확인하기 전까지 긴축 경계감을 이어갔다."
+      ],
+      "sources": [
+        {
+          "title": "[서학개미 레이더] 인상 확률 83%·10년물 5%대…FOMC 의사록이 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9TWnAtVTNhd2t2czZucGVudHJ0aUM3NGJkZURZOUZGSzE0dVNkVHV3QUF4RjdubF82US1oM2dSejlOcFBrUDQtU093?oc=5"
+        },
+        {
+          "title": "미국 기준금리 1월 인상 확률 85%, 2027년 어디까지 오를까",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PdWFwYW93QW9TdEpfbXVlM1BTWWlUUkxiRkh0YlFPY3V4THZpRC1TVUVzekhBQXhIdU9WZlR5SFhDYkhCenRTUjNucE9vWHc3U3FjZ1ZJRHFRdGVaQ1BmT3gwZw?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "외국인 증시 수급",
+      "emoji": "📈",
+      "impact": 3,
+      "impact_reason": "국내 주식시장에서 외국인 자금이 빠져나가며 원화 가치를 끌어내리는 압력으로 작용했다.",
+      "headline": "코스피에서 외국인 투자자 이탈이 이어지며 환율 하락을 제한했다.",
+      "bullets": [
+        "외국인 투자자가 국내 증시에서 매도세를 지속하면서 대장주인 삼성전자의 외국인 지분율이 45.53%까지 낮아졌다.",
+        "외국인의 주식 매도에 따른 달러 환전 수요 경계감이 나타나며 환율 하단을 지지했다."
+      ],
+      "sources": [
+        {
+          "title": "외국인 떠나는 코스피...삼성전자 외국인 보유 비중 45.53%",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9POFBQYW9OV0NVdFQ4NnlsbGNQMngzUngwc0tKRVlGa2gyQ3dpcnpHemhYakJUb3hYNVB1cDNlUmRDSjBmRzJlNnU1bmt5TzB3M3F3UjNsQ0Y3TXZaSTZiNGtXcVY2eEk?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 통화정책",
+      "emoji": "🇰🇷",
+      "impact": 2,
+      "impact_reason": "한국은행이 물가 안정을 위한 긴축 기조 유지를 강조해 원화의 과도한 약세를 방어했다.",
+      "headline": "한국은행이 물가 안정에 무게를 두며 기준금리 추가 조정 가능성을 열어뒀다.",
+      "bullets": [
+        "한국은행은 내년에도 물가가 상당 기간 2% 목표치를 웃돌 것으로 전망하며 통화정책 방향을 열어두겠다고 밝혔다.",
+        "물가 수요 압력에 대한 경계감을 유지하며 정책 방향을 관리하겠다는 입장을 보여 원화 가치 하락 압력을 완화했다."
+      ],
+      "sources": [
+        {
+          "title": "한은 긴축 기조 완화 신호?…내년 통화정책 보고서에 ‘인상’ 빠졌다",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2lZUDl5alZfYU5lVHQ3aVM5T0tOZE5xdmpQRHlTRExyRkZPZUhGRllMaEF3Tkp5WG5LLU1laDhJejNTU2dCUWp4dWJrQk5sVVlyaUkxNERqcVF6Tk02enlHRDE2eWdSQ2JXSEtJLUN2Q0tmbklIbEpmbDFNR2NLQmR3UEh6LU5ub1hENUpn?oc=5"
+        },
+        {
+          "title": "한은 \"내년 물가 상당 기간 2% 웃돌 것\"…수요 압력 확대 경계",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHSW0wa01EaS1JblVKS1FMTzFPWl9CeVAwZ3lNeTBIUjljcDNQWDZtU3UydWF2SkhXMUJvVzlyZzRwREEyUVN4a3VROGt5MTZBQWdkT2tIamQ5bGs4?oc=5"
+        },
+        {
+          "title": "한은 \"내년에도 물가에 방점\"…기준금리 방향 열어뒀다",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MSFNWX0hFNjZsZ0dVUnRYTXg5R20tMGV3eHpYazZUS3JZZHVwUmJTajlFZmh5NXhYZlgzb1JvUXc5VVFBNnNnQm03QlNhb1ZhbWprcmNTTUVjeUJvNGEzNHhCYTlXSFlq?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "그 외 환율 이슈",
+      "emoji": "🔎",
+      "impact": 1,
+      "impact_reason": "연말 대규모 배당금 역송금 경계와 수출기업의 달러 매도 물량이 팽팽히 맞물렸다.",
+      "headline": "외국인 배당금 환전 경계와 수출업체의 연말 네고 물량이 팽팽히 맞섰다.",
+      "bullets": [
+        "SK하이닉스를 비롯해 총 14조원에 달하는 연말 외국인 배당 지급을 앞두고 달러 환전 수요가 주요 변수로 부각됐다.",
+        "동시에 연말 장 마감을 앞두고 달러를 원화로 바꾸려는 수출기업의 네고 물량이 출회되며 환율 상단을 제한했다."
+      ],
+      "sources": [
+        {
+          "title": "[외환-주간] 송구영신(送舊迎新)…14조원 배당과 새 환율의 기준",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfdWpBSkJpWnh0ZldEVFZMcHFxZEtWcnF0blhaOW9nMW1RYUkwOEZXRmM0SkppSmk3ZFJ6V2lDZnJyOXhCdVRFc0UyS09SRExuZU52aUdzUlNmdGZIZTQ1SWRINm1DckxGOTdkRmk3a0Q?oc=5"
+        },
+        {
+          "title": "연말 환율 1330원대 무게…하이닉스 외국인 배당 7조원 변수[주간외환전망]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWXdVY1hLN2RRb29zZ29OLW5uZ0JjdG1OdERyM0swRkJ2MmNqUGFGY0xnSVN6anZfN3A5eTJpZDVzWDdHNTJSQXFUOWNyLWxLTnZBc1dKTUxSVVhWSmpRNUY2RjZNSWRXbjEzSGgwZDVTeGhCeGJodmJrczdRUGNydQ?oc=5"
+        },
+        {
+          "title": "달러 7.9% 뛴 해에 원화는 7.8% 강세…반도체·금리·네고의 힘",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QamdmMTYtMWFtTHVVX0tzY1BDblA1UjFtOTczTjZQS0hzR1dUOHpDb2RKRTUzNXM5VTZ3LXVFajY0NmNUVlJlYmNlZkxxc3NJN0FZQXMtRnAzSzVTQmJwVEZoN0NvTlVq?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "normal",
+  "heat_reason": "",
+  "title_badge": "",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": [
+      "주말(외환시장 휴장) — 변동 주장 주의"
+    ]
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}

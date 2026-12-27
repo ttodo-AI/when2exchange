@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-27T04:32:34.545339+00:00",
+  "today_kst": "2026-12-27",
+  "guide": "이번 주는 연말 휴장과 유동성 축소로 작은 재료에도 환율 변동성이 커질 수 있는 시기다. 2027년 긴축 기조 지속 우려와 국채 금리 움직임이 원/달러 환율의 하단을 지지할 가능성이 높다. 환전이 필요하다면 일방향 베팅보다는 환율 반등 시점을 활용해 분할 환전으로 대응하는 것이 안전하다.",
+  "events": [
+    {
+      "date": "2026-12-23",
+      "time": "22:30",
+      "name": "미국 11월 개인소비지출(PCE) 물가지수",
+      "importance": 3,
+      "summary": "연준이 선호하는 핵심 물가 지표로 국채 금리와 환율 방향성 결정",
+      "why": "연방준비제도가 가장 주목하는 물가 지표로 기준금리 향방과 달러화 가치에 직접적인 영향을 미치기 때문이다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "물가 상승세가 예상치를 웃돌면",
+          "effect": "긴축 우려와 국채 금리 상승으로 원/달러 환율이 상승 압력을 받는다."
+        },
+        {
+          "cond": "물가 상승세가 예상치를 밑돌면",
+          "effect": "금리 인하 기대감이 살아나며 원/달러 환율이 하락세를 나타낼 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "이번주 비트코인 반등…미국 경제 이벤트 3가지",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jLW5tMjhJWk9sXzVibW5CbGJIaG5kaXQycTZsSUdYLU95dlR2RmtfV2JzNXZUcGNrX0tGT3JoTUZxVVVNSmJ3aGMzMGVJZXRSaDkzdGVkNENwYms1OXNIaDQ2Z3htR2E3aEJUX1NyV0RBbkZuVmVKdWh0RFk?oc=5",
+          "snippet": "이번주 비트코인 반등…미국 경제 이벤트 3가지 BeInCrypto"
+        },
+        {
+          "title": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56QktJT0owM1RaNzZFcG1vR1lSQzRPNzBiTzBLRUlsU0VuNHpTSkJjZTZpSV9TNjJPUWZUVG8tc25ITm1SWnlHUGkyVUFabUxROE5QNlZubUZiZXJHYm5tRjFKY0d4OXc?oc=5",
+          "snippet": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다 투데이e코노믹"
+        }
+      ]
+    }
+  ]
+}
