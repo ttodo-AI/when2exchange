@@ -1,64 +1,84 @@
 {
-  "generated_at": "2026-12-27T15:54:37.289268+00:00",
-  "asof": "2026-12-28 00:54 KST",
+  "generated_at": "2026-12-28T04:58:14.928543+00:00",
+  "asof": "2026-12-28 13:56 KST",
   "stale_days": 0,
-  "card_title": "미 긴축 경계 속 소폭 반등",
-  "overall_why": "미국의 1월 기준금리 인상 가능성이 85%까지 치솟고 국내 증시에서 외국인 매도세가 이어지며 환율을 위로 밀어 올렸다. 다만 한국은행의 긴축 기조 유지와 연말 수출기업의 네고 물량이 유입되면서 **추가 상승이 제한돼 1,340원 선에서 제자리걸음**을 했다.",
+  "card_title": "수출업체 네고에 환율 소폭 하락",
+  "overall_why": "연말을 맞아 수출기업들이 보유한 달러를 파는 **달러 매도 물량**이 집중되면서 환율 상승을 가로막았다. 여기에 미·중 긴장 완화로 달러 매수 심리가 누그러졌으나, 대형 반도체 기업의 외국인 **배당금 환전 수요 경계감**이 맞서며 환율은 현재 1,336원 선에서 소폭 하락세를 보이고 있다.",
   "tldr": [
-    "어제보다 오른 1,340원에서 큰 움직임 없이 마감했어요.",
-    "미국 연준의 추가 금리 인상 우려와 외국인 주식 매도가 환율을 밀어올렸지만 연말 네고 물량이 상단을 막았어요.",
-    "앞으로 나올 미국 FOMC 의사록 내용과 연말 배당금 환전 수요에 따라 환율이 출렁일 수 있어요."
+    "원/달러 환율은 어제보다 내린 현재 1,336원을 나타내고 있어요.",
+    "연말을 앞두고 수출기업들의 달러 매도 물량이 나온 데다 미·중 갈등이 누그러지며 달러 강세가 주춤해졌어요.",
+    "대규모 외국인 배당금 송금 수요와 미국 연준 의사록 발표 결과를 지켜봐야 해요."
   ],
   "heat": "normal",
   "title_badge": "",
   "factors": [
     {
-      "name": "미국 통화정책",
-      "emoji": "🇺🇸",
-      "impact": 4,
-      "impact_reason": "미국의 1월 추가 금리 인상 확률이 85%까지 치솟으며 달러 강세를 떠받치는 핵심 요인으로 작용했다.",
-      "headline": "미 연준의 1월 기준금리 인상 가능성이 제기되며 달러 매수세를 자극했다.",
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 5,
+      "impact_reason": "연말 네고 물량 유입과 미·중 갈등 완화가 오늘 환율을 끌어내린 가장 직접적인 요인으로 작용",
+      "headline": "수출업체 네고 물량 출회와 긴장 완화에 달러 강세 주춤",
       "bullets": [
-        "시장에서는 미국 연준의 1월 기준금리 인상 확률을 80%대 중반으로 점치며 10년물 국채 금리도 5%대로 올라섰다.",
-        "투자자들은 곧 공개될 FOMC 의사록 결과를 확인하기 전까지 긴축 경계감을 이어갔다."
+        "연말을 앞두고 수출기업들이 달러를 원화로 바꾸려는 매도(네고) 물량을 내놓으면서 환율 상단을 강하게 제한했다.",
+        "미국과 중국 간의 긴장이 완화되는 흐름을 보이자 장중 달러 매수 심리가 잦아들며 1,330원대 중반으로 내려왔다."
       ],
       "sources": [
         {
-          "title": "[서학개미 레이더] 인상 확률 83%·10년물 5%대…FOMC 의사록이 시험대",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9TWnAtVTNhd2t2czZucGVudHJ0aUM3NGJkZURZOUZGSzE0dVNkVHV3QUF4RjdubF82US1oM2dSejlOcFBrUDQtU093?oc=5"
+          "title": "[외환] 얇은 장 속 强달러에 1,340원 목전 상승…'네고 벽'에 상단 제한",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sYjFsNHY4dzJXU08xaTlLa1VSbFQ1Z0E2Smd2WE5aY09fb1Jsc21ITHJ5emhDYm42SHhTVERSSkp1d1dITkY5My0zYVNOcVZFS01QS09hY3Z4U0pwSFpiQmxEMFVuZlF0aktNRWlaV2_SAXRBVV95cUxOcFN2aFhtaHFrRHluZ0t0bGg5T0pCUjhVZE5pN1JUM2xEcTJheXUxMG9fQy02OFRlZFNBRU5vdWRRVXRtTzRLX3VfRUdPdFdGRXYwOHZJbzRXcDh0NDNNMGxmWEk5cXdJVFdrNHhIc0tkOHk3MQ?oc=5"
         },
         {
-          "title": "미국 기준금리 1월 인상 확률 85%, 2027년 어디까지 오를까",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PdWFwYW93QW9TdEpfbXVlM1BTWWlUUkxiRkh0YlFPY3V4THZpRC1TVUVzekhBQXhIdU9WZlR5SFhDYkhCenRTUjNucE9vWHc3U3FjZ1ZJRHFRdGVaQ1BmT3gwZw?oc=5"
+          "title": "환율, 1330원대 중반서 등락…미·중 긴장 완화에 상승세 주춤",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fODZpUlgxdDVlLXpQU3duVGNxVHJkUHBnYkgyUGE3NVo1bmhOcHJULVpmLUE5aUduRTBuS3VROEZISC1CckxtY3Y5WEh2ZG85WGtSTzBaQWdEMXM2MGc?oc=5"
+        },
+        {
+          "title": "[달러-원 POLL] 강달러 버티는 원화…1월 저점 1,307원·고점 1,361원",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiZE9PM2VqT1FRZks3N3JjUUhfejc4VkFxYkMwVk5oWGpubnlZeC1hUjJ0Q0tNMm9vOGl4QVFwZzJnei03Yl9ySWVodnd5VndNZFZod0hZb2N0R0tHVllwOGRicWtwa0owMFgzUk1VZkU?oc=5"
         }
       ]
     },
     {
-      "name": "외국인 증시 수급",
-      "emoji": "📈",
-      "impact": 3,
-      "impact_reason": "국내 주식시장에서 외국인 자금이 빠져나가며 원화 가치를 끌어내리는 압력으로 작용했다.",
-      "headline": "코스피에서 외국인 투자자 이탈이 이어지며 환율 하락을 제한했다.",
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 4,
+      "impact_reason": "연준 의사록에 대한 경계감과 하이닉스 대규모 배당 환전 수요가 하단을 지지",
+      "headline": "연준 의사록 경계 속 하이닉스 외국인 배당 환전 변수",
       "bullets": [
-        "외국인 투자자가 국내 증시에서 매도세를 지속하면서 대장주인 삼성전자의 외국인 지분율이 45.53%까지 낮아졌다.",
-        "외국인의 주식 매도에 따른 달러 환전 수요 경계감이 나타나며 환율 하단을 지지했다."
+        "미국 연방준비제도(Fed)의 의사록 공개를 앞두고 긴축 장기화에 대한 경계감이 유지되며 관망세를 형성했다.",
+        "SK하이닉스의 14조 원 규모 배당 중 외국인 몫인 약 7조 원의 역송금 환전 수요가 연말 환율의 하락 폭을 제한하는 요인으로 꼽혔다."
       ],
       "sources": [
         {
-          "title": "외국인 떠나는 코스피...삼성전자 외국인 보유 비중 45.53%",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9POFBQYW9OV0NVdFQ4NnlsbGNQMngzUngwc0tKRVlGa2gyQ3dpcnpHemhYakJUb3hYNVB1cDNlUmRDSjBmRzJlNnU1bmt5TzB3M3F3UjNsQ0Y3TXZaSTZiNGtXcVY2eEk?oc=5"
+          "title": "[주간환율전망] SK하이닉스 배당 환전…1350원이 상단",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MTzR1RlpXOGpVMGlKUVd5YWVMbzdLOTR2UHdtOXRBc0pmWTZNelZBSW50SjJtMDl4dk1NcFFqVmc3OHE4NDF0RU9WZkY1dlBfSFY3Y2R4b1FSN3FJV21ISW9WUVN3MUdi?oc=5"
+        },
+        {
+          "title": "[주간환율전망] 연말 수급에 갇힌 원화···美긴축·반도체 갈등 변수",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96MURLVmlCaWp1YjI2MVJkekROMFZva0tfVTdsSE11M1paM0hmUGYxcEV6dnFyRG8xLXEtRUVxTnlOMXhZdnFnZjZWbGxIR21MWS1yMFQ5eXZ4cTZMbGxacU5FcGNqd1RCMUE?oc=5"
+        },
+        {
+          "title": "[외환-주간] 송구영신(送舊迎新)…14조원 배당과 새 환율의 기준",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfdWpBSkJpWnh0ZldEVFZMcHFxZEtWcnF0blhaOW9nMW1RYUkwOEZXRmM0SkppSmk3ZFJ6V2lDZnJyOXhCdVRFc0UyS09SRExuZU52aUdzUlNmdGZIZTQ1SWRINm1DckxGOTdkRmk3a0Q?oc=5"
+        },
+        {
+          "title": "연말 환율 1330원대 무게…하이닉스 외국인 배당 7조원 변수[주간외환전망]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWXdVY1hLN2RRb29zZ29OLW5uZ0JjdG1OdERyM0swRkJ2MmNqUGFGY0xnSVN6anZfN3A5eTJpZDVzWDdHNTJSQXFUOWNyLWxLTnZBc1dKTUxSVVhWSmpRNUY2RjZNSWRXbjEzSGgwZDVTeGhCeGJodmJrczdRUGNydQ?oc=5"
+        },
+        {
+          "title": "올 수출 1조1700억弗 넘을까…美 연준 의사록 공개 주목 [한동훈의 위클리전망대]",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpMVZZSDRzV2ZNbDVTdG9VNGhIYTZ6eTZpckZCUUhIUkt5MWFNYlV0TGl2VFFvRVhDVy1KZWktTnNNOEF5VGhCLXZjZnZua29jNlHSAVNBVV95cUxOTW9VVEFEM1NqVjFlZ0tNNmVmM1hfUXRyM05yRXNXZld0SGVybk5zV0JEcTZEZk02WkxPemYzc3h4Z3kyN3ZSMHJvMEFmeDZwZlhmYw?oc=5"
         }
       ]
     },
     {
       "name": "한국 통화정책",
       "emoji": "🇰🇷",
-      "impact": 2,
-      "impact_reason": "한국은행이 물가 안정을 위한 긴축 기조 유지를 강조해 원화의 과도한 약세를 방어했다.",
-      "headline": "한국은행이 물가 안정에 무게를 두며 기준금리 추가 조정 가능성을 열어뒀다.",
+      "impact": 3,
+      "impact_reason": "통화정책 보고서의 문구 변화와 물가 경계 심리가 엇갈리며 제한적 영향",
+      "headline": "한국은행 긴축 완화 신호와 물가 경계감 교차",
       "bullets": [
-        "한국은행은 내년에도 물가가 상당 기간 2% 목표치를 웃돌 것으로 전망하며 통화정책 방향을 열어두겠다고 밝혔다.",
-        "물가 수요 압력에 대한 경계감을 유지하며 정책 방향을 관리하겠다는 입장을 보여 원화 가치 하락 압력을 완화했다."
+        "한국은행 통화정책 보고서에서 추가 기준금리 인상 문구가 빠지면서 긴축 완화에 대한 기대감이 피어올랐다.",
+        "다만 한은이 물가가 상당 기간 목표치를 웃돌 것으로 경계하며 매파적 태도를 유지해 원화 가치에 복합적인 영향을 줬다."
       ],
       "sources": [
         {
@@ -72,38 +92,102 @@
         {
           "title": "한은 \"내년에도 물가에 방점\"…기준금리 방향 열어뒀다",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MSFNWX0hFNjZsZ0dVUnRYTXg5R20tMGV3eHpYazZUS3JZZHVwUmJTajlFZmh5NXhYZlgzb1JvUXc5VVFBNnNnQm03QlNhb1ZhbWprcmNTTUVjeUJvNGEzNHhCYTlXSFlq?oc=5"
+        },
+        {
+          "title": "‘인상’ 뺀 한은, 속내는 ‘매파’…내년 상반기 3.50~3.75% 열어둬",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nYmdzbTFhcHZqd2sxOE0zMzZHaW5aV0ZPcDlORGd3a3A3S1pyV19ONVVuVUlqVnF4VjBhaVhYci1JYWQwZUZGY3BUZFRiM1lOS3JDQTF5aFVVczU5TmtUSzlrbE55ZVdwTUo2X0FVMGptcXMz?oc=5"
         }
       ]
     },
     {
-      "name": "그 외 환율 이슈",
-      "emoji": "🔎",
-      "impact": 1,
-      "impact_reason": "연말 대규모 배당금 역송금 경계와 수출기업의 달러 매도 물량이 팽팽히 맞물렸다.",
-      "headline": "외국인 배당금 환전 경계와 수출업체의 연말 네고 물량이 팽팽히 맞섰다.",
+      "name": "아시아 통화 동조",
+      "emoji": "🌏",
+      "impact": 2,
+      "impact_reason": "엔화 약세가 원화의 추가 강세를 가로막는 보조적 요인으로 작용",
+      "headline": "일본 엔화 5개월 만에 최저치 밀리며 아시아 통화 압박",
       "bullets": [
-        "SK하이닉스를 비롯해 총 14조원에 달하는 연말 외국인 배당 지급을 앞두고 달러 환전 수요가 주요 변수로 부각됐다.",
-        "동시에 연말 장 마감을 앞두고 달러를 원화로 바꾸려는 수출기업의 네고 물량이 출회되며 환율 상단을 제한했다."
+        "일본 엔화 가치가 달러 대비 5개월 만에 가장 낮은 수준으로 하락하며 물가 불안 우려를 키웠다.",
+        "주변국인 일본의 엔화 약세 압력이 이어지면서 원화가 달러 대비 더 강해지는 흐름을 일부 제한했다."
       ],
       "sources": [
         {
-          "title": "[외환-주간] 송구영신(送舊迎新)…14조원 배당과 새 환율의 기준",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfdWpBSkJpWnh0ZldEVFZMcHFxZEtWcnF0blhaOW9nMW1RYUkwOEZXRmM0SkppSmk3ZFJ6V2lDZnJyOXhCdVRFc0UyS09SRExuZU52aUdzUlNmdGZIZTQ1SWRINm1DckxGOTdkRmk3a0Q?oc=5"
-        },
-        {
-          "title": "연말 환율 1330원대 무게…하이닉스 외국인 배당 7조원 변수[주간외환전망]",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWXdVY1hLN2RRb29zZ29OLW5uZ0JjdG1OdERyM0swRkJ2MmNqUGFGY0xnSVN6anZfN3A5eTJpZDVzWDdHNTJSQXFUOWNyLWxLTnZBc1dKTUxSVVhWSmpRNUY2RjZNSWRXbjEzSGgwZDVTeGhCeGJodmJrczdRUGNydQ?oc=5"
-        },
-        {
-          "title": "달러 7.9% 뛴 해에 원화는 7.8% 강세…반도체·금리·네고의 힘",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QamdmMTYtMWFtTHVVX0tzY1BDblA1UjFtOTczTjZQS0hzR1dUOHpDb2RKRTUzNXM5VTZ3LXVFajY0NmNUVlJlYmNlZkxxc3NJN0FZQXMtRnAzSzVTQmJwVEZoN0NvTlVq?oc=5"
+          "title": "아시아 외환: 엔화 5개월 만에 최저 수준…일본은행, 엔저발 물가 상승 우려",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83S0NqNjI1Z3M2YWFVbUQwZHROOF9sRzIyRjlMRGhtWmx0NXZza2xRcEhXaU5QcVNhbWwtRnZ5b2xiQlZtSzhoYkVLdlplc3RaakNyQzlJMEN0dndrcHd6N0Vwc05DWDQ?oc=5"
         }
       ]
     }
   ],
   "calendar": {
-    "guide": "",
-    "events": [],
-    "today_kst": "2026-12-27"
+    "guide": "이번 주 원/달러 환율의 가장 큰 변수는 연말 공개되는 미국 연방공개시장위원회(FOMC) 의사록이다. 연말 휴가철로 거래량이 한산한 상황에서 연준의 추가 긴축 관련 언급에 따라 환율 변동성이 커질 수 있다. 달러 실수요자는 변동성 확대 전에 분할 환전으로 대응하고, 매도는 의사록 공개 이후 시장 반응을 확인하며 분할 접근하는 것이 바람직하다.",
+    "events": [
+      {
+        "date": "2026-12-23",
+        "time": "22:30",
+        "name": "미국 11월 개인소비지출(PCE) 물가지수",
+        "importance": 3,
+        "summary": "미국 연준이 가장 중시하는 물가 지표로 향후 기준금리 경로를 결정짓는 핵심 지표다.",
+        "why": "미국의 인플레이션 둔화 여부를 보여주어 연준의 금리 인하 기대감과 달러화 가치에 직접적인 영향을 준다.",
+        "result": "",
+        "scenarios": [
+          {
+            "cond": "물가 상승률이 예상치보다 높게 나올 경우",
+            "effect": "연준의 긴축 장기화 우려로 달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
+          },
+          {
+            "cond": "물가 상승률이 예상치보다 낮게 나올 경우",
+            "effect": "금리 인하 기대가 커지며 달러화 약세로 원/달러 환율이 하락할 수 있다."
+          }
+        ],
+        "sources": [
+          {
+            "title": "이번주 비트코인 반등…미국 경제 이벤트 3가지",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jLW5tMjhJWk9sXzVibW5CbGJIaG5kaXQycTZsSUdYLU95dlR2RmtfV2JzNXZUcGNrX0tGT3JoTUZxVVVNSmJ3aGMzMGVJZXRSaDkzdGVkNENwYms1OXNIaDQ2Z3htR2E3aEJUX1NyV0RBbkZuVmVKdWh0RFk?oc=5",
+            "snippet": "이번주 비트코인 반등…미국 경제 이벤트 3가지 BeInCrypto"
+          },
+          {
+            "title": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56QktJT0owM1RaNzZFcG1vR1lSQzRPNzBiTzBLRUlsU0VuNHpTSkJjZTZpSV9TNjJPUWZUVG8tc25ITm1SWnlHUGkyVUFabUxROE5QNlZubUZiZXJHYm5tRjFKY0d4OXc?oc=5",
+            "snippet": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다 투데이e코노믹"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "time": "04:00",
+        "name": "미국 연방공개시장위원회(FOMC) 의사록 공개",
+        "importance": 3,
+        "summary": "연준 위원들의 향후 금리 정책과 추가 긴축에 대한 구체적 입장을 확인할 수 있는 일정이다.",
+        "why": "연준 내 매파와 비둘기파의 기조를 가늠할 수 있어 달러화 방향성과 원/달러 환율의 핵심 분수령이 된다.",
+        "result": "",
+        "scenarios": [
+          {
+            "cond": "추가 금리 인상이나 긴축 기조 유지 등 매파적 발언이 우세할 경우",
+            "effect": "달러화가 강세를 보이며 원/달러 환율이 상승 압력을 받을 수 있다."
+          },
+          {
+            "cond": "금리 인상 종료 시사 등 완화적 분위기가 확인될 경우",
+            "effect": "달러화 약세와 함께 위험자산 선호 심리가 살아나며 원/달러 환율이 하락할 수 있다."
+          }
+        ],
+        "sources": [
+          {
+            "title": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는]",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZlZzZjVPZTJnS1pYbmxqRkZMMzFWeWRHdXlrSlNQQ1F3QWpwZU9QV1VVcTNSMlQ2WEtqVjJ6TTZPZnFNbmp4aXJkR2ZaeEFoX1o0b3kzUENjQ1FKbmZPVE5XaGx0eThP0gFuQVVfeXFMUFEza3RWV1hLc3pTOElXNnRyNWxNWElkUXpjX3ZNa0Q1aGFMX3g3T3JTTVg5U0RMUjdyOHZ6SHZGTXFNYlhwSU95bXFYeVlkVmM5cTlKajhlb2tLWHJISkx0YWNpdkVtcDJ4QWwwUXc?oc=5",
+            "snippet": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는] 머니투데이"
+          },
+          {
+            "title": "2026년 마지막 주 금 가격: 연준의 발표와 고용 지표를 숨죽여 기다리고 있습니다.",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNalRLN1ZDR3YzYk9YNi1UaHNKMU53Y3A4N0U5Q2ZzMVFMYXB6Q1JuNmxILUxCa2FVQkY5UWJvempXMXRwSjZqTHRRSUllN2R2WlJodWYtb1NnTTJmRVcxZUJoYW5JaVJvbHppWVJvYUFVY0lfdF9RSG5JTWVEc3ExT09USVk5WWZ6c1RCQ2NOcXVzNzhnMnlWSUdLZlNJd0k?oc=5",
+            "snippet": "2026년 마지막 주 금 가격: 연준의 발표와 고용 지표를 숨죽여 기다리고 있습니다. Vietnam.vn"
+          },
+          {
+            "title": "[한주간 주요 경제·암호화폐 일정] 美 연방공개시장위원회 회의록 外",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xU1hwT2FCcURlTE83a1JXZ3dNOVh5RFRiZlR6S1ptako0M2hfWTRtWUNoM3lFekVNOEM1MlZsb19rNGNBamt4alFLS0lYdEN4?oc=5",
+            "snippet": "[한주간 주요 경제·암호화폐 일정] 美 연방공개시장위원회 회의록 外 블루밍비트"
+          }
+        ]
+      }
+    ],
+    "today_kst": "2026-12-28"
   }
 }

@@ -1,0 +1,33 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-28T04:56:05.701855+00:00",
+  "window_hours": 24,
+  "count": 3,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiTXeQL78PjuxBD33ksMD, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "[주간환율전망] SK하이닉스 배당 환전…1350원이 상단",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MTzR1RlpXOGpVMGlKUVd5YWVMbzdLOTR2UHdtOXRBc0pmWTZNelZBSW50SjJtMDl4dk1NcFFqVmc3OHE4NDF0RU9WZkY1dlBfSFY3Y2R4b1FSN3FJV21ISW9WUVN3MUdi?oc=5",
+      "summary": "[주간환율전망] SK하이닉스 배당 환전…1350원이 상단 자본시장뉴스",
+      "source": "자본시장뉴스",
+      "date": "2026-12-27T22:30:00+00:00"
+    },
+    {
+      "title": "네고 물량 vs 배당 역송금 '연말장 변수'⋯\"1330원 중반서 등락\" [환율전망]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LMFprUVkzZHlPTmFseU16aWpUMHgwRmJyaWhtT1NlbDlSaE43ZTVnR0dhc3JRMmJISDVrRkZLd2NFYlVSbng4blpoQjZPYkJTRGhndQ?oc=5",
+      "summary": "네고 물량 vs 배당 역송금 '연말장 변수'⋯\"1330원 중반서 등락\" [환율전망] 이투데이",
+      "source": "이투데이",
+      "date": "2026-12-27T22:58:00+00:00"
+    },
+    {
+      "title": "미·중 무역휴전 연장에 환율 1330원대 중반 전망[외환브리핑]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1hEazhEMWFMVC1PLTc0cnNMbHhiT0N6UnRVUFJPVE5sRjVFMl9NSlJraGlFb0l3WGFrWmhYN2tHRThqYUFra05leHltOGl6VXJDZGNQaXkyTFJDMUdHSVdxRnoxRWQ4aHZId3VDWUkzc3pocnN1UEtQUFFoQnF4Rg?oc=5",
+      "summary": "미·중 무역휴전 연장에 환율 1330원대 중반 전망[외환브리핑] 이데일리",
+      "source": "이데일리",
+      "date": "2026-12-27T23:21:48+00:00"
+    }
+  ]
+}
