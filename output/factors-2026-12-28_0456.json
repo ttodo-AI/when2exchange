@@ -119,7 +119,9 @@
   "checks": {
     "passed": true,
     "blocks": [],
-    "warnings": []
+    "warnings": [
+      "임박 ★★★ '미국 연방공개시장위원회(FOMC) 의사록 공개'(D-2)이 요약에 안 보임"
+    ]
   },
   "engine": "gemini",
   "engine_model": "gemini-flash-latest"
