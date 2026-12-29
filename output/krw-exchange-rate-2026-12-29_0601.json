@@ -1,0 +1,40 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-29T06:01:35.036320+00:00",
+  "window_hours": 24,
+  "count": 4,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVWT6AHuaawkm8VhKkyv, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "외환｜원·달러 환율 1300원선 시험대…반도체 달러, 강달러에 맞선다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGWWtLLWRKb1R6MlAycm00WUE2VjFCYTgwNl9xdjU4UmdUeHYxMEZFQVpVVk12dkRNLXp1Q0cxT1ZqS2gxTjRqXzQzTjZvMUItSjhycUZkTkdEOTFvckh5SktJeXp4OFRoNmc?oc=5",
+      "summary": "외환｜원·달러 환율 1300원선 시험대…반도체 달러, 강달러에 맞선다 OBC 뉴스",
+      "source": "OBC 뉴스",
+      "date": "2026-12-28T12:38:57+00:00"
+    },
+    {
+      "title": "[내년 환율 어디로] 1,200원에서 1,500원대까지…평균 1,330원대",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aUUNhckxmMmFkdk1ucFBqb2puX0VuY2NSdkw5QmVFZjVhN2x0RlBOeVQwekxTb2pFRTNDZmM4T0NDQkx6SHpnRWRQeGNqSy0wQzhnZkVQNTVpVlpyNEZSWE1WRWZpS3NkbFNwUm8xWGUxQQ?oc=5",
+      "summary": "[내년 환율 어디로] 1,200원에서 1,500원대까지…평균 1,330원대 KB Think",
+      "source": "KB Think",
+      "date": "2026-12-29T00:10:00+00:00"
+    },
+    {
+      "title": "1555원 찍었던 환율 1330원대로···내년 1200원대 진입할까",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nVFlaamNwU2VwYjEwSGlNMWZMQk40WjdfQk1VdjdLLU54aVNBNDhVdVYxUU9DbVc2TmVKbnVfaGFvekFoTXJScUZtRmJ6R09XWV9vdUZKcXRsblpCejh4TDZ2aXEwOHM0MkJ3LQ?oc=5",
+      "summary": "1555원 찍었던 환율 1330원대로···내년 1200원대 진입할까 스마트비즈",
+      "source": "스마트비즈",
+      "date": "2026-12-28T23:00:11+00:00"
+    },
+    {
+      "title": "[투자의 창] 달러 공급 우위, 언제까지 이어질까",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SckVFdXpDdFlHMVJfOUJrTGlzMlJ2S0QwY2dLT1pqOW82bmYwLWZnRW1vTElLYkttbV83RlBiMmRPaUtWUGdvbmFFSURGLXhYdjRN0gFTQVVfeXFMT1JyRUV1ekN0WUcxUl85QmtMaXMyUnZLRDBjZ0tPWmo5bzZuZjAtZmdFbW9MSUtiS21tXzdGUGIyZE9pS1ZQZ29uYUVJREYteFh2NE0?oc=5",
+      "summary": "[투자의 창] 달러 공급 우위, 언제까지 이어질까 서울경제",
+      "source": "서울경제",
+      "date": "2026-12-28T14:43:53+00:00"
+    }
+  ]
+}

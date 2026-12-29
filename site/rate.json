@@ -1,15 +1,11 @@
 {
   "source": "naver",
-  "rate": 1338.9,
+  "rate": 1329.5,
   "prev": 1340.0,
-  "fluctuations": -1.1,
-  "send": 1352.0,
-  "cashBuy": 1362.33,
+  "fluctuations": -10.5,
+  "send": 1342.5,
+  "cashBuy": 1352.76,
   "series": [
-    {
-      "date": "2026-10-01",
-      "close": 1359.5
-    },
     {
       "date": "2026-10-02",
       "close": 1342.5
@@ -244,16 +240,20 @@
     },
     {
       "date": "2026-12-28",
-      "close": 1338.9
+      "close": 1340.0
+    },
+    {
+      "date": "2026-12-29",
+      "close": 1329.5
     }
   ],
   "stocks": {
     "SP500": 739,
-    "TSLA": 384,
+    "TSLA": 386,
     "NVDA": 142,
     "AMZN": 274,
-    "GOOGL": 291,
+    "GOOGL": 290,
     "PLTR": 207
   },
-  "asof": "2026-12-29 04:49 KST"
+  "asof": "2026-12-29 15:01 KST"
 }

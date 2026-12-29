@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-29T06:02:35.501434+00:00",
+  "card_title": "미중 무역휴전 연장에 원화 강세",
+  "tldr": [
+    "원/달러 환율은 어제보다 내린 현재 1,330원을 나타내고 있어요.",
+    "미국과 중국의 무역휴전 연장 소식이 전해진 가운데 수출기업과 외국인이 달러를 대거 팔아치운 영향이에요.",
+    "모레(31일) 예정된 미국 연방공개시장위원회(FOMC) 의사록 발표와 연말 증시 수급을 지켜봐야 해요."
+  ],
+  "overall_why": "미국과 중국의 **무역휴전 연장 소식**으로 통상 마찰 우려가 잦아들자 시장의 불안 심리가 크게 완화되었다. 여기에 반도체 수출 호조 전망과 연말 결산을 앞둔 **수출기업과 외국인의 동반 달러 매도**가 겹치며, 환율은 어제 종가 1,340원에서 현재 1,330원으로 하락 압력을 받았다.",
+  "factors": [
+    {
+      "name": "무역·관세·당국개입",
+      "emoji": "🏛️",
+      "impact": 5,
+      "impact_reason": "미·중 무역 갈등 완화 기대가 장중 달러 매도를 이끈 가장 결정적인 재료로 작용함",
+      "headline": "미·중 무역휴전 연장 소식 속에 환율이 1,330원대에서 등락했다",
+      "bullets": [
+        "미국과 중국의 무역휴전 합의가 연장되었다는 소식이 전해지며 원·달러 환율은 1,330원대에서 등락을 이어갔다.",
+        "다만 미국의 대중 반도체 규제 예고와 수출 통제 우려로 코스피가 2% 넘게 하락하는 등 시장의 경계감은 상존했다."
+      ],
+      "sources": [
+        {
+          "title": "미중 반도체 전운에 코스피 2%↓…美수출통제 강화·中보복 우려(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kVmJBT3J3WkFGekZmY3RnakhjS1NHZmNIanVNeXk2czhSbFFZS3hMNElFYVIwaWxjcGhlN01BX0lUbURfVkY2SVJmcUhNVEc0WVE?oc=5"
+        },
+        {
+          "title": "미·중 무역휴전 연장에 원·달러 환율, 1330원대 등락",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwRE1DLW9Scm5Vd1VyME56RmY5dVpiRXJOa1NIakhvVDc1R3Y1dXhCcFkyVTRFUUZvdUdlNm1HbUhUQlNJNVBSbUVDdDVqQTMxbEFoOWNCeU5Xdw?oc=5"
+        },
+        {
+          "title": "미 대중 반도체 규제 예고에 코스피 2.05% 하락 5139.09 마감",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UejF5LTRvM1NNZXRLbTBPc3ZrN184RXh1bUVEWUxZZ1Rac1hjZDBEYV9McnRWNXpERVctQm9yWHUyTk0xLXByNXdkY1dkNU16aUVfYXI5Vmo1WWRWY1ByTGJMLU12VGZMYXpST1cyREktQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 경제·수출",
+      "emoji": "🏭",
+      "impact": 4,
+      "impact_reason": "글로벌 투자은행의 한국 반도체 수출 호조 및 원화 강세 전망이 환율 하락을 뒷받침함",
+      "headline": "반도체 수출 성장세 지속 전망에 원화 강세 기대가 커졌다",
+      "bullets": [
+        "글로벌 투자은행 ING는 2027년에도 인공지능과 반도체 수출이 한국 경제의 성장을 이끌며 원화 강세가 이어질 것으로 전망했다.",
+        "반도체 수출 호조에 따른 달러 유입이 강달러 압력에 맞서며 환율을 안정시킬 핵심 요인으로 평가받았다."
+      ],
+      "sources": [
+        {
+          "title": "ING, “2027년 한국 경제 AI·반도체 수출이 견인”…원화 강세 전망",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwaXVPTVBRekloSXZYa21EUlVNanBIWFpkZE9aX0EyUmJPQTdZaEZCYXdydHpEdkU0TWRHOXhDV3gteU56SDhyaDg0QmRoZUR6ajFwMVJuZ0twT3otUmhBSTVTWlRNQ2dmbXpiX05B?oc=5"
+        },
+        {
+          "title": "ING, 2027년 한국 경제 수출 성장세 지속·원화 강세 전망",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMDJCd01iMTFFdnUwc0loRzhmRFdFeTZ1S2dlRkRfYnVyOUVPLXdFN244M2dldVhvLVY5U05lZWZIcVRxaVRSb1Z5SzNmZ0ttM2hyVzA1T2ZOUF8yZFE?oc=5"
+        },
+        {
+          "title": "ING \"2027년 한국 수출 성장세 지속…원화 강세 가능성\"",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VcDhVclFWdnVFd1BqMFlxck01aFNpWnhIbUZPVFJvby1NM0ZjLV85UjYtdjRUd1dVeU5YQ2NhMFhSQ1lnNmRfWnFCdi1vRmRhSlZDUXZXc2Z2WG9aaW51Sm1TWVhpOUVkRmlYWW1xd19sS3lmbjhuaw?oc=5"
+        },
+        {
+          "title": "외환｜원·달러 환율 1300원선 시험대…반도체 달러, 강달러에 맞선다",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGWWtLLWRKb1R6MlAycm00WUE2VjFCYTgwNl9xdjU4UmdUeHYxMEZFQVpVVk12dkRNLXp1Q0cxT1ZqS2gxTjRqXzQzTjZvMUItSjhycUZkTkdEOTFvckh5SktJeXp4OFRoNmc?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "지정학 리스크",
+      "emoji": "⚔️",
+      "impact": 3,
+      "impact_reason": "지정학적 리스크 충격이 소화되며 환율 상승 압력이 진정됨",
+      "headline": "쿠바 공습 관련 군사적 긴장감이 시장에서 점차 소화되었다",
+      "bullets": [
+        "미국의 쿠바 공습 소식 직후 안전자산 선호로 장중 환율이 1,340원을 돌파하기도 했으나, 미국 증시가 낙폭을 축소하며 충격을 흡수했다.",
+        "지정학적 리스크 충격으로 장중 치솟았던 환율은 추가 확산에 대한 경계 속에 되돌림 흐름을 나타냈다."
+      ],
+      "sources": [
+        {
+          "title": "미국증시, 쿠바 공습에 하락 후 낙폭 축소…환율 1340원 돌파·금시세·국제유가 하락",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SajlzRWhBWXJuYnlEUEpQM2Q2NHluMUFiRkwwaXJSUU9uUndieFozOVRWZjJxcVNKMkxRVmVCYXl3aTN6OTZ0VEdickN1Qzd2dFVwRjgtZGpTTHBmZXp4dUlGSU1vODYtYTVLZ1NjSHVTQQ?oc=5"
+        },
+        {
+          "title": "[‘클릭’ 증시] 칩 통제법에 쿠바 공습까지...미국發 악재 겹쳐",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40VGlVQkd1N3Y2eTFGTEliWXc5RndXQlhSekhGaTNVZE45bnIxNjd3elVZVm5iQ1J0RjdtRmlWQ1JycEprSzNPSW1mUTc1XzJmQ2kzYnJEbW5QaGNqQkdxMk9ISVRpcS0xR1HSAW5BVV95cUxQYUNCdmJMM0pCWUZ3Q2lUOGNkUmxTalJXQUFjYnZHbF83ZDZKVElVR2pwNjBHTWc0ZkNKbklSTHV1MEh2T3RJZ09iOTZuMGZjYlh3bHpaRlR1ZmthYnZJUjc0V0ZZalNFaHpBUzVYZw?oc=5"
+        },
+        {
+          "title": "쿠바 공습 충격에 원화 IRS 금리 하락…환율은 1340원 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqa3N1dEhSZFItZnBWc3VnaHdKY0l4ODYtNV9MU2xWU19ENVIwLUtPX1MtQmZ1eU1YX29mVzVQdTNXTXo1ZWJ6ZmlRdHNCTE1sQnJNQzJPSmNSVXFWb01ZbnpNZHJEV1ViNkE?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "그 외 환율 이슈",
+      "emoji": "🔎",
+      "impact": 2,
+      "impact_reason": "연말 결산을 앞둔 외환시장 내 수급상 매도 우위가 낙폭을 키움",
+      "headline": "연말을 앞두고 기업과 외국인의 달러 매도 물량이 쏟아졌다",
+      "bullets": [
+        "연말을 앞두고 외환시장에서 수출기업과 외국인 투자자가 달러 매도 물량을 대거 쏟아냈다.",
+        "달러 매도세가 집중되면서 환율은 장중 1,332원대로 반락한 뒤 전일 대비 내린 현재 1,330원."
+      ],
+      "sources": [
+        {
+          "title": "외화예금 역대 최대, 개인도 달러 저가 매수 나섰다?",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQmI0TGJHRUtadi1mMlVMbXZjZUlMLWlHTEUzRW53S2FTU3ZpTEg2WW1Ha0dCSFF3SXJVUzVfcUlrSEJJcFN2YVZVelNyNEMxVTR2eUlBNUg2cl9HUzJBVElpS05tcmxMRlNGU0hzNmZ0emRtdFp6MEFBUVZGNUp0LQ?oc=5"
+        },
+        {
+          "title": "[내년 환율 어디로] 5천억弗 경상흑자, 시장에 남는 달러는 얼마",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE50OE5MenpDRXlxNTIzVlVTbzhibWlpSmZ5M0xIZERudEtvbGZhMUpDWmktTHczbERBMUs4QXdaenRrb1I5YWNGYjBPRkF2eFk3aTIxTUhaLVhnQkYtS0xqVTdlRGpHNzJnVVJGYlhjbTBiQQ?oc=5"
+        },
+        {
+          "title": "외환｜기업·외인 달러 쏟아내…환율 1,332원대 반락",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BMG1pZEUtM21HNlhwR2tBMFpXbDc1ck9CNnJLbDVwekV6T1dWSXVXLXRiSEhLLVVQU0VKckNvV3VGVWFYOWo1R0FjYjlOX3JlcjBPVkdUdE9SYWFFMnpDajlaTzd5UW0td2c?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "high",
+  "heat_reason": "전일대비 -10원",
+  "title_badge": "⚡ 오늘 주목",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": []
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}
