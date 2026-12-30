@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-30T05:07:40.133027+00:00",
+  "today_kst": "2026-12-30",
+  "guide": "이번 주는 연말 휴가철을 맞아 거래량이 한산한 가운데 미국 연방공개시장위원회(FOMC) 회의록 발표가 가장 큰 변수다. 연준의 긴축 기조 및 추가 금리 인상 가능성에 대한 위원들의 발언 수위에 따라 원/달러 환율 변동성이 확대될 수 있다. 연말 유동성 둔화로 작은 재료에도 환율이 출렁일 수 있으니 무리한 추격 매매보다는 분할 환전으로 위험을 관리해야 한다.",
+  "events": [
+    {
+      "date": "2026-12-23",
+      "time": "22:30",
+      "name": "미국 11월 개인소비지출(PCE) 물가지수",
+      "importance": 3,
+      "summary": "연준이 가장 주목하는 물가 지표로 미국의 금리 경로와 달러화 흐름을 좌우한다.",
+      "why": "미국의 물가 상승 압력 둔화 여부를 확인해 연준의 추가 금리 인상 여부와 한국은행 금통위의 통화정책 숙제를 결정짓는 핵심 지표다.",
+      "result": "",
+      "scenarios": [],
+      "sources": [
+        {
+          "title": "이번주 비트코인 반등…미국 경제 이벤트 3가지",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jLW5tMjhJWk9sXzVibW5CbGJIaG5kaXQycTZsSUdYLU95dlR2RmtfV2JzNXZUcGNrX0tGT3JoTUZxVVVNSmJ3aGMzMGVJZXRSaDkzdGVkNENwYms1OXNIaDQ2Z3htR2E3aEJUX1NyV0RBbkZuVmVKdWh0RFk?oc=5",
+          "snippet": "이번주 비트코인 반등…미국 경제 이벤트 3가지 BeInCrypto"
+        },
+        {
+          "title": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56QktJT0owM1RaNzZFcG1vR1lSQzRPNzBiTzBLRUlsU0VuNHpTSkJjZTZpSV9TNjJPUWZUVG8tc25ITm1SWnlHUGkyVUFabUxROE5QNlZubUZiZXJHYm5tRjFKY0d4OXc?oc=5",
+          "snippet": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다 투데이e코노믹"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "04:00",
+      "name": "미국 연방공개시장위원회(FOMC) 의사록 공개",
+      "importance": 3,
+      "summary": "연준 위원들의 금리 정책 및 통화 긴축 기조를 확인하며 달러화 변동성이 커질 수 있다.",
+      "why": "연준 내 추가 금리 인상과 긴축 기조 유지에 대한 내부 논의를 파악해 원/달러 환율의 단기 방향성을 가늠할 수 있다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "회의록 내 추가 긴축 및 고금리 장기화 지지 발언이 확인되면",
+          "effect": "달러 강세가 심화되며 원/달러 환율이 상승 압력을 받는다."
+        },
+        {
+          "cond": "금리 인상 사이클 종료 및 경기 둔화 우려가 부각되면",
+          "effect": "달러화가 약세를 나타내며 원/달러 환율이 하락세를 보인다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는]",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZlZzZjVPZTJnS1pYbmxqRkZMMzFWeWRHdXlrSlNQQ1F3QWpwZU9QV1VVcTNSMlQ2WEtqVjJ6TTZPZnFNbmp4aXJkR2ZaeEFoX1o0b3kzUENjQ1FKbmZPVE5XaGx0eThP0gFuQVVfeXFMUFEza3RWV1hLc3pTOElXNnRyNWxNWElkUXpjX3ZNa0Q1aGFMX3g3T3JTTVg5U0RMUjdyOHZ6SHZGTXFNYlhwSU95bXFYeVlkVmM5cTlKajhlb2tLWHJISkx0YWNpdkVtcDJ4QWwwUXc?oc=5",
+          "snippet": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는] 머니투데이"
+        },
+        {
+          "title": "[한주간 주요 경제·암호화폐 일정] 美 연방공개시장위원회 회의록 外",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xU1hwT2FCcURlTE83a1JXZ3dNOVh5RFRiZlR6S1ptako0M2hfWTRtWUNoM3lFekVNOEM1MlZsb19rNGNBamt4alFLS0lYdEN4?oc=5",
+          "snippet": "[한주간 주요 경제·암호화폐 일정] 美 연방공개시장위원회 회의록 外 블루밍비트"
+        }
+      ]
+    }
+  ]
+}
