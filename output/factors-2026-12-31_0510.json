@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-12-31T05:10:23.460979+00:00",
+  "card_title": "오늘 밤 FOMC 앞두고 환율 하락",
+  "tldr": [
+    "원/달러 환율은 어제보다 내린 현재 1,329원을 나타내고 있어요.",
+    "오늘 밤 발표되는 미국 연준 의사록을 앞두고 긴장감이 감돌았지만, 연말을 맞은 수출기업들이 달러를 대거 내다 팔며 환율을 끌어내렸어요.",
+    "오늘 밤 공개될 12월 FOMC 의사록에서 연준 위원들이 추가 긴축에 대해 어떤 입장을 밝혔을지 지켜봐야 해요."
+  ],
+  "overall_why": "오늘 밤 예정된 **미국 12월 FOMC 의사록 공개**를 앞두고 추가 긴축에 대한 경계감이 이어졌으나, 연말 장 마감을 앞둔 **수출기업의 달러 매도 물량**이 집중적으로 쏟아지며 원/달러 환율이 어제보다 하락했다. 글로벌 달러인덱스가 107선을 돌파하고 외국인의 53억 달러 규모 배당금 송금 수요가 하단을 떠받쳤지만, 거센 매도 우위 수급을 되돌리지는 못했다.",
+  "factors": [
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 5,
+      "impact_reason": "오늘 밤 공개되는 연준 의사록이 시장의 가장 큰 경계 요인으로 작용하며 환율 방향성에 영향",
+      "headline": "오늘 밤 12월 FOMC 의사록 공개 앞두고 추가 긴축 경계감 지속",
+      "bullets": [
+        "미국 연준 위원들의 통화정책 방향을 가늠할 12월 FOMC 의사록이 오늘 밤 공개를 앞두고 있어 외환시장의 긴장감이 높아졌다.",
+        "연준의 추가 금리 인상 가능성과 긴축 경계감이 시장 전반에 퍼지며 달러화 가치를 밀어 올리는 요인으로 작용했다."
+      ],
+      "sources": [
+        {
+          "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FNlM5dE1mTDJienZRNE9yTE94M0V5OWJ0azczbmdFU3ZaalJtZkhVYVh2dmlydXhkeFRodmMtYWllM2lISFNYQzRSSWR4bzlJb0FTWVI3VDBKZDA?oc=5"
+        },
+        {
+          "title": "12월 FOMC 의사록 공개 앞두고 달러 강세…추가 긴축 경계감에 환율 1333원 상승",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYR3YxcDZucXBCa1d1d1ZxeGMtak4zNTdraWdBaTgwT0pDRVVUSzgxUy1Jb3RYS0IzSWZvNmViX0NZa29mUWZvNDFfMWMtdmpkUHBqTTZxUXBiLUZPMWhMSjBWQ01nd0dOM24xQdIBcEFVX3lxTE1NSk4zWFR5Vmt0UW5acW5jb18wWjlfS0RGdVg1cmRTbXBnSGEtQnpiNDFyX25OUlBRYU9Ib1U2WWg2cEFkZnE5dVRHSXZpSXNndU91azJKOWs4MmVpZTY5d1NQblMtTjdwYzJVMWx0QVE?oc=5"
+        },
+        {
+          "title": "달러·원, 올해 마지막 거래일 1333원선 보합…美 '빅스텝' 경계",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGMW44WFhGUndCTGtIWF83UlBndENZQjh1bGtwQmVfeG1TVGlkZ3BKek9CQTlSc3hqLXhWb0dTZlk3cnhfR0hqUmMtTlU3THlSQ1BFdUJOaFhuX28?oc=5"
+        },
+        {
+          "title": "[뉴욕 금·채권·달러] 연준 추가 인상 시사…달러 22개월 최고·금 5주 최저",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tYV9kYkRJdXpiX19FM24takk4T0hrTFEyN1ozZ0c2QTM2dVBKLW9kX1VZZ0RvZ3hVZnNHSmRYVmF2bUg4Q2hXZmlJZWNBOHVuMS0zeWtyVXk?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "그 외 환율 이슈",
+      "emoji": "🔎",
+      "impact": 4,
+      "impact_reason": "연말 마지막 거래일을 맞아 수출기업 네고 물량과 배당금 송금 수요가 정면충돌",
+      "headline": "연말 수출업체 달러 매도와 외국인 배당금 역송금 수요 공방",
+      "bullets": [
+        "올해 마지막 거래일을 맞아 수출기업들이 보유한 달러를 원화로 환전하려는 네고 물량이 출회되며 환율 하락 압력으로 작용했다.",
+        "외국인 투자자의 53억 달러 규모 배당금 역송금 환전 수요와 커스터디 매수세가 맞물리며 장중 치열한 공방이 이어졌다."
+      ],
+      "sources": [
+        {
+          "title": "원·달러 환율, 1330원대 공방 예상…美 추가 긴축·배당금 역송금 변수",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SWUttc013WDUzSWt2R095enJIQU9DZjcybUNEdDZpbTEtRmI5anRwZU9ybDVDaWI1T1pjQUN0cm9zNnZpNTlzaGlHSzhqd1I2QW9xNThUTmZ3X1NnNng0?oc=5"
+        },
+        {
+          "title": "[환율마감] 원·달러 소폭 상승, 커스터디 매수+달러화 강세 vs 네고",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rM0xkTDRqb3dtVU1RY3FadXpINmJpRHlFN2E2bENnOHlBR0JXaTFIV0RYM0tjUFZ6Wk00Ri1UNkpDbnZ5ZThQNGpkb004T3hVMWVuVkpoRjZJX2wy?oc=5"
+        },
+        {
+          "title": "강달러에 배당금 환전까지…환율 1330원대 후반 등락[외환브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakdkMDZwM0pENmcyeTBXdkp5Z2JCNFNiTTdxTDdPdUlYVlRJcVVCdVp2TXc3X2dWV2tyaF8xdzBONWVZWjA0MHJJMWw0OUNYQjNoT0ZKckFCTFJNdkJ2SGVIdWUxWGRNb2dFMGNrYklRcnpfaDNqWnkzV2FGWlhicA?oc=5"
+        },
+        {
+          "title": "연말 달러 수급 변화에 환율 반등…외국인 배당금 53억불 변수",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwT1o1VzQ4YlVXV3ZORVZOVkwzUENxUGNwZllJVm41WlVSaUd3RDFCclJRazBuRm5Nck42djRrVFJNV1VPbG5fMENSSkctY0JpbENydXFuWlNIQlhfak0yR2VadG5LSTM0ckdN0gFwQVVfeXFMTzVIVVA5aEloMDN6RUFTZVYzN0lDNnp4LUNQUVYzTlozTHJyMzhSNTctdEZDb2ExN1QxaUVJdXIwUk9tN3FRX3JPdEM0QTNRazU5VVZkSmZmSHZVSnNraVYzcUZwMlFIdlFMa2NxeDNmbQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 3,
+      "impact_reason": "달러인덱스가 107선을 돌파하는 등 달러 강세가 이어져 환율의 추가 하락폭을 제약",
+      "headline": "달러인덱스 107선 돌파 등 글로벌 달러 강세 흐름 유지",
+      "bullets": [
+        "주요 6개 통화 대비 달러 가치를 보여주는 달러인덱스(DXY)가 장중 작년 3월 이후 처음으로 107선을 넘어섰다.",
+        "연준의 긴축 장기화 우려에 따른 글로벌 강달러 기조가 이어지며 원/달러 환율의 낙폭을 제한하는 요인으로 작용했다."
+      ],
+      "sources": [
+        {
+          "title": "[뉴욕환시] 달러 또 강세…DXY, 장중 작년 3월 이후 첫 107선 돌파",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16a3BOWU42V2pmaFduU0FXazgyazlndVAwV01OejIyc3NDOGZOY0U0VldfclpPZzNkZHctamZ3bmpERGpCZVR2Y0gtVFpCSERnakwwNktjc0lMZlJYSW4yRWRxeFJUM2h0TDBiV2FlbUlKUQ?oc=5"
+        },
+        {
+          "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FNlM5dE1mTDJienZRNE9yTE94M0V5OWJ0azczbmdFU3ZaalJtZkhVYVh2dmlydXhkeFRodmMtYWllM2lISFNYQzRSSWR4bzlJb0FTWVI3VDBKZDA?oc=5"
+        },
+        {
+          "title": "환율, 달러 강세에도 1330원대 머물러…美 FOMC 의사록에 촉각",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrUWZzOWxrUWNEd01zRGp0amVUNnR3N20xUGVMcmxGVXY4RzloR2xIaVlwQnBHT1ptVUtqemJiZDhyZl96UnI1WFo3djc4SjNkem0zZlF4WFBmcWdaYnc?oc=5"
+        },
+        {
+          "title": "[외환] 强달러에도 네고 공세에 1,330원대 초반 소폭 상승",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VZ0piQVdVSFVRUndOdkxzWVpYRDhjRUlxYW10dm5ieXVULUJSamVJbGE0d3RnYjBxWDBKY0xSaG93ekh3SThyUF9mNTN6Zk5PLXF3TjBucGhsSmxxUUhCZ2h1amZiMXotZUFvakRBeV9iUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 경제·수출",
+      "emoji": "🏭",
+      "impact": 2,
+      "impact_reason": "반도체 수출 성장세와 경상수지 흑자 기대감이 원화의 하방 지지력을 뒷받침",
+      "headline": "반도체 중심의 수출 호조와 경상수지 흑자 전망에 원화 강세",
+      "bullets": [
+        "글로벌 투자은행 ING는 인공지능(AI) 수요에 힘입은 반도체 수출 성장세가 경상수지 흑자를 이끌어 원화 강세를 뒷받침할 것으로 내다봤다.",
+        "원화가 올해 주요 통화 중 절상률 1위를 기록한 가운데 반도체발 수출 회복 기대가 시장 심리를 안정시키는 바탕이 됐다."
+      ],
+      "sources": [
+        {
+          "title": "ING “내년에도 AI가 韓 경제 성장 뒷받침…경상수지 흑자에 원화 강세 전망”",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4NmUybWF6YkFRSUZJUFhncWRpUEN2Z3R1OGFiai1LMmVCVEpwWU1fejVqS2txVzl3ejloQ0FHTXlRd0FORUphTzg4TExYanNUeHRraHd4b2Q2MWRfellNYnlPdVdOaVhnOUU0TNIBcEFVX3lxTFBCVER6cS05MklBLWhJb2FKbUxxRk0zOXdkWFE3VFdVUEZaYms1dTFDWVIzc0pOWEVuWUh6OXBMRGJ1NENNel94NTQ2ZDlmbG1jWWdCQmIxZzc1WF9ReUhibDNLcktoSlJrajJ2ZHBHS0E?oc=5"
+        },
+        {
+          "title": "ING, 2027년 한국 경제 수출 성장세 지속·원화 강세 전망",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNTWFMV2NxMDlkdWRQb3RvdU9JdXZDaDh1QThxU05nTTFFNHZTWXlFbENtWVVCLVBDdzh0TFQ3TkE4TXRKSXI1R2FvRGFCWlZfQTRjT2puNTF3Z1I5cEVtM0pSVFhxbG51TXZ3ZA?oc=5"
+        },
+        {
+          "title": "'강달러' 거스른 원화…올해 주요 통화 중 절상률 1위",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92QTNEY01vOTFvNzVfZHB1Z3BsS1JGMmp6bmZ0cWZpalFTTElRM0JhZGN2blNqa0ROOXlmUmZYSTBsWFlSdmcwQ0dLN0x4QjVGcnpZSnJETG13d0x0dFZNR2FkSl92Y1VjZGdsSDE2U2c?oc=5"
+        },
+        {
+          "title": "[2027 금융시장] 반도체發 원화 강세…내년 1200원대 환율 전망 잇따라",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LVDhTbndUQUtuM3FVOEZMWGthSFJsZkVXMzBhTDVCdFdOdTNsd2ZOcHhBWGFoSmJmS3FrRl9OZkVZajRJRXlRSU85VVc5Q29sV0RSUVd4WDdVQQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "high",
+  "heat_reason": "미국 연방공개시장위원회(F D-0",
+  "title_badge": "⚡ 오늘 주목",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": []
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}

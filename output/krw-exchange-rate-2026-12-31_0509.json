@@ -1,0 +1,68 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2026-12-31T05:09:40.002628+00:00",
+  "window_hours": 24,
+  "count": 8,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZE7GRmnBVxpbe7T2opj, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "원·달러 환율, 1330원대 공방 예상…美 추가 긴축·배당금 역송금 변수",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SWUttc013WDUzSWt2R095enJIQU9DZjcybUNEdDZpbTEtRmI5anRwZU9ybDVDaWI1T1pjQUN0cm9zNnZpNTlzaGlHSzhqd1I2QW9xNThUTmZ3X1NnNng0?oc=5",
+      "summary": "원·달러 환율, 1330원대 공방 예상…美 추가 긴축·배당금 역송금 변수 조세일보",
+      "source": "조세일보",
+      "date": "2026-12-30T23:50:02+00:00"
+    },
+    {
+      "title": "[2027 금융리포트/환율下] 수출보다 기업·투자자 수급 둘러싼 고차방정식",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lcW5nZmZWbXhkQi1JcEdVaDdVbEVCX1dEemt1U2lOUVJGb1FPYm5lVnFmQVp6cHRsRWlySkxicnc1a2c3NWVNR0JSUHp4OFZfYW9YcjZSTDgwcUVNRnpTS3hRWl90dDEyaFE?oc=5",
+      "summary": "[2027 금융리포트/환율下] 수출보다 기업·투자자 수급 둘러싼 고차방정식 서울파이낸스",
+      "source": "서울파이낸스",
+      "date": "2026-12-31T01:00:00+00:00"
+    },
+    {
+      "title": "강달러에 배당금 환전까지…환율 1330원대 후반 등락[외환브리핑]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakdkMDZwM0pENmcyeTBXdkp5Z2JCNFNiTTdxTDdPdUlYVlRJcVVCdVp2TXc3X2dWV2tyaF8xdzBONWVZWjA0MHJJMWw0OUNYQjNoT0ZKckFCTFJNdkJ2SGVIdWUxWGRNb2dFMGNrYklRcnpfaDNqWnkzV2FGWlhicA?oc=5",
+      "summary": "강달러에 배당금 환전까지…환율 1330원대 후반 등락[외환브리핑] 이데일리",
+      "source": "이데일리",
+      "date": "2026-12-30T23:30:03+00:00"
+    },
+    {
+      "title": "[외환] 환율 1333.0원으로 상승…배당금 환전 대기",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMY0JIblFyQWJvSkxQeTNQc29RSWF2b19sY0U4b2FhcG9kaExMRWZjQmE3T3pfM1RpUFFlaXpoeGlpa19TaVhOczFCV0djVUF1SXFoZHZ0b1NLbGg1dEllMS16anV3Um9K?oc=5",
+      "summary": "[외환] 환율 1333.0원으로 상승…배당금 환전 대기 자본시장뉴스",
+      "source": "자본시장뉴스",
+      "date": "2026-12-30T07:30:00+00:00"
+    },
+    {
+      "title": "환율, 1330원대 초반서 등락…美 추가 긴축·연말 환전 수요 변수",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSY3BPOWNjWHVKZ0JKOWdaNWNlUEtHTkZ0RDE1eWxhal9wY0VWYzQ3WlBDbjA0dHp0RVQtOEZTbFJLZjlQWlhMZTZ3RFF0LXdDZ0hrbDB6a096eHZBMnc?oc=5",
+      "summary": "환율, 1330원대 초반서 등락…美 추가 긴축·연말 환전 수요 변수 뉴스투데이",
+      "source": "뉴스투데이",
+      "date": "2026-12-31T00:41:00+00:00"
+    },
+    {
+      "title": "1555원→1330원 ‘역 V자’ 원/달러 환율…내년 1200원대 전망도 [혼돈의 환율]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40ZG9XeGNtSUtXaVFqT0xLMUFNaElrYnpraTVQUzVhS3NXVjFHaVZrM2R0NWQ3OGhyVGRnTDRCVWtISklHR0tReE1ZcWpmOC15ckEyeUpR?oc=5",
+      "summary": "1555원→1330원 ‘역 V자’ 원/달러 환율…내년 1200원대 전망도 [혼돈의 환율] 헤럴드경제",
+      "source": "헤럴드경제",
+      "date": "2026-12-31T02:21:33+00:00"
+    },
+    {
+      "title": "달러·원, 2.7원 오른 1333원…반도체 배당금 환전 수요(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QTnJ2T2hPMzNmd0UtcEdYZ3FxWjFBdWRJYVNDV0p3VllTallzV01TclJzSzRkMmlRQ1hhTHdOdk9uU2NzRDkwdEsyQzdEaGlUWldZNmVRX1dXeUk?oc=5",
+      "summary": "달러·원, 2.7원 오른 1333원…반도체 배당금 환전 수요(종합) 뉴스1",
+      "source": "뉴스1",
+      "date": "2026-12-30T07:21:42+00:00"
+    },
+    {
+      "title": "원·달러 환율, 2.7원 오른 1333.0원 마감(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IWHZFbGdsSDlya0Zlc3FyZmxLTk5xTjRndVpaZTZhUDR0WnQ0SmtkeHgweEtWOEhPXzVFM2ZLUm5yR2tiTnJzNEVHdlViN2szdmQzQ2lkSm82c2FfSkx4VtIBeEFVX3lxTFBQZUtMMWk2UDd2Zzd2OVdaQ2R1SE5VVzZBOThyY3lmS2gtd3NwT053WkpFVWFMNk1LVE5LV2paVEVtZEl6aHpoVXI1Slp6cVZmcGlMUjJEX25nSWdNTW1LZGYwZDF2VFR1OWw5TXkzaDdBOExwVHMwVg?oc=5",
+      "summary": "원·달러 환율, 2.7원 오른 1333.0원 마감(종합) 뉴시스",
+      "source": "뉴시스",
+      "date": "2026-12-30T06:41:08+00:00"
+    }
+  ]
+}

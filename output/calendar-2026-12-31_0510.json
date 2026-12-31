@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-31T05:10:45.549702+00:00",
+  "today_kst": "2026-12-31",
+  "guide": "이번 주는 연말 한산한 거래 속에서 공개되는 미국 연방공개시장위원회(FOMC) 의사록과 연준의 통화정책 기조가 원/달러 환율의 주요 변수다. 연말연시 얇아진 거래량으로 인해 작은 재료에도 환율 변동성이 일시적으로 확대될 수 있다. 달러 실수요자라면 무리한 추격 매매를 피하고 분할 환전으로 리스크를 관리하는 것이 안전하다.",
+  "events": [
+    {
+      "date": "2026-12-31",
+      "time": "04:00",
+      "name": "미국 연방공개시장위원회(FOMC) 의사록 공개",
+      "importance": 3,
+      "summary": "연준의 향후 통화정책 방향과 금리 인상 기조를 가늠할 핵심 지표다.",
+      "why": "연준 위원들의 향후 기준금리 경로에 대한 시각을 보여주어 글로벌 달러화 흐름과 원/달러 환율 방향성을 좌우한다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "추가 금리 인상 등 매파적 발언이 부각될 경우",
+          "effect": "달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "금리 동결이나 긴축 완화 신호가 나타날 경우",
+          "effect": "달러화가 약세를 나타내며 원/달러 환율이 하락할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는]",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZlZzZjVPZTJnS1pYbmxqRkZMMzFWeWRHdXlrSlNQQ1F3QWpwZU9QV1VVcTNSMlQ2WEtqVjJ6TTZPZnFNbmp4aXJkR2ZaeEFoX1o0b3kzUENjQ1FKbmZPVE5XaGx0eThP0gFuQVVfeXFMUFEza3RWV1hLc3pTOElXNnRyNWxNWElkUXpjX3ZNa0Q1aGFMX3g3T3JTTVg5U0RMUjdyOHZ6SHZGTXFNYlhwSU95bXFYeVlkVmM5cTlKajhlb2tLWHJISkx0YWNpdkVtcDJ4QWwwUXc?oc=5",
+          "snippet": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는] 머니투데이"
+        },
+        {
+          "title": "[한주간 주요 경제·암호화폐 일정] 美 연방공개시장위원회 회의록 外",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xU1hwT2FCcURlTE83a1JXZ3dNOVh5RFRiZlR6S1ptako0M2hfWTRtWUNoM3lFekVNOEM1MlZsb19rNGNBamt4alFLS0lYdEN4?oc=5",
+          "snippet": "[한주간 주요 경제·암호화폐 일정] 美 연방공개시장위원회 회의록 外 블루밍비트"
+        }
+      ]
+    }
+  ]
+}
