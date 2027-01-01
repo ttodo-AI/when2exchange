@@ -1,0 +1,40 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2027-01-01T05:33:50.052348+00:00",
+  "window_hours": 24,
+  "count": 4,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Cib9kzkgUJeJH4s1MmNYm, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "신현송 총재 \"추가 하락 여력 있다\"⋯'정미년' 환율 향방은",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZcGFrM2hvWEtUWTdoSXNSb2lTWndXUTlyUDdmY1NOWVFlX2s4U3pSUE94c1RhWEszVUhjMlk2VW8tVWxNR05ydXo1VjgtLU5maUJMXw?oc=5",
+      "summary": "신현송 총재 \"추가 하락 여력 있다\"⋯'정미년' 환율 향방은 이투데이",
+      "source": "이투데이",
+      "date": "2026-12-31T22:00:00+00:00"
+    },
+    {
+      "title": "'반도체 달러'에 1280원 갈 수도 vs 하반기 1400~1500원 '유턴' 가능성",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RQ19xX3hKNjZCSVlobUFrSnhEMTh5TXRndmM3TkptQTdZUUFTWmYteGxmUkpheVJmbmJEVmstVXl0VWFxNnNtM3V0QndwZVFi?oc=5",
+      "summary": "'반도체 달러'에 1280원 갈 수도 vs 하반기 1400~1500원 '유턴' 가능성 블루밍비트",
+      "source": "블루밍비트",
+      "date": "2026-12-31T06:58:01+00:00"
+    },
+    {
+      "title": "[2027 환율 전망①] KB국민·우리은행 180원 갈렸다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BOWFTbjA3UDZBZExWQXRubThCTlJtWWhGY3NucWNlWTBkSGpidVZsdXd1UU1NVmxGU0MzazNuY0FMcVBZNDBXZHNfcXRXY3ZJdlU2Vk9QVkc0WUxxNHBGckY0NFZUNTN5?oc=5",
+      "summary": "[2027 환율 전망①] KB국민·우리은행 180원 갈렸다 자본시장뉴스",
+      "source": "자본시장뉴스",
+      "date": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "title": "'반도체 달러'에 1280원 갈 수도 vs 하반기 1400~1500원 '유턴' 가능성",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tcWlaODViYkdGb3NKZ3ZnM3VNUWM4c3NLNDdQMUNMUkQ0OEduMkRzU0FFYk1mYjJrOVR3RWVHQ0Y5SUQ5SExnZl9INllLS0x3STZvdUw0RkFfUQ?oc=5",
+      "summary": "'반도체 달러'에 1280원 갈 수도 vs 하반기 1400~1500원 '유턴' 가능성 한국경제",
+      "source": "한국경제",
+      "date": "2026-12-31T06:54:45+00:00"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "generated_at": "2027-01-01T05:34:33.990434+00:00",
+  "card_title": "FOMC 경계 속 소폭 하락",
+  "tldr": [
+    "어제보다 내린 1,333원에서 움직이며 차분한 흐름을 보이고 있어요.",
+    "반도체 수출 호조로 달러가 유입되며 환율을 끌어내리는 가운데 미국 연준의 회의록 공개를 앞두고 경계감이 맞서고 있어요.",
+    "글로벌 강달러 흐름과 외국인 배당금 송금 수요가 추가 하락을 막아설지 지켜봐야 해요."
+  ],
+  "overall_why": "미국 연방준비제도(Fed)의 의사록 발표를 앞두고 긴축 장기화 우려가 이어졌으나, **반도체 수출 호조에 따른 달러 공급**이 원화 가치를 지지하며 하락 압력을 가했다. 여기에 **외국인 배당금 역송금 수요**와 수출업체의 달러 매도가 장중 팽팽하게 맞서며 현재 1,333원 부근에서 제한적인 내림세를 유지하고 있다.",
+  "factors": [
+    {
+      "name": "미국 통화정책",
+      "emoji": "🇺🇸",
+      "impact": 5,
+      "impact_reason": "12월 FOMC 의사록 공개 뒤 추가 긴축 우려가 커지며 시장 경계감이 최고조에 달함",
+      "headline": "FOMC 의사록 발표 대기에 긴축 경계감 확산",
+      "bullets": [
+        "미국 연방준비제도(Fed)의 12월 의사록 공개를 앞두고 기준금리 추가 인상 가능성이 거론되며 시장의 긴장감이 커졌다.",
+        "금리가 더 오를 수 있다는 불안감에 미국 국채금리가 혼조를 보이며 위험자산을 사들이려는 분위기가 위축됐다."
+      ],
+      "sources": [
+        {
+          "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FNlM5dE1mTDJienZRNE9yTE94M0V5OWJ0azczbmdFU3ZaalJtZkhVYVh2dmlydXhkeFRodmMtYWllM2lISFNYQzRSSWR4bzlJb0FTWVI3VDBKZDA?oc=5"
+        },
+        {
+          "title": "12월 FOMC 의사록 공개 앞두고 달러 강세…추가 긴축 경계감에 환율 1333원 상승",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYR3YxcDZucXBCa1d1d1ZxeGMtak4zNTdraWdBaTgwT0pDRVVUSzgxUy1Jb3RYS0IzSWZvNmViX0NZa29mUWZvNDFfMWMtdmpkUHBqTTZxUXBiLUZPMWhMSjBWQ01nd0dOM24xQdIBcEFVX3lxTE1NSk4zWFR5Vmt0UW5acW5jb18wWjlfS0RGdVg1cmRTbXBnSGEtQnpiNDFyX25OUlBRYU9Ib1U2WWg2cEFkZnE5dVRHSXZpSXNndU91azJKOWs4MmVpZTY5d1NQblMtTjdwYzJVMWx0QVE?oc=5"
+        },
+        {
+          "title": "[뉴욕마켓워치] 꿈속 산타보다 현실 AI·연준이 세다…주식↓달러↑채권 혼조",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTJGYy0tQk0yT1Q0RlhBRzZuSHRQbmhWejZKdTVFVktLRlpMQTlTbXZtT0QtV3hCYVd4YkxQckYxajhsLXhNU2o5T0RYclgzbDFkcERMSFR4bUNVN25McDFnODg1dVAxMUh2Z0VOc1Qzdw?oc=5"
+        },
+        {
+          "title": "FOMC 의사록 여파...달러 '또 절상', 美국채금리는 '혼조'",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42dXVlbV9BdDczbDBjNGRZZWxPazBlRHk0SUpxQ1JrVm5jZjlaVWlUU0Zya3JUQ0hlOHN5ZjVTWjBBSDBkTzQ1dUxzNG4zcnAxbGI1ZkJXMk5pRUJaX1dHWVpmU3k1T3hUYUVjdV9ZNNIBc0FVX3lxTE9HUi1nVng3Sjk0d3MzMUxCR0ExR19JeHpneXo1aThOa1JORWxoWnRVejlmWGk1dkItRDRsdDZ6dGkxNXZqb1lmeC1JTlR2bWh0d3Fpc3FpZVljS1NtVEE0VFNBbGdYLU9RNHZpNFdONUdvX1E?oc=5"
+        },
+        {
+          "title": "원/달러 환율, 달러 강세에 1,333원...‘FOMC 의사록’ 공개 앞두고 경계",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxZ0lIUEVhb2t0bkhadkhvRFNTLWpQTk15NkRvMnRSVnpIRXQycXVMS0FHZGhnUE9UYXNTaEJRNi15WnBldFBtZmRla1QtckVxMTc0d0paZWNvWWdTNENVenFjSG0?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "한국 경제·수출",
+      "emoji": "🏭",
+      "impact": 4,
+      "impact_reason": "반도체 수출 호조에 따른 대규모 달러 유입이 환율 상단을 강하게 누름",
+      "headline": "반도체 수출 호조에 따른 원화 강세 압력 지속",
+      "bullets": [
+        "반도체 경기 회복으로 수출 대금이 국내로 유입되면서 원화가 다른 주요 통화 대비 두드러진 강세를 나타냈다.",
+        "수출기업의 달러 매도 물량이 외환시장에 지속적으로 유입되며 환율의 추가 상승을 제한하는 요인으로 작용했다."
+      ],
+      "sources": [
+        {
+          "title": "[단독] \"반도체 수출 호조로 원화 강세… 2028년말 환율 1200원대\"",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KSlAyVk9DYTVrakJ4Ymg0RWxXSDFNU0RXemhIQjA5V2thb1VfbEx1ak1fZEp4YkJwN1FzV0VEOEJfc094aHNkQ3RUejhYcDJvU3R2anFZaDVfUQ?oc=5"
+        },
+        {
+          "title": "'강달러' 거스른 원화…올해 주요 통화 중 절상률 1위",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92QTNEY01vOTFvNzVfZHB1Z3BsS1JGMmp6bmZ0cWZpalFTTElRM0JhZGN2blNqa0ROOXlmUmZYSTBsWFlSdmcwQ0dLN0x4QjVGcnpZSnJETG13d0x0dFZNR2FkSl92Y1VjZGdsSDE2U2c?oc=5"
+        },
+        {
+          "title": "'반도체 달러'에 1280원 갈 수도 vs 하반기 1400~1500원 '유턴' 가능성",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RQ19xX3hKNjZCSVlobUFrSnhEMTh5TXRndmM3TkptQTdZUUFTWmYteGxmUkpheVJmbmJEVmstVXl0VWFxNnNtM3V0QndwZVFi?oc=5"
+        },
+        {
+          "title": "[2027 금융시장] 반도체發 원화 강세…내년 1200원대 환율 전망 잇따라",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LVDhTbndUQUtuM3FVOEZMWGthSFJsZkVXMzBhTDVCdFdOdTNsd2ZOcHhBWGFoSmJmS3FrRl9OZkVZajRJRXlRSU85VVc5Q29sV0RSUVd4WDdVQQ?oc=5"
+        },
+        {
+          "title": "[2027 금융시장] 환율·금리 판도 바꾼 '칩 달러'…달러 흐름·내수 회복이 관건",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6Q1Z1S2dIbkVaMzBNcURVZlBYVFpaNFp3Mng5eXcyVjNwSUlFU3hvRDlSdFBIVUFsLVdocWhwTkRnX0FZc2x4UVhzMWNacFZxcGgtV284ZkRqQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "달러 강세(달러인덱스)",
+      "emoji": "💵",
+      "impact": 3,
+      "impact_reason": "달러인덱스가 107선에 안착하며 환율의 추가 하락을 방어함",
+      "headline": "달러인덱스 107선 진입하며 글로벌 달러 강세 유지",
+      "bullets": [
+        "주요 6개국 통화 대비 달러 가치를 보여주는 달러인덱스가 107선 부근에서 등락하며 단단한 흐름을 유지했다.",
+        "유로화와 일본 엔화가 달러 대비 약세를 보이는 등 전 세계적인 달러 선호 현상이 원화의 가파른 절상을 막았다."
+      ],
+      "sources": [
+        {
+          "title": "원·달러 환율, 1330원대 초반 등락…달러인덱스 107선",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QbFlUOEdoZGpFb0NZTlFNX2t5SmRFcWwzZV9LcTV6RXhSczZGZHRyQ1Y0MFc1Y2k1ZDJ0cHp0VUFSaktLaUNwQTR4ZnlQblNKcXI5NGF6NnJNYUFTUXBGSmdLVmhHOFRT0gFsQVVfeXFMTmpBcmNhQUZPSThrZ24xR1JDclRXRld6dVpOZDRJSzRSNXRtaUU1QXBSQ0p6UjNycGZITFNvT1dlazVBX3JKNDhpVEoycjNEdlNKWmNuTTNPZmpseFZiRk1PTE5ESTdub0JTV3p3?oc=5"
+        },
+        {
+          "title": "미 달러지수 전망: 107.00 넘어 상승세 지속",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU1dSLXRmWWd5ZmpEclNUekxMcFB6VzZYZ1dLNkdTVGhyMHBOTmk0T3gtV0wzemRNZXdQRmhGTzRPREtlSWZKbVA0TVUwZk1LY1VYRzRYRXAzNGFTb0RoYzJfbTFjbUNaekZ2VXNhd2JJZURfOW9tcHlaY0tyRmpKVE0wRXNkMUlNVGwwZXdSQVhISTkzMzByb05TZGRjY3hHQXY3ZU0tRXo2ZlQtSWpRdnNiVVRFRWVyU0czbzhmMW0?oc=5"
+        },
+        {
+          "title": "달러 11년만의 최대 강세…유로·엔 약세 속 원화는 반등",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZDhjS3R1UnI5ZTZhWEQwVW9DbjhoMV9NcHl6THA4bVFWSzA5Z0JTZW9JOEpWWjA3d2ZUckszUzVyN1pTUzYwazBfQXM1d0VZbVdPbGhGSncwVmPSAWBBVV95cUxOV2NzcHBQTHNZcUUyS1NJZmpyeHRtMjkwN0dQUGR1N3FmZmd3aEFiWWNoQnd4YlB2T2dvb29TQVVQcDVkQ1BVcVd1Y0JYSzdMMlJiY1JJNVpaTi0zWXBZTjM?oc=5"
+        },
+        {
+          "title": "달러 2015년 이후 최대 강세... 유로·엔 밀릴 때 원화는 반도체 호황에 8.5% 절상",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOajc4SmNtOTU2RDNZV0hoWWJOTlh6d0pBa0Fxd3NwT3V2X1g0Rm1PS3drX2IzMDVOMDJNYUE3UUx6d0VYejFNSFkzTi1fdDdfNjJzVTJaNmJsVWM1NWJYZFhPZFd5OHlFLXBfSjdIWFYzOE9rbktMLS11REJlSVc4Qw?oc=5"
+        },
+        {
+          "title": "달러 11년 만에 최대 강세…유로·엔 약세 속 원화는 반등",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QcE4zTkN6TDNWdFNES0ZZa1I5LU5hMklVSHN1N2hYQ0pWcjdoTktVZEZoRWFHZTBNSkZ0Q2hSUWJoUThTaE5Tb1NlMG9MVkk3VlVkeDV0MGFySkJWeEI1WEpCYjlKb1AyZkE?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "그 외 환율 이슈",
+      "emoji": "🔎",
+      "impact": 2,
+      "impact_reason": "외국인 배당금 역송금 수요와 수출업체 네고 물량이 팽팽히 맞서며 하단을 지지함",
+      "headline": "외국인 배당금 송금 수요와 네고 물량의 수급 대치",
+      "bullets": [
+        "외국인 투자자의 53억 달러 규모 연말 배당금 역송금 수요가 확인되며 시장에서 달러를 사들이는 요인으로 작용했다.",
+        "배당금 역송금용 달러 매수세와 연말 수출업체의 달러 매도 물량이 맞물려 장중 변동 폭을 제한했다."
+      ],
+      "sources": [
+        {
+          "title": "[환율마감] 원·달러 소폭 상승, 커스터디 매수+달러화 강세 vs 네고",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rM0xkTDRqb3dtVU1RY3FadXpINmJpRHlFN2E2bENnOHlBR0JXaTFIV0RYM0tjUFZ6Wk00Ri1UNkpDbnZ5ZThQNGpkb004T3hVMWVuVkpoRjZJX2wy?oc=5"
+        },
+        {
+          "title": "외환｜마지막 MAR…하이닉스 배당에 2.7원↑",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JTHdVbEllMzRYV19IVWZ4M3pZRkpkY1d5dUxrb2pGNDFibXZhNFRpX3pXTnA2TU5yNDVmR0g5X0xrQWFKWEVBX2tJNnh2Z05aeHBUZ0lNQ1E0R2dmREhWUVZ0b3pXVTlrVFE?oc=5"
+        },
+        {
+          "title": "연말 달러 수급 변화에 환율 반등…외국인 배당금 53억불 변수",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwT1o1VzQ4YlVXV3ZORVZOVkwzUENxUGNwZllJVm41WlVSaUd3RDFCclJRazBuRm5Nck42djRrVFJNV1VPbG5fMENSSkctY0JpbENydXFuWlNIQlhfak0yR2VadG5LSTM0ckdN0gFwQVVfeXFMTzVIVVA5aEloMDN6RUFTZVYzN0lDNnp4LUNQUVYzTlozTHJyMzhSNTctdEZDb2ExN1QxaUVJdXIwUk9tN3FRX3JPdEM0QTNRazU5VVZkSmZmSHZVSnNraVYzcUZwMlFIdlFMa2NxeDNmbQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "heat": "normal",
+  "heat_reason": "",
+  "title_badge": "",
+  "checks": {
+    "passed": true,
+    "blocks": [],
+    "warnings": []
+  },
+  "engine": "gemini",
+  "engine_model": "gemini-flash-latest"
+}

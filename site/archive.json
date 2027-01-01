@@ -2,15 +2,15 @@
   {
     "date": "2027-01-01",
     "file": "d/2027-01-01.html",
-    "rate": 1329.9,
+    "rate": 1333.0,
     "chg": 0.0,
-    "headline": "오늘 밤 FOMC 뒤 환율 하락"
+    "headline": "FOMC 경계 속 소폭 하락"
   },
   {
     "date": "2026-12-31",
     "file": "d/2026-12-31.html",
-    "rate": 1329.9,
-    "chg": -6.6,
+    "rate": 1333.0,
+    "chg": -3.5,
     "headline": "오늘 밤 FOMC 앞두고 환율 하락"
   },
   {

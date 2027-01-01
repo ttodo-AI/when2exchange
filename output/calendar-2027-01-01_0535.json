@@ -1,0 +1,38 @@
+{
+  "generated_at": "2027-01-01T05:35:08.422614+00:00",
+  "today_kst": "2027-01-01",
+  "guide": "이번 주는 연말연시를 맞아 거래량이 줄어든 가운데 지난 FOMC 의사록 결과와 연준의 긴축 신호가 소화되고 있으며, 다음 주에는 미국 주요 고용 지표 발표가 예정되어 있어 환율 변동성이 다시 확대될 수 있습니다. 달러 결제나 환전이 필요한 실수요자는 무리한 일괄 매수보다는 변동성에 대비해 분할 매수로 접근하는 것이 바람직합니다. 달러를 매도해야 하는 경우 지표 발표 전후 반등 구간을 분할 매도 기회로 활용할 것을 권합니다.",
+  "events": [
+    {
+      "date": "2026-12-31",
+      "time": "04:00",
+      "name": "미국 연방공개시장위원회(FOMC) 의사록 공개",
+      "importance": 3,
+      "summary": "연준 위원들의 기준금리 추가 인상 및 긴축 지속 의지를 확인하며 달러화 변동성을 자극할 수 있는 핵심 이벤트다.",
+      "why": "연준 위원들의 향후 통화정책 방향과 금리 경로에 관한 구체적 시각을 파악할 수 있어 글로벌 달러화 가치에 직접적인 영향을 미친다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "추가 금리 인상 등 매파적 긴축 기조가 강하게 확인될 경우",
+          "effect": "달러화가 강세를 보이며 원/달러 환율이 상승할 수 있다."
+        },
+        {
+          "cond": "긴축 종료 시사 등 비둘기파적 입장이 부각될 경우",
+          "effect": "달러화가 약세를 나타내며 원/달러 환율이 하락할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는]",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZlZzZjVPZTJnS1pYbmxqRkZMMzFWeWRHdXlrSlNQQ1F3QWpwZU9QV1VVcTNSMlQ2WEtqVjJ6TTZPZnFNbmp4aXJkR2ZaeEFoX1o0b3kzUENjQ1FKbmZPVE5XaGx0eThP0gFuQVVfeXFMUFEza3RWV1hLc3pTOElXNnRyNWxNWElkUXpjX3ZNa0Q1aGFMX3g3T3JTTVg5U0RMUjdyOHZ6SHZGTXFNYlhwSU95bXFYeVlkVmM5cTlKajhlb2tLWHJISkx0YWNpdkVtcDJ4QWwwUXc?oc=5",
+          "snippet": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는] 머니투데이"
+        },
+        {
+          "title": "[한주간 주요 경제·암호화폐 일정] 美 연방공개시장위원회 회의록 外",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xU1hwT2FCcURlTE83a1JXZ3dNOVh5RFRiZlR6S1ptako0M2hfWTRtWUNoM3lFekVNOEM1MlZsb19rNGNBamt4alFLS0lYdEN4?oc=5",
+          "snippet": "[한주간 주요 경제·암호화폐 일정] 美 연방공개시장위원회 회의록 外 블루밍비트"
+        }
+      ]
+    }
+  ]
+}
