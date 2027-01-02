@@ -1,0 +1,38 @@
+{
+  "generated_at": "2027-01-02T04:59:22.917169+00:00",
+  "today_kst": "2027-01-02",
+  "guide": "연말연시 한산한 거래 속에서 FOMC 의사록이 공개되며 연준의 긴축 기조에 대한 경계감이 이어지고 있습니다. 다음 주에는 미국의 고용 지표 등 연준의 추가 금리 정책을 가늠할 지표에 주목해야 하며, 급격한 환율 변동에 대비해 분할 환전으로 대응하는 것이 안전합니다.",
+  "events": [
+    {
+      "date": "2026-12-31",
+      "time": "04:00",
+      "name": "미국 FOMC 의사록 공개",
+      "importance": 3,
+      "summary": "연준의 추가 금리 인상 의지와 긴축 기조 지속 여부를 확인하는 핵심 분기점이다.",
+      "why": "연준 위원들의 금리 정책에 대한 매파적·비둘기파적 시각을 확인해 달러화 방향성을 가늠할 수 있기 때문이다.",
+      "result": "",
+      "scenarios": [
+        {
+          "cond": "의사록에서 추가 긴축 및 고금리 장기화 기조가 강조될 경우",
+          "effect": "달러화 강세로 원/달러 환율 상승 압력이 커진다."
+        },
+        {
+          "cond": "금리 인상 완화 가능성이나 경기 둔화 우려가 부각될 경우",
+          "effect": "달러화 약세로 원/달러 환율이 하락세를 나타낸다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는]",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZlZzZjVPZTJnS1pYbmxqRkZMMzFWeWRHdXlrSlNQQ1F3QWpwZU9QV1VVcTNSMlQ2WEtqVjJ6TTZPZnFNbmp4aXJkR2ZaeEFoX1o0b3kzUENjQ1FKbmZPVE5XaGx0eThP0gFuQVVfeXFMUFEza3RWV1hLc3pTOElXNnRyNWxNWElkUXpjX3ZNa0Q1aGFMX3g3T3JTTVg5U0RMUjdyOHZ6SHZGTXFNYlhwSU95bXFYeVlkVmM5cTlKajhlb2tLWHJISkx0YWNpdkVtcDJ4QWwwUXc?oc=5",
+          "snippet": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는] 머니투데이"
+        },
+        {
+          "title": "[한주간 주요 경제·암호화폐 일정] 美 연방공개시장위원회 회의록 外",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xU1hwT2FCcURlTE83a1JXZ3dNOVh5RFRiZlR6S1ptako0M2hfWTRtWUNoM3lFekVNOEM1MlZsb19rNGNBamt4alFLS0lYdEN4?oc=5",
+          "snippet": "[한주간 주요 경제·암호화폐 일정] 美 연방공개시장위원회 회의록 外 블루밍비트"
+        }
+      ]
+    }
+  ]
+}

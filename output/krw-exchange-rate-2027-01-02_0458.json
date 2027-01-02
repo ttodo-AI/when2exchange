@@ -1,0 +1,26 @@
+{
+  "query": "원/달러 환율 전망 환전",
+  "generated_at": "2027-01-02T04:58:20.880479+00:00",
+  "window_hours": 24,
+  "count": 2,
+  "monthly_usd": 2000,
+  "timing_verdict": {
+    "text": "(verdict unavailable: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiczryGWtsV7Gahm9yx1s, path: /v1/messages, type: invalid_request_error))"
+  },
+  "articles": [
+    {
+      "title": "환율 전쟁｜언제까지 내릴까…반도체 '4대 변수' 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vU3RXczAzWWNMUkJCZzFRVnY4WDd4Y2xKNWFEWEhGb0JRVWR5MlV3SXl2TFY4UEtKNkp3eVduNzNkRDlvV1F3ZGhFVDZzeTlwNEhWMVNJRnE5by1YUU81N2NPRVc0enJsb2c?oc=5",
+      "summary": "환율 전쟁｜언제까지 내릴까…반도체 '4대 변수' 시험대 OBC 뉴스",
+      "source": "OBC 뉴스",
+      "date": "2027-01-01T14:54:16+00:00"
+    },
+    {
+      "title": "원·달러 환율 1200원대 진입할까…신현송 총재 발언과 정미년 전망",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiSmFSR3ZGYVN0WVFCNks3ZDJuM1VyQzlkbnZrUWRQWHJaOEpKclQ3Rks2dE1qYmRDZXRIQ2JFZFNyenBPY1A2cTFmdGVwSkNBYkQzZkpQanBQMTBIY1RPRFFGZlpEMGM?oc=5",
+      "summary": "원·달러 환율 1200원대 진입할까…신현송 총재 발언과 정미년 전망 Dosya Haber",
+      "source": "Dosya Haber",
+      "date": "2027-01-01T09:42:45+00:00"
+    }
+  ]
+}
